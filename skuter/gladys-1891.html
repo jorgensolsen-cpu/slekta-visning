@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>«Gladys» | Slekta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap">
+<link rel="stylesheet" href="../stil.css">
+<script>document.documentElement.classList.add("js")</script>
+
+<script src="../lysbilde.js" defer></script>
+</head>
+<body class="">
+<header class="topp"><div class="topp-indre">
+<a class="merke" href="../index.html">Slekta</a>
+<button type="button" class="meny-knapp" aria-expanded="false" aria-controls="hovedmeny">Meny</button>
+<div class="menyer" id="hovedmeny">
+<nav class="meny" aria-label="Hovedmeny"><a href="../index.html">Fortellinger</a><a href="../vifte.html">Vifta</a><a href="../tre.html">Treet</a><a href="../kart.html">Kartet</a><a href="../flukt.html">Flukten</a><a href="../personer/index.html">Personer</a><a href="../skuter/index.html" aria-current="page">Skutene</a><a href="../bilder.html">Bilder</a><a href="../tall.html">I tall</a></nav>
+<details class="arbeidsbord"><summary>Arbeidsbord</summary>
+<nav class="arbeid-lenker" aria-label="Arbeidsbord"><a href="../kilder.html">Kilder</a><a href="../spor.html">Spor</a><a href="../logg.html">Logg</a></nav></details>
+
+</div>
+</div></header>
+<script>
+(function () {
+  var k = document.querySelector(".meny-knapp"), t = document.querySelector(".topp");
+  var d = document.querySelector(".arbeidsbord");
+  k.addEventListener("click", function () {
+    var apen = t.classList.toggle("apen");
+    k.setAttribute("aria-expanded", String(apen));
+    if (apen) d.open = true;
+  });
+  document.addEventListener("click", function (e) { if (d.open && !d.contains(e.target) && !matchMedia("(max-width: 760px)").matches) d.open = false; });
+})();
+</script>
+<main>
+<p class="smal"><a href="index.html">Alle skutene</a></p><article class="skuteside"><div class="skuteside-hode"><span class="skutemerke stor trolig foto" title="Gladys: fotografi, State Library of South Australia, A. D. Edwardes Collection, PRG 1373/23/73"><a class="lys" data-gruppe="skuter" data-tekst="&lt;strong&gt;«Gladys»&lt;/strong&gt;fotografi, Ukjent fotograf. Fra albumet «British Owned Iron and Steel Barques (III)»&lt;span class=&quot;kreditering&quot;&gt;State Library of South Australia, PRG 1373/23/73&lt;/span&gt;" href="../bilder/skuter/gladys-1891_SLSA_PRG-1373-23-73.jpg"><img src="../bilder/skuter/gladys-1891_SLSA_PRG-1373-23-73.jpg" alt="Gladys: fotografi, State Library of South Australia, A. D. Edwardes Collection, PRG 1373/23/73" loading="lazy"></a><span class="merke-tekst">trolig</span><span class="merke-kred">State Library of South Australia, PRG 1373/23/73</span></span><div><h1>«Gladys»</h1><p class="skute-type">Bark av stål, bygget 1891 i Bristol, England. <span class="dempet">En bark har tre master, råseil på de to forreste og gaffelseil på den akterste.</span></p><p class="skute-rigg"><svg class="rigg" viewBox="0 0 80 52" aria-hidden="true"><path class="skrog" d="M7 40 L73 37 L67 48 L13 48 Z"/><line class="mast" x1="71" y1="38" x2="79" y2="33"/><polygon class="seil" points="59.0,14.0 78.5,33.5 61.0,36"/><line class="mast" x1="58" y1="9" x2="58" y2="40"/><polygon class="seil" points="48.5,34.0 67.5,34.0 66.5,27.2 49.5,27.2"/><polygon class="seil" points="50.3,26.0 65.7,26.0 64.7,19.2 51.3,19.2"/><polygon class="seil" points="52.1,18.0 63.9,18.0 62.9,11.2 53.1,11.2"/><line class="mast" x1="43" y1="6" x2="43" y2="40"/><polygon class="seil" points="33.5,34.0 52.5,34.0 51.5,26.2 34.5,26.2"/><polygon class="seil" points="35.3,25.0 50.7,25.0 49.7,17.2 36.3,17.2"/><polygon class="seil" points="37.1,16.0 48.9,16.0 47.9,8.2 38.1,8.2"/><line class="mast" x1="28" y1="13" x2="28" y2="40"/><polygon class="seil" points="27.4,17.0 17.0,13.0 15.0,35.0 27.4,35.0"/></svg><span class="etikett">Riggen på en bark, tegnet</span></p><p><span class="etikett">Drektighet</span> 1363 brutto registertonn, 1345 netto registertonn</p><p><span class="etikett">Hjemsted</span> Bristol</p><p><span class="etikett">Rederi</span> Shaw, Savill &amp; Co. (Lloyd&#x27;s Register 1908-09 og 1910-11). Walter Savill i London, bestyrer Samuel Drake Davis (Mercantile Navy List 1910)</p><p><span class="etikett">Førere</span> Foote 1900-02 (White Wings), J. Wilson 1909, T. Gray fra september 1909 (mønstringsjournalen), J. A. Evans 1909 (Lloyd&#x27;s Register 1910-11)</p><p><span class="etikett">Fart</span> Langfart. London til Wellington 1900-01 og Liverpool til Wellington 1902, der hun kom inn på slep med mastene knekt etter en storm. Trelast fra Fredrikstad til Melbourne i september 1909</p><p><span class="etikett">Mål</span> 237,5 x 36,3 x 21,2 fot</p><p><span class="etikett">Skjebne</span> Registeret i Bristol ble lukket i 1918. Hvorfor, er ikke undersøkt.</p><p class="skute-trolig">Trolig denne skuta: ikke alt i kildene stemmer.</p><p class="dempet">Bildet: fotografi, Ukjent fotograf. Fra albumet «British Owned Iron and Steel Barques (III)», State Library of South Australia, A. D. Edwardes Collection, PRG 1373/23/73.</p><details class="reise-kilder"><summary>Notat</summary><p>Britisk. Avisa kaller henne «det engelske Skib» og «Barken» og sier at hele offisersbesetningen ble skiftet i Fredrikstad etter at hun hadde rent ned en fisketråler på Doggerbank i juli 1909. De to årgangene av Lloyd&#x27;s Register vi har søkt i, har bare én stor seilskute med dette navnet, barken fra Bristol. Journalen har 1334 tonn, registrene 1345 netto, og T. Gray står ikke i registrene. Derfor «trolig». Avisa skriver jernbark, registeret stål.</p></details><p class="sam-kilde">Kilde: <a href="../kilder.html#S1205">Lloyd&#x27;s Register of British and Foreign Shipping, Sailing Vessels, utgaven 1908-09</a>, skannet side n162, offisielt nr. 98824; <a href="../kilder.html#S1206">Lloyd&#x27;s Register of British and Foreign Shipping, Sailing Vessels, utgaven 1910-11</a>, skannet side n150, nr. 234; <a href="../kilder.html#S1208">Mercantile Navy List 1910, alfabetisk liste over britiske seilskip</a>, s. 701; <a href="../kilder.html#S1207">Norges Sjøfartstidende</a>, 26.7.1909 s. 2 og 18.9.1909 s. 2; <a href="../kilder.html#S1202">Fredrikstad mønstringskontor, Mønstringsjournal nr. 2, 1906-1918</a>, påmønstring nr. 218 i 1909; <a href="../kilder.html#S1209">Henry Brett: White Wings, bind I. Fifty Years of Sail in the New Zealand Trade, 1850 to 1900</a>, s. 102-103</p></div></div><section class="om-bord"><h2>Om bord <span class="etikett">1 i slekta, fra sjøfartsrullene og mønstringene</span></h2><ul class="om-bord-liste"><li class="om-bord-person"><div><a href="../personer/I45.html">Mads Marentius Mathiassen</a> <span class="etikett">1880-1971</span></div><ul><li><a href="../personer/I45.html#reise11">15.9.1909</a> <span class="dempet">bark, Fredrikstad til Melbourne</span> <span class="reise-trolig">trolig</span></li></ul></li></ul></section></article>
+</main>
+<footer class="bunn"><div>Bygget 12.12.2026 fra tekstfilene i repoet «slekt».
+Levende personer og personer født etter 1926 er ikke med.</div></footer>
+</body>
+</html>

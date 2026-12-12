@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flukten til Sverige | Slekta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap">
+<link rel="stylesheet" href="stil.css">
+<script>document.documentElement.classList.add("js")</script>
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+</head>
+<body class="kart-side">
+<header class="topp"><div class="topp-indre">
+<a class="merke" href="index.html">Slekta</a>
+<button type="button" class="meny-knapp" aria-expanded="false" aria-controls="hovedmeny">Meny</button>
+<div class="menyer" id="hovedmeny">
+<nav class="meny" aria-label="Hovedmeny"><a href="index.html">Fortellinger</a><a href="vifte.html">Vifta</a><a href="tre.html">Treet</a><a href="kart.html">Kartet</a><a href="flukt.html" aria-current="page">Flukten</a><a href="personer/index.html">Personer</a><a href="skuter/index.html">Skutene</a><a href="bilder.html">Bilder</a><a href="tall.html">I tall</a></nav>
+<details class="arbeidsbord"><summary>Arbeidsbord</summary>
+<nav class="arbeid-lenker" aria-label="Arbeidsbord"><a href="kilder.html">Kilder</a><a href="spor.html">Spor</a><a href="logg.html">Logg</a></nav></details>
+
+</div>
+</div></header>
+<script>
+(function () {
+  var k = document.querySelector(".meny-knapp"), t = document.querySelector(".topp");
+  var d = document.querySelector(".arbeidsbord");
+  k.addEventListener("click", function () {
+    var apen = t.classList.toggle("apen");
+    k.setAttribute("aria-expanded", String(apen));
+    if (apen) d.open = true;
+  });
+  document.addEventListener("click", function (e) { if (d.open && !d.contains(e.target) && !matchMedia("(max-width: 760px)").matches) d.open = false; });
+})();
+</script>
+<main>
+<p class="tre-lenke"><a href="kart.html">Kartet over Halden</a></p>
+<h1>Flukten til Sverige</h1>
+<p class="ingress">Åtte i familien flyktet til Sverige i 1943 og 1944. Flyktningkortene fra Kjesäter har stempler fra
+leirene og adressene de bodde på. Her er de tegnet som ruter, i rekkefølgen kortene gir. Linjene viser rekkefølgen,
+ikke veien de reiste.</p>
+<div class="flukt-valgrad" role="group" aria-label="Vis personer"><label class="flukt-valg"><input type="checkbox" checked data-id="I19"><span class="flukt-strek" style="background:#257de0"></span>Helge Gotfred Stenmark</label><label class="flukt-valg"><input type="checkbox" checked data-id="I8"><span class="flukt-strek" style="background:#f47230"></span>Erling Adolf Olsen</label><label class="flukt-valg"><input type="checkbox" checked data-id="I9"><span class="flukt-strek" style="background:#00b894"></span>Malfrid Viktoria Mathiassen</label><label class="flukt-valg"><input type="checkbox" checked data-id="I16"><span class="flukt-strek" style="background:#f2a600"></span>Oskar Andreas Otto Stenmark</label><label class="flukt-valg"><input type="checkbox" checked data-id="I26"><span class="flukt-strek" style="background:#ee7fac"></span>Hilda Kaspara Jacobsen</label><label class="flukt-valg"><input type="checkbox" checked data-id="I17"><span class="flukt-strek" style="background:#008a17"></span>Aage Bernhardt Stenmark</label><label class="flukt-valg"><input type="checkbox" checked data-id="I6"><span class="flukt-strek" style="background:#6a4ce2"></span>Kjell Albert Stenmark</label><label class="flukt-valg"><input type="checkbox" checked data-id="I91"><span class="flukt-strek" style="background:#ec4647"></span>Else Viola Nilsen</label></div>
+<div id="kart" class="kartflate" aria-label="Kart over Sverige med rutene"></div>
+<p class="kart-forklaring">Hel ring: stedet er kjent. Stiplet ring: leiren lå omtrent her, plassert etter beskrivelser i
+krigsloggen. Kilder: Kjesäterkartoteket (RA-S-6753) og Jørgens logg «Krigsårene».</p>
+<h2>Stedene, person for person</h2>
+<h3><a href="personer/I19.html">Helge Gotfred Stenmark</a> <span class="etikett">1920-1978</span></h3><ol class="flukt-liste"><li><span class="kart-sted">Halden</span> </li><li><span class="kart-sted">Ed</span> 30.9.1943. Over grensa</li><li><span class="kart-sted">Kjesäter</span> 2.10.1943. Registrert, flyktningnr. 21337</li><li><span class="kart-sted">Pålsboda</span> 8.10.1943</li><li><span class="kart-sted">Stockholm</span> 25.10.1943. Stramaljevägen 17, senere Stadsgården 18</li><li><span class="kart-sted">Västerås</span> 18.3.1944. Hos frisørmester Jansson, Storagatan 36</li></ol><h3><a href="personer/I8.html">Erling Adolf Olsen</a> <span class="etikett">1917-2001</span></h3><ol class="flukt-liste"><li><span class="kart-sted">Halden</span> </li><li><span class="kart-sted">Strömstad</span> 7.3.1944. Over grensa med Malfrid og døtrene</li><li><span class="kart-sted">Kjesäter</span> 8.3.1944. Registrert, flyktningnr. 25292</li><li><span class="kart-sted">Rättvik</span> 24.3.1944</li><li><span class="kart-sted">Åkeshov</span> 1.4.1944. Norsk skoleinternat</li><li><span class="kart-sted">Rönninge</span> 6.7.1944. Rostorp</li><li><span class="kart-sted">Ulvsunda</span> 7.7.1944. Barrstigen 46</li><li><span class="kart-sted">Mossebo</span> 18.7.1944. Også stemplet 20.8.1944</li><li><span class="kart-sted">Färnabruk</span> 15.9.1944</li><li><span class="kart-sted">Holmarudden</span> 13.1.1945. Siste stempel før NORGE mai 1945</li></ol><h3><a href="personer/I9.html">Malfrid Viktoria Mathiassen</a> <span class="etikett">1917-2005</span></h3><ol class="flukt-liste"><li><span class="kart-sted">Halden</span> </li><li><span class="kart-sted">Strömstad</span> 7.3.1944. Over grensa med Erling og døtrene</li><li><span class="kart-sted">Kjesäter</span> 8.3.1944. Registrert, flyktningnr. 25293</li><li><span class="kart-sted">Rättvik</span> . Hos Thunberg</li><li><span class="kart-sted">Hedemora</span> 30.3.1944. Grådö pensjonat</li><li><span class="kart-sted">Rönninge</span> 28.6.1944. Rostorp, fra 1.10.1944 c/o Klaeson, Lillehem</li><li><span class="kart-sted">Halden</span> 8.6.1945. NORGE 8.6.1945</li></ol><h3><a href="personer/I16.html">Oskar Andreas Otto Stenmark</a> <span class="etikett">1898-1971</span></h3><ol class="flukt-liste"><li><span class="kart-sted">Halden</span> . Tistedalsgata 9</li><li><span class="kart-sted">Ed</span> 28.9.1944. Over grensa med Hilda, Aage og Kjell</li><li><span class="kart-sted">Kjesäter</span> 1.10.1944. Registrert, flyktningnr. 34088</li><li><span class="kart-sted">Stråtenbo</span> 6.10.1944</li><li><span class="kart-sted">Halden</span> juni 1945. NORGE juni 1945</li></ol><h3><a href="personer/I26.html">Hilda Kaspara Jacobsen</a> <span class="etikett">1895-1946</span></h3><ol class="flukt-liste"><li><span class="kart-sted">Halden</span> . Tistedalsgata 9</li><li><span class="kart-sted">Ed</span> 28.9.1944</li><li><span class="kart-sted">Kjesäter</span> 1.10.1944. Registrert, flyktningnr. 34089</li><li><span class="kart-sted">Hedemora</span> 4.10.1944. Familieforlegningen</li><li><span class="kart-sted">Aspeboda</span> 28.10.1944. Hos E. E. Anderson, fra 21.11.1944 hos Andersson</li><li><span class="kart-sted">Halden</span> juni 1945. Hjem i juni 1945</li></ol><h3><a href="personer/I17.html">Aage Bernhardt Stenmark</a> <span class="etikett">1922-1997</span></h3><ol class="flukt-liste"><li><span class="kart-sted">Halden</span> . Tistedalsgata 9</li><li><span class="kart-sted">Ed</span> 28.9.1944</li><li><span class="kart-sted">Kjesäter</span> 1.10.1944. Registrert, flyktningnr. 34090</li><li><span class="kart-sted">Stråtenbo</span> 5.10.1944</li><li><span class="kart-sted">Skålmyra</span> 30.10.1944</li><li><span class="kart-sted">Stråtenbo</span> 22.11.1944. Også stemplet 18.1.1945</li><li><span class="kart-sted">Stockholm</span> 5.2.1945. Avd. 682, Box 7304, feltpostadresse for en lukket avdeling</li><li><span class="kart-sted">Holmarudden</span> 17.3.1945</li><li><span class="kart-sted">Stråtenbo</span> 6.4.1945</li><li><span class="kart-sted">Aspeboda</span> 19.5.1945. Giftet seg med Else Viola (kirken etter MyHeritage)</li><li><span class="kart-sted">Halden</span> juni 1945. NORGE juni 1945</li></ol><h3><a href="personer/I6.html">Kjell Albert Stenmark</a> <span class="etikett">1926-2016</span></h3><ol class="flukt-liste"><li><span class="kart-sted">Halden</span> . Tistedalsgata 9</li><li><span class="kart-sted">Ed</span> 28.9.1944</li><li><span class="kart-sted">Kjesäter</span> 1.10.1944. Registrert, flyktningnr. 34091</li><li><span class="kart-sted">Stråtenbo</span> 5.10.1944. Eneste stempel på kortet</li><li><span class="kart-sted">Halden</span> juni 1945. NORGE juni 1945</li></ol><h3><a href="personer/I91.html">Else Viola Nilsen</a> <span class="etikett">f. 1918</span></h3><ol class="flukt-liste"><li><span class="kart-sted">Strömstad</span> 27.3.1944. Over grensa alene, med én krone</li><li><span class="kart-sted">Uppsala</span> </li><li><span class="kart-sted">Aspeboda</span> 1.12.1944. Hos Erik Andersen</li><li><span class="kart-sted">Halden</span> 6.6.1945. NORGE 6.6.1945</li></ol>
+<script>window.FLUKT = {"steder": {"Halden": {"lat": 59.1245, "lon": 11.3877, "presisjon": "sted"}, "Ed": {"lat": 58.9125, "lon": 11.934, "presisjon": "sted", "merknad": "Grenseovergang. Kortene sier «fra Ed»."}, "Strömstad": {"lat": 58.9377, "lon": 11.1736, "presisjon": "sted", "merknad": "Grenseovergang."}, "Kjesäter": {"lat": 59.0446, "lon": 15.9148, "presisjon": "sted", "merknad": "Mottaksleiren ved Vingåker, der alle ble registrert."}, "Pålsboda": {"lat": 59.0651, "lon": 15.3373, "presisjon": "sted"}, "Stockholm": {"lat": 59.3251, "lon": 18.071, "presisjon": "sted"}, "Västerås": {"lat": 59.611, "lon": 16.5463, "presisjon": "sted"}, "Rättvik": {"lat": 60.8837, "lon": 15.1226, "presisjon": "sted"}, "Åkeshov": {"lat": 59.3398, "lon": 17.9268, "presisjon": "sted", "merknad": "Norsk skoleinternat i Bromma."}, "Rönninge": {"lat": 59.1939, "lon": 17.7484, "presisjon": "sted", "merknad": "Rostorp og Lillehem."}, "Ulvsunda": {"lat": 59.3374, "lon": 17.96, "presisjon": "sted"}, "Mossebo": {"lat": 57.5388, "lon": 13.6867, "presisjon": "omtrentlig", "merknad": "Sambandsleir. Plassert ved grenda Mossebo like ved Öreryd i Gislaved, en mil fra Öreryd-leiren."}, "Färnabruk": {"lat": 59.7824, "lon": 15.8599, "presisjon": "sted", "merknad": "Färna i Skinnskatteberg."}, "Holmarudden": {"lat": 62.5475, "lon": 15.845, "presisjon": "omtrentlig", "merknad": "Pensjonat ved Erikslund vest for Ånge, der Borgsjön og Ljungan møtes. Sambandsutdanning."}, "Hedemora": {"lat": 60.2785, "lon": 15.987, "presisjon": "sted"}, "Aspeboda": {"lat": 60.56, "lon": 15.4918, "presisjon": "sted", "merknad": "Hilda og Else Viola bodde privat her. Kjell og kona dro tilbake nesten hvert år."}, "Stråtenbo": {"lat": 60.577, "lon": 15.4611, "presisjon": "sted", "merknad": "Norsk innkvartering i Aspeboda, i gangavstand fra kirken."}, "Skålmyra": {"lat": 60.4545, "lon": 15.6005, "presisjon": "sted", "merknad": "Skålmyra i Torsång, Borlänge."}, "Uppsala": {"lat": 59.8586, "lon": 17.6387, "presisjon": "sted"}}, "ruter": [{"id": "I19", "navn": "Helge Gotfred Stenmark", "aar": "1920-1978", "farge": "#257de0", "stopp": [{"sted": "Halden", "dato": "", "tekst": ""}, {"sted": "Ed", "dato": "30.9.1943", "tekst": "Over grensa"}, {"sted": "Kjesäter", "dato": "2.10.1943", "tekst": "Registrert, flyktningnr. 21337"}, {"sted": "Pålsboda", "dato": "8.10.1943", "tekst": ""}, {"sted": "Stockholm", "dato": "25.10.1943", "tekst": "Stramaljevägen 17, senere Stadsgården 18"}, {"sted": "Västerås", "dato": "18.3.1944", "tekst": "Hos frisørmester Jansson, Storagatan 36"}]}, {"id": "I8", "navn": "Erling Adolf Olsen", "aar": "1917-2001", "farge": "#f47230", "stopp": [{"sted": "Halden", "dato": "", "tekst": ""}, {"sted": "Strömstad", "dato": "7.3.1944", "tekst": "Over grensa med Malfrid og døtrene"}, {"sted": "Kjesäter", "dato": "8.3.1944", "tekst": "Registrert, flyktningnr. 25292"}, {"sted": "Rättvik", "dato": "24.3.1944", "tekst": ""}, {"sted": "Åkeshov", "dato": "1.4.1944", "tekst": "Norsk skoleinternat"}, {"sted": "Rönninge", "dato": "6.7.1944", "tekst": "Rostorp"}, {"sted": "Ulvsunda", "dato": "7.7.1944", "tekst": "Barrstigen 46"}, {"sted": "Mossebo", "dato": "18.7.1944", "tekst": "Også stemplet 20.8.1944"}, {"sted": "Färnabruk", "dato": "15.9.1944", "tekst": ""}, {"sted": "Holmarudden", "dato": "13.1.1945", "tekst": "Siste stempel før NORGE mai 1945"}]}, {"id": "I9", "navn": "Malfrid Viktoria Mathiassen", "aar": "1917-2005", "farge": "#00b894", "stopp": [{"sted": "Halden", "dato": "", "tekst": ""}, {"sted": "Strömstad", "dato": "7.3.1944", "tekst": "Over grensa med Erling og døtrene"}, {"sted": "Kjesäter", "dato": "8.3.1944", "tekst": "Registrert, flyktningnr. 25293"}, {"sted": "Rättvik", "dato": "", "tekst": "Hos Thunberg"}, {"sted": "Hedemora", "dato": "30.3.1944", "tekst": "Grådö pensjonat"}, {"sted": "Rönninge", "dato": "28.6.1944", "tekst": "Rostorp, fra 1.10.1944 c/o Klaeson, Lillehem"}, {"sted": "Halden", "dato": "8.6.1945", "tekst": "NORGE 8.6.1945"}]}, {"id": "I16", "navn": "Oskar Andreas Otto Stenmark", "aar": "1898-1971", "farge": "#f2a600", "stopp": [{"sted": "Halden", "dato": "", "tekst": "Tistedalsgata 9"}, {"sted": "Ed", "dato": "28.9.1944", "tekst": "Over grensa med Hilda, Aage og Kjell"}, {"sted": "Kjesäter", "dato": "1.10.1944", "tekst": "Registrert, flyktningnr. 34088"}, {"sted": "Stråtenbo", "dato": "6.10.1944", "tekst": ""}, {"sted": "Halden", "dato": "juni 1945", "tekst": "NORGE juni 1945"}]}, {"id": "I26", "navn": "Hilda Kaspara Jacobsen", "aar": "1895-1946", "farge": "#ee7fac", "stopp": [{"sted": "Halden", "dato": "", "tekst": "Tistedalsgata 9"}, {"sted": "Ed", "dato": "28.9.1944", "tekst": ""}, {"sted": "Kjesäter", "dato": "1.10.1944", "tekst": "Registrert, flyktningnr. 34089"}, {"sted": "Hedemora", "dato": "4.10.1944", "tekst": "Familieforlegningen"}, {"sted": "Aspeboda", "dato": "28.10.1944", "tekst": "Hos E. E. Anderson, fra 21.11.1944 hos Andersson"}, {"sted": "Halden", "dato": "juni 1945", "tekst": "Hjem i juni 1945"}]}, {"id": "I17", "navn": "Aage Bernhardt Stenmark", "aar": "1922-1997", "farge": "#008a17", "stopp": [{"sted": "Halden", "dato": "", "tekst": "Tistedalsgata 9"}, {"sted": "Ed", "dato": "28.9.1944", "tekst": ""}, {"sted": "Kjesäter", "dato": "1.10.1944", "tekst": "Registrert, flyktningnr. 34090"}, {"sted": "Stråtenbo", "dato": "5.10.1944", "tekst": ""}, {"sted": "Skålmyra", "dato": "30.10.1944", "tekst": ""}, {"sted": "Stråtenbo", "dato": "22.11.1944", "tekst": "Også stemplet 18.1.1945"}, {"sted": "Stockholm", "dato": "5.2.1945", "tekst": "Avd. 682, Box 7304, feltpostadresse for en lukket avdeling"}, {"sted": "Holmarudden", "dato": "17.3.1945", "tekst": ""}, {"sted": "Stråtenbo", "dato": "6.4.1945", "tekst": ""}, {"sted": "Aspeboda", "dato": "19.5.1945", "tekst": "Giftet seg med Else Viola (kirken etter MyHeritage)"}, {"sted": "Halden", "dato": "juni 1945", "tekst": "NORGE juni 1945"}]}, {"id": "I6", "navn": "Kjell Albert Stenmark", "aar": "1926-2016", "farge": "#6a4ce2", "stopp": [{"sted": "Halden", "dato": "", "tekst": "Tistedalsgata 9"}, {"sted": "Ed", "dato": "28.9.1944", "tekst": ""}, {"sted": "Kjesäter", "dato": "1.10.1944", "tekst": "Registrert, flyktningnr. 34091"}, {"sted": "Stråtenbo", "dato": "5.10.1944", "tekst": "Eneste stempel på kortet"}, {"sted": "Halden", "dato": "juni 1945", "tekst": "NORGE juni 1945"}]}, {"id": "I91", "navn": "Else Viola Nilsen", "aar": "f. 1918", "farge": "#ec4647", "stopp": [{"sted": "Strömstad", "dato": "27.3.1944", "tekst": "Over grensa alene, med én krone"}, {"sted": "Uppsala", "dato": "", "tekst": ""}, {"sted": "Aspeboda", "dato": "1.12.1944", "tekst": "Hos Erik Andersen"}, {"sted": "Halden", "dato": "6.6.1945", "tekst": "NORGE 6.6.1945"}]}]};</script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script>/* Flukten til Sverige: én rute per person, steder som ringer med popup. */
+(function () {
+  const D = window.FLUKT;
+  const el = document.getElementById("kart");
+  if (!D || !el || !window.L) return;
+  const kart = L.map(el, { zoomSnap: 0.5, scrollWheelZoom: false });
+  kart.on("focus click", () => kart.scrollWheelZoom.enable());
+  L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    maxZoom: 18, attribution: "© OpenStreetMap-bidragsytere",
+  }).addTo(kart);
+  const e = (s) => String(s == null ? "" : s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+  // Hvem var hvor: samles per sted til popupene
+  const besok = {};
+  for (const r of D.ruter) for (const s of r.stopp) (besok[s.sted] = besok[s.sted] || []).push({ r, s });
+
+  // Små forskyvninger så linjer som går mellom samme steder, ikke ligger oppå hverandre
+  const n = D.ruter.length;
+  const lag = {};
+  D.ruter.forEach((r, i) => {
+    const dx = (i - (n - 1) / 2) * 0.012;
+    const pkt = r.stopp.filter((s) => D.steder[s.sted]).map((s) => [D.steder[s.sted].lat + dx * 0.5, D.steder[s.sted].lon + dx]);
+    const linje = L.polyline(pkt, { color: r.farge, weight: 2.5, opacity: 0.9 })
+      .bindTooltip(e(r.navn), { sticky: true });
+    lag[r.id] = linje.addTo(kart);
+  });
+
+  const alle = [];
+  for (const [navn, s] of Object.entries(D.steder)) {
+    if (!besok[navn]) continue;
+    const omtrent = s.presisjon === "omtrentlig";
+    const rader = besok[navn].map(({ r, s }) =>
+      `<li><span class="flukt-strek" style="background:${r.farge}"></span><a href="personer/${r.id}.html">${e(r.navn)}</a> `
+      + `<span class="etikett">${e(s.dato)}</span>${s.tekst ? " " + e(s.tekst) : ""}</li>`).join("");
+    const m = L.circleMarker([s.lat, s.lon], {
+      radius: 7, color: "#1f2933", weight: 2, fillColor: "#ffffff", fillOpacity: 1, dashArray: omtrent ? "3 3" : null,
+    }).bindPopup(`<div class="kart-popup"><h3>${e(navn)}</h3>${s.merknad ? `<p class="etikett">${e(s.merknad)}</p>` : ""}`
+      + `${omtrent ? '<p class="etikett">Omtrentlig plassering.</p>' : ""}<ul>${rader}</ul></div>`, { maxWidth: 340 })
+      .bindTooltip(e(navn), { direction: "top", offset: [0, -6] });
+    m.addTo(kart);
+    alle.push([s.lat, s.lon]);
+  }
+  kart.fitBounds(L.latLngBounds(alle).pad(0.08));
+
+  document.querySelectorAll(".flukt-valg input").forEach((b) => b.addEventListener("change", () => {
+    const l = lag[b.dataset.id];
+    if (b.checked) l.addTo(kart); else kart.removeLayer(l);
+  }));
+})();
+</script>
+</main>
+<footer class="bunn"><div>Bygget 12.12.2026 fra tekstfilene i repoet «slekt».
+Levende personer og personer født etter 1926 er ikke med.</div></footer>
+</body>
+</html>

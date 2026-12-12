@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>«Hedevig» | Slekta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap">
+<link rel="stylesheet" href="../stil.css">
+<script>document.documentElement.classList.add("js")</script>
+
+<script src="../lysbilde.js" defer></script>
+</head>
+<body class="">
+<header class="topp"><div class="topp-indre">
+<a class="merke" href="../index.html">Slekta</a>
+<button type="button" class="meny-knapp" aria-expanded="false" aria-controls="hovedmeny">Meny</button>
+<div class="menyer" id="hovedmeny">
+<nav class="meny" aria-label="Hovedmeny"><a href="../index.html">Fortellinger</a><a href="../vifte.html">Vifta</a><a href="../tre.html">Treet</a><a href="../kart.html">Kartet</a><a href="../flukt.html">Flukten</a><a href="../personer/index.html">Personer</a><a href="../skuter/index.html" aria-current="page">Skutene</a><a href="../bilder.html">Bilder</a><a href="../tall.html">I tall</a></nav>
+<details class="arbeidsbord"><summary>Arbeidsbord</summary>
+<nav class="arbeid-lenker" aria-label="Arbeidsbord"><a href="../kilder.html">Kilder</a><a href="../spor.html">Spor</a><a href="../logg.html">Logg</a></nav></details>
+
+</div>
+</div></header>
+<script>
+(function () {
+  var k = document.querySelector(".meny-knapp"), t = document.querySelector(".topp");
+  var d = document.querySelector(".arbeidsbord");
+  k.addEventListener("click", function () {
+    var apen = t.classList.toggle("apen");
+    k.setAttribute("aria-expanded", String(apen));
+    if (apen) d.open = true;
+  });
+  document.addEventListener("click", function (e) { if (d.open && !d.contains(e.target) && !matchMedia("(max-width: 760px)").matches) d.open = false; });
+})();
+</script>
+<main>
+<p class="smal"><a href="index.html">Alle skutene</a></p><article class="skuteside"><div class="skuteside-hode"><span class="skutemerke stor trolig tegning" title="Tegning av en bark, ikke et bilde av akkurat denne skuta: tre master, råseil på de to forreste og gaffelseil på den akterste"><svg class="rigg" viewBox="0 0 80 52" aria-hidden="true"><path class="skrog" d="M7 40 L73 37 L67 48 L13 48 Z"/><line class="mast" x1="71" y1="38" x2="79" y2="33"/><polygon class="seil" points="59.0,14.0 78.5,33.5 61.0,36"/><line class="mast" x1="58" y1="9" x2="58" y2="40"/><polygon class="seil" points="48.5,34.0 67.5,34.0 66.5,27.2 49.5,27.2"/><polygon class="seil" points="50.3,26.0 65.7,26.0 64.7,19.2 51.3,19.2"/><polygon class="seil" points="52.1,18.0 63.9,18.0 62.9,11.2 53.1,11.2"/><line class="mast" x1="43" y1="6" x2="43" y2="40"/><polygon class="seil" points="33.5,34.0 52.5,34.0 51.5,26.2 34.5,26.2"/><polygon class="seil" points="35.3,25.0 50.7,25.0 49.7,17.2 36.3,17.2"/><polygon class="seil" points="37.1,16.0 48.9,16.0 47.9,8.2 38.1,8.2"/><line class="mast" x1="28" y1="13" x2="28" y2="40"/><polygon class="seil" points="27.4,17.0 17.0,13.0 15.0,35.0 27.4,35.0"/></svg><span class="merke-tekst">trolig bark</span></span><div><h1>«Hedevig»</h1><p class="skute-type">Bark av tre, bygget 1853 i Jeløya ved Moss. <span class="dempet">En bark har tre master, råseil på de to forreste og gaffelseil på den akterste.</span></p><p><span class="etikett">Drektighet</span> 240 kommerselester, 487 brutto registertonn, 472 netto registertonn</p><p><span class="etikett">Hjemsted</span> Moss 1853-91, Fredrikshald 1891-94, Fredrikstad 1894-1900</p><p><span class="etikett">Rederi</span> M. Peterson &amp; Søn 1853-72, R. M. Peterson 1872-91, C. Wiel-Gedde 1891-92, Joh. Spørck 1892-93, Brødr. Bergh, Lauritz Schübeler 1894-96</p><p><span class="etikett">Førere</span> H. C. Torgersen 1856, 1864 og 1872, M. Christiansen 1876, Nerdrum, E. Pettersen 1888, H. Berg 1890 og 1898, O. J. Graff til 1900</p><p><span class="etikett">Fart</span> Trelastfart på Canadas østkyst (Malmstein)</p><p><span class="etikett">Mål</span> 136 x 31 x 16,7 fot (1888)</p><p><span class="etikett">Skjebne</span> Strandet i orkan på Fetlar på Shetland i februar 1900, i ballast fra London til Fredrikstad. Malmstein har 16. februar, Engebretsen (S1211) 17.</p><p class="skute-trolig">Trolig denne skuta: ikke alt i kildene stemmer.</p><details class="reise-kilder"><summary>Notat</summary><p>Eneste «Hedevig» i Klasseregisteret 1872. Hun hørte hjemme i Moss, og Hans mønstret på i Fredrikstad. I 1888 står hun med 487 tonn. Engebretsen (S1211) har henne som «Hedvig» på 501 tonn, i Fredrikstad fra 1894. O. J. Graff, som førte henne da, var senere skipper på «Romance» da Mads seilte med henne. Malmstein-registeret (S1243) kaller henne fullrigger, Klasseregisteret bark. Hun kan ha vært rigget ned til bark med årene.</p></details><p class="sam-kilde">Kilde: <a href="../kilder.html#S1188">Klasseregister over norske Skibe. 1872 Vol. 7 (Det Norske Veritas)</a>, s. 115, nr. 129; <a href="../kilder.html#S1220">Klasseregister over norske Skibe. 1888 Vol. 23 (Det Norske Veritas)</a>, bokstav H, nr. 86; <a href="../kilder.html#S1211">Knut W. Engebretsen, «Fredrikstadskuter på de syv hav. Seilskipsfarten i Fredrikstad fra 1800 til 1937» (1999)</a>, s. 183 (register nr. 266, «Hedvig»); <a href="../kilder.html#S1243">Norsk Maritimt Museum, Seilskipsregister (Petter Malmsteins seilskuteregister), «HEDEVIG», fullrigger 1853</a>, <a href="https://digitaltmuseum.no/021176794167/hedevig-1853">lenke</a></p></div></div><section class="om-bord"><h2>Om bord <span class="etikett">1 i slekta, fra sjøfartsrullene og mønstringene</span></h2><ul class="om-bord-liste"><li class="om-bord-person"><div><a href="../personer/I446.html">Hans Mathiassen</a> <span class="etikett">1853-1922</span></div><ul><li><a href="../personer/I446.html#reise4">5.3.1872 til november 1872</a> <span class="dempet">bark, Fredrikstad til Antwerpen</span> <span class="reise-trolig">trolig</span></li></ul></li></ul></section></article>
+</main>
+<footer class="bunn"><div>Bygget 12.12.2026 fra tekstfilene i repoet «slekt».
+Levende personer og personer født etter 1926 er ikke med.</div></footer>
+</body>
+</html>

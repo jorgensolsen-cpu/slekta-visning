@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>«Solertia» | Slekta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap">
+<link rel="stylesheet" href="../stil.css">
+<script>document.documentElement.classList.add("js")</script>
+
+<script src="../lysbilde.js" defer></script>
+</head>
+<body class="">
+<header class="topp"><div class="topp-indre">
+<a class="merke" href="../index.html">Slekta</a>
+<button type="button" class="meny-knapp" aria-expanded="false" aria-controls="hovedmeny">Meny</button>
+<div class="menyer" id="hovedmeny">
+<nav class="meny" aria-label="Hovedmeny"><a href="../index.html">Fortellinger</a><a href="../vifte.html">Vifta</a><a href="../tre.html">Treet</a><a href="../kart.html">Kartet</a><a href="../flukt.html">Flukten</a><a href="../personer/index.html">Personer</a><a href="../skuter/index.html" aria-current="page">Skutene</a><a href="../bilder.html">Bilder</a><a href="../tall.html">I tall</a></nav>
+<details class="arbeidsbord"><summary>Arbeidsbord</summary>
+<nav class="arbeid-lenker" aria-label="Arbeidsbord"><a href="../kilder.html">Kilder</a><a href="../spor.html">Spor</a><a href="../logg.html">Logg</a></nav></details>
+
+</div>
+</div></header>
+<script>
+(function () {
+  var k = document.querySelector(".meny-knapp"), t = document.querySelector(".topp");
+  var d = document.querySelector(".arbeidsbord");
+  k.addEventListener("click", function () {
+    var apen = t.classList.toggle("apen");
+    k.setAttribute("aria-expanded", String(apen));
+    if (apen) d.open = true;
+  });
+  document.addEventListener("click", function (e) { if (d.open && !d.contains(e.target) && !matchMedia("(max-width: 760px)").matches) d.open = false; });
+})();
+</script>
+<main>
+<p class="smal"><a href="index.html">Alle skutene</a></p><article class="skuteside"><div class="skuteside-hode"><span class="skutemerke stor foto" title="Solertia: fotografi av akvarell, Østfold fylkes billedarkiv (Østfoldmuseene), ØFB.CLA.UNR.01215"><a class="lys" data-gruppe="skuter" data-tekst="&lt;strong&gt;«Solertia»&lt;/strong&gt;fotografi av akvarell, Akvarell signert Andreas Gundersen Lind (1815-1885), London. Museet daterer den til 1875&lt;span class=&quot;kreditering&quot;&gt;Foto: Andreas Gundersen Lind / Østfold fylkes billedarkiv. CC BY-NC-ND 4.0&lt;/span&gt;" href="../bilder/1875%20Solertia%20af%20Fredrikshald%20akvarell%20A%20G%20Lind%20sorthvitt.jpg"><img src="../bilder/1875%20Solertia%20af%20Fredrikshald%20akvarell%20A%20G%20Lind%20sorthvitt.jpg" alt="Solertia: fotografi av akvarell, Østfold fylkes billedarkiv (Østfoldmuseene), ØFB.CLA.UNR.01215" loading="lazy"></a><span class="merke-kred">Foto: Andreas Gundersen Lind / Østfold fylkes billedarkiv. CC BY-NC-ND 4.0</span></span><div><h1>«Solertia»</h1><p class="skute-type">Bark, bygget 1838 i Gamle Carleby (Kokkola), Finland. <span class="dempet">En bark har tre master, råseil på de to forreste og gaffelseil på den akterste.</span></p><p class="skute-rigg"><svg class="rigg" viewBox="0 0 80 52" aria-hidden="true"><path class="skrog" d="M7 40 L73 37 L67 48 L13 48 Z"/><line class="mast" x1="71" y1="38" x2="79" y2="33"/><polygon class="seil" points="59.0,14.0 78.5,33.5 61.0,36"/><line class="mast" x1="58" y1="9" x2="58" y2="40"/><polygon class="seil" points="48.5,34.0 67.5,34.0 66.5,27.2 49.5,27.2"/><polygon class="seil" points="50.3,26.0 65.7,26.0 64.7,19.2 51.3,19.2"/><polygon class="seil" points="52.1,18.0 63.9,18.0 62.9,11.2 53.1,11.2"/><line class="mast" x1="43" y1="6" x2="43" y2="40"/><polygon class="seil" points="33.5,34.0 52.5,34.0 51.5,26.2 34.5,26.2"/><polygon class="seil" points="35.3,25.0 50.7,25.0 49.7,17.2 36.3,17.2"/><polygon class="seil" points="37.1,16.0 48.9,16.0 47.9,8.2 38.1,8.2"/><line class="mast" x1="28" y1="13" x2="28" y2="40"/><polygon class="seil" points="27.4,17.0 17.0,13.0 15.0,35.0 27.4,35.0"/></svg><span class="etikett">Riggen på en bark, tegnet</span></p><p><span class="etikett">Drektighet</span> 218½ kommerselester</p><p><span class="etikett">Hjemsted</span> Fredrikshald og Sarpsborg</p><p><span class="etikett">Rederi</span> P. Anker og Brødrene Amundsen. Byttet bort mot barken «Borghild» i 1877</p><p><span class="etikett">Førere</span> Jens og Carl Amundsen, C. Amundsen 1865 og 1872, H. Schrøder 1873, senere Olaus Olsen, Schrader og Stenbryggen</p><p class="dempet">Bildet: fotografi av akvarell, Akvarell signert Andreas Gundersen Lind (1815-1885), London. Museet daterer den til 1875, Østfold fylkes billedarkiv (Østfoldmuseene), ØFB.CLA.UNR.01215.</p><details class="reise-kilder"><summary>Notat</summary><p>Skuta Johan Petter rømte fra i Saguenay i 1872. Akvarellen er malt tre år etter, med Olaus Olsen som fører. Malmstein har Just Schrader som fører fra 1873, der Klasseregisteret 1873 har H. Schrøder.</p></details><p class="sam-kilde">Kilde: <a href="../kilder.html#S1187">Klasseregister over norske Skibe. 1865 Vol. 1 (Det Norske Veritas)</a>, s. 178, nr. 112; <a href="../kilder.html#S1188">Klasseregister over norske Skibe. 1872 Vol. 7 (Det Norske Veritas)</a>, s. 213, nr. 137; <a href="../kilder.html#S1189">Klasseregister over norske Skibe. 1873 Vol. 8 (Det Norske Veritas)</a>, s. 225, nr. 147; <a href="../kilder.html#S1184">Ingebret Aas: Roald Amundsens stamfedre. Den gamle skipperslekt på Hvaler, Kåre-Hornes og Vesten. Sarpsborg: Frank Varding&#x27;s trykkeri, 1941</a>, s. 18 og 21; <a href="../kilder.html#S1201">Norsk Maritimt Museum, Seilskipsregister (Petter Malmsteins seilskuteregister), «SOLERTIA», bark 1838</a>, <a href="https://digitaltmuseum.no/021176798523/solertia-1838">lenke</a></p></div></div><section class="om-bord"><h2>Om bord <span class="etikett">1 i slekta, fra sjøfartsrullene og mønstringene</span></h2><ul class="om-bord-liste"><li class="om-bord-person"><div><a href="../personer/I41.html">Johan Petter Stenmark</a> <span class="etikett">1838-1873</span></div><ul><li><a href="../personer/I41.html#reise9">7.4.1865 til 19.9.1866</a> <span class="dempet">bark, Sarpsborg til London</span></li><li><a href="../personer/I41.html#reise11">18.3.1867 til 4.8.1868</a> <span class="dempet">bark, Sarpsborg til Antwerpen</span></li><li><a href="../personer/I41.html#reise14">15.3.1870 til 7.1.1871</a> <span class="dempet">bark, Sarpsborg til Quebec</span></li><li><a href="../personer/I41.html#reise15">24.3.1871 til 7.10.1871</a> <span class="dempet">bark, Sarpsborg til London</span></li><li><a href="../personer/I41.html#reise17">16.3.1872 til juli 1872</a> <span class="dempet">bark, Sarpsborg til Amerika (Saguenay), rømte</span></li></ul></li></ul></section></article>
+</main>
+<footer class="bunn"><div>Bygget 12.12.2026 fra tekstfilene i repoet «slekt».
+Levende personer og personer født etter 1926 er ikke med.</div></footer>
+</body>
+</html>

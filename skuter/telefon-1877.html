@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>«Telefon» | Slekta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap">
+<link rel="stylesheet" href="../stil.css">
+<script>document.documentElement.classList.add("js")</script>
+
+<script src="../lysbilde.js" defer></script>
+</head>
+<body class="">
+<header class="topp"><div class="topp-indre">
+<a class="merke" href="../index.html">Slekta</a>
+<button type="button" class="meny-knapp" aria-expanded="false" aria-controls="hovedmeny">Meny</button>
+<div class="menyer" id="hovedmeny">
+<nav class="meny" aria-label="Hovedmeny"><a href="../index.html">Fortellinger</a><a href="../vifte.html">Vifta</a><a href="../tre.html">Treet</a><a href="../kart.html">Kartet</a><a href="../flukt.html">Flukten</a><a href="../personer/index.html">Personer</a><a href="../skuter/index.html" aria-current="page">Skutene</a><a href="../bilder.html">Bilder</a><a href="../tall.html">I tall</a></nav>
+<details class="arbeidsbord"><summary>Arbeidsbord</summary>
+<nav class="arbeid-lenker" aria-label="Arbeidsbord"><a href="../kilder.html">Kilder</a><a href="../spor.html">Spor</a><a href="../logg.html">Logg</a></nav></details>
+
+</div>
+</div></header>
+<script>
+(function () {
+  var k = document.querySelector(".meny-knapp"), t = document.querySelector(".topp");
+  var d = document.querySelector(".arbeidsbord");
+  k.addEventListener("click", function () {
+    var apen = t.classList.toggle("apen");
+    k.setAttribute("aria-expanded", String(apen));
+    if (apen) d.open = true;
+  });
+  document.addEventListener("click", function (e) { if (d.open && !d.contains(e.target) && !matchMedia("(max-width: 760px)").matches) d.open = false; });
+})();
+</script>
+<main>
+<p class="smal"><a href="index.html">Alle skutene</a></p><article class="skuteside"><div class="skuteside-hode"><span class="skutemerke stor trolig tegning" title="Tegning av en fullrigger, ikke et bilde av akkurat denne skuta: tre master med råseil på alle"><svg class="rigg" viewBox="0 0 80 52" aria-hidden="true"><path class="skrog" d="M7 40 L73 37 L67 48 L13 48 Z"/><line class="mast" x1="71" y1="38" x2="79" y2="33"/><polygon class="seil" points="59.0,14.0 78.5,33.5 61.0,36"/><line class="mast" x1="58" y1="9" x2="58" y2="40"/><polygon class="seil" points="48.5,34.0 67.5,34.0 66.5,27.2 49.5,27.2"/><polygon class="seil" points="50.3,26.0 65.7,26.0 64.7,19.2 51.3,19.2"/><polygon class="seil" points="52.1,18.0 63.9,18.0 62.9,11.2 53.1,11.2"/><line class="mast" x1="43" y1="6" x2="43" y2="40"/><polygon class="seil" points="33.5,34.0 52.5,34.0 51.5,26.2 34.5,26.2"/><polygon class="seil" points="35.3,25.0 50.7,25.0 49.7,17.2 36.3,17.2"/><polygon class="seil" points="37.1,16.0 48.9,16.0 47.9,8.2 38.1,8.2"/><line class="mast" x1="28" y1="12" x2="28" y2="40"/><polygon class="seil" points="27.4,28.0 18.0,24.0 16.0,35.0 27.4,35.0"/><polygon class="seil" points="18.5,34.0 37.5,34.0 36.5,28.2 19.5,28.2"/><polygon class="seil" points="20.3,27.0 35.7,27.0 34.7,21.2 21.3,21.2"/><polygon class="seil" points="22.1,20.0 33.9,20.0 32.9,14.2 23.1,14.2"/></svg><span class="merke-tekst">trolig fullrigger</span></span><div><h1>«Telefon»</h1><p class="skute-type">Fullrigger av tre, bygget 1877 i Annapolis, Nova Scotia. <span class="dempet">En fullrigger har tre master med råseil på alle.</span></p><p><span class="etikett">Drektighet</span> 1175 brutto registertonn, 1069 netto registertonn</p><p><span class="etikett">Tidligere navn</span> Louisa Whitman (kanadisk)</p><p><span class="etikett">Hjemsted</span> Porsgrunn 1877-1901, Tønsberg 1901-02</p><p><span class="etikett">Rederi</span> Axel J. Myhre 1885-1901 (A/S Hudson), A. Haakonsen 1901-02</p><p><span class="etikett">Førere</span> C. Olsen 1877-80, C. Pedersen 1880-82, E. Tønnesen 1882-87, C. A. Pettersen 1887-90 og 1892-98, K. Jacobsen 1890-92, O. G. Monsen 1898-1900, O. Haakonsen 1900-01, A. Thorsen 1901-02</p><p><span class="etikett">Mål</span> 185 x 34,7 x 21,5 fot</p><p><span class="etikett">Skjebne</span> Gikk fra Sabine Pass i Texas 7.6.1902 med pitchpine og anløp Norfolk i Virginia. Mistet riggen, sprang lekk og kantret i Nord-Atlanteren i november 1902. Tretten omkom, og vraket drev i land på Azorene (S1240).</p><p class="skute-trolig">Trolig denne skuta: ikke alt i kildene stemmer.</p><details class="reise-kilder"><summary>Notat</summary><p>Begge bind av hovedrulla har «Telefon» fra Porsgrunn 4. oktober 1877. Malmstein-registeret har tre skuter med navnet, og bare denne fantes da. De to andre ble bygget i 1878. Hun var bygget i Nova Scotia samme år og hadde Porsgrunn som hjemsted fra 1877, «Porsgrunns største skip i 1884». Klasseregisteret 1877 har henne ikke, trolig fordi hun nettopp var kjøpt. Trolig og ikke sikker, fordi rulla verken har skipper eller størrelse, og journalene i Porsgrunn er ikke lest. Bilde er ikke funnet.</p></details><p class="sam-kilde">Kilde: <a href="../kilder.html#S1240">Norsk Maritimt Museum, Seilskipsregister (Petter Malmsteins seilskuteregister), «TELEFON», fullrigger 1877</a>, <a href="https://digitaltmuseum.no/021176799066/telefon-1877">lenke</a></p></div></div><section class="om-bord"><h2>Om bord <span class="etikett">1 i slekta, fra sjøfartsrullene og mønstringene</span></h2><ul class="om-bord-liste"><li class="om-bord-person"><div><a href="../personer/I446.html">Hans Mathiassen</a> <span class="etikett">1853-1922</span></div><ul><li><a href="../personer/I446.html#reise13">4.10.1877 til 31.10.1879</a> <span class="dempet">fullrigger, Porsgrunn til Liverpool</span> <span class="reise-trolig">trolig</span></li></ul></li></ul></section></article>
+</main>
+<footer class="bunn"><div>Bygget 12.12.2026 fra tekstfilene i repoet «slekt».
+Levende personer og personer født etter 1926 er ikke med.</div></footer>
+</body>
+</html>

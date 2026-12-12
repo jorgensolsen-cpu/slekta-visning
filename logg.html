@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Logg | Slekta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap">
+<link rel="stylesheet" href="stil.css">
+<script>document.documentElement.classList.add("js")</script>
+
+
+</head>
+<body class="">
+<header class="topp"><div class="topp-indre">
+<a class="merke" href="index.html">Slekta</a>
+<button type="button" class="meny-knapp" aria-expanded="false" aria-controls="hovedmeny">Meny</button>
+<div class="menyer" id="hovedmeny">
+<nav class="meny" aria-label="Hovedmeny"><a href="index.html">Fortellinger</a><a href="vifte.html">Vifta</a><a href="tre.html">Treet</a><a href="kart.html">Kartet</a><a href="flukt.html">Flukten</a><a href="personer/index.html">Personer</a><a href="skuter/index.html">Skutene</a><a href="bilder.html">Bilder</a><a href="tall.html">I tall</a></nav>
+<details class="arbeidsbord" data-aktiv><summary>Arbeidsbord</summary>
+<nav class="arbeid-lenker" aria-label="Arbeidsbord"><a href="kilder.html">Kilder</a><a href="spor.html">Spor</a><a href="logg.html" aria-current="page">Logg</a></nav></details>
+
+</div>
+</div></header>
+<script>
+(function () {
+  var k = document.querySelector(".meny-knapp"), t = document.querySelector(".topp");
+  var d = document.querySelector(".arbeidsbord");
+  k.addEventListener("click", function () {
+    var apen = t.classList.toggle("apen");
+    k.setAttribute("aria-expanded", String(apen));
+    if (apen) d.open = true;
+  });
+  document.addEventListener("click", function (e) { if (d.open && !d.contains(e.target) && !matchMedia("(max-width: 760px)").matches) d.open = false; });
+})();
+</script>
+<main>
+<h1>Logg</h1><div class="smal"><p>Nyeste øverst. Én overskrift per dag, korte punkter om hva som er gjort og hvorfor.</p>
+<h2>2026-12-11</h2>
+<ul>
+<li>Klokkeren: Mads (I45) konfirmert 1895 (Glemmen eller Vestre Fredrikstad, må sjekkes i kirkeboka) og faren Hans (I446) seilmaker 1896 og 1901, etter Skipperens lesning av annotasjonsrulla. README og valider.py kjenner nå skuteregisteret <code>data/skuter.yaml</code>.</li>
+</ul>
+<h2>2026-12-10 (Klokkeren, kveld)</h2>
+<ul>
+<li>Johan Petter Stenmarks (I41) skuter identifisert i klasseregistrene på nb.no (1865, 1869, 1871-73), Malmstein-registeret, Aas («Roald Amundsens stamfedre», 1941) og «Sarpen»: «Peter Anker», «Richard», «Plutus», «Neptunus», «Solertia», «Vennern», «Barbarossa» og «Pehr». Han fulgte skipperen Schrøder/Schrader fra «Pehr» til «Solertia», på tvers av rederiene. Om det var Just Schrader, er ikke avgjort. Alle 17 reiser ligger i det nye feltet <code>reiser:</code>.</li>
+<li>Mads (I45) funnet i hovedrulla for Fredrikstad, patent 4549, med ti reiser. Jørgens far husket at huset hans var fullt av skutemalerier.</li>
+<li>Ny rolle: Skipperen tar sjøfolk og skuter (<code>notater/roller/skipperen.md</code>). Klokkeren har fått eget rollenotat.</li>
+</ul>
+<h2>2026-12-10</h2>
+<ul>
+<li>Tippoldeforeldrene (de 16). Seks subagenter leste kirkebøker, tellinger, emigrantprotokoller og aviser, én linje hver pluss aviser; fem andre la funnene inn med egne ID-serier (S1040-S1087, I1030-I1081, F1010-F1030), og fire skrev fortellingene som utkast. Viktigst: Albert Stenmarks mor var enke på Bergs fattigkasse i 1875 (Albert var ikke 2 år da faren forsvant, men minst 7); Fjordenes Blad 17.4.1875 skriver at folk mistenkte giftmordersken Sofie Johannesdatter for gartner Stenmarks død i 1871, men hun nektet (Claude leste først setningen som tilståelse; rettet av innleggeren); Ragnhild Halvorsens foreldre og ni søsken (navnet «Klöuman» i 1894); Karl Anton Henriksen fra Dals-Ed, statsløs i 1920, tilbake til Sverige alene i 1926; Olivias foreldre; Lillys dåp 8.4.1900 («Lili»); Bjarne Skram som telegrafistbarn; Embret Olsen Gotlund som «Amerikaner» til Omaha 1878.</li>
+<li>Eidskog bygdebok bind 2 (S22), fotografert av Jørgen: Godtlund s. 342, 349, 358-360 og Dalsetra s. 587-588. Ole Hansen fikk skjøte 1847, føderådet ble skrevet «iholdt Pen», Olia, Maren og Marthea dro til Amerika, Embret giftet seg inn på Dalsetra 1871 og datteren dro til Nebraska 1878. Vernede boksider ligger i <code>bilder/kilder/boker/</code> og vises bare privat (bygget utelater mappa som for aviser).</li>
+<li>Ny side <code>flukt.html</code>: flukten til Sverige 1943-1945 for åtte personer etter Kjesäter-kortene, data i <code>data/kart/flukt.yaml</code>.</li>
+<li>
+<p>Jørgen godkjente de åtte oldeforeldre-fortellingene. Om Helge og Inger på Fredriksten og Ottos andre kone: «Alt skal med.» Skammen hører til behandlingen kvinnene fikk etter krigen, ikke kvinnene.</p>
+</li>
+<li>
+<p>Oldeforeldrene, runde 1. Lest på skannet side: Olafs dåp 1889 (s. 96 nr. 35 i Idd), vielsen til Mads og Ragnhild 1916 (Mads var enkemann). Gamle arkivverket-bilder virker via media.digitalarkivet.no/kb..., så fem døde lenker har fått ny adresse. En subagent fant Otto og Hilda Stenmark i kirkebøker, tellinger og Kjesäter-kortene (flukt 28.9.1944). En annen fant 19 avisomtaler på nb.no: Alberts medalje 5.1.1948, Ragnhilds død 12.12.1949, Olaf som telefonformann, gravferdene. Avisutsnitt vises bare i det private bygget. Jørgens logger «Slekt generelt» og «Krigsårene» ligger i notater/; en tredje subagent sammenlignet dem med treet, og det som hadde arkivkilde eller var tydelig familiekunnskap er lagt inn (flyktningkortene for Erling, Malfrid, Helge, Aage og Else Viola, vielsen 1941). Helge og Inger på Fredriksten er holdt utenfor til Jørgen har bestemt seg. Alle åtte fortellingene er skrevet på nytt og står som utkast.</p>
+</li>
+<li>Kartet: ny side <code>kart.html</code> med slekta på 1905-kartet fra Halden Historisk, og <code>skript/kart.py</code> som kobler bosteder til parseller. De sju godkjente 1900-husstandene ligger på riktig parsell via bosteds-ID-en (Wielgården, Skippergaden 75 og 80, Storgaden 476, Blegergaden, Porsnæsgaden, Gamle Sørhaugen). En subagent leste eiendomsnumrene i 1910-tellingen: Violgaten 455 er Arbeidersamfundets bygning (Petter August var samfundsvært), Skippergaten 79 er skofabrikkbygningen der Ole og Marthe bodde, Urtegaten 543 (Lornts). Peder Ankers gate 307a er ikke tegnet i Halden Historisk og står på gatenivå. Gamle Sørhaugen 1865 (Stenmark, uten kilde) står på gatenivå. 28 bosteder i Idd og i gater utenfor 1901-matrikkelen er listet under kartet.</li>
+<li>Flere oppslag på Skram-linja. Signe Nilsen (I162) var ugift hele livet: i 1920 bor hun i Nedre Bankegate 30b som skotøyarbeiderske med Bjarne og sønnen Bjørn Egil Hansen (f. 1911, ny I1020, far Oskar Hansen ifølge vielsen 1933). Hun fikk også datteren Margit Lovise 1.4.1907 med steinhugger Karl Bergqvist fra Sverige (ny I1021, dåpen sett på skannet side). Fadder var styrmann Sevrin Nilsen, så han levde i 1907. Signe døde 7.4.1933 på kommunesykehuset av endocarditis lenta, «ug. vaskepike», bopel Østre Bankegate 23 (S1027, skannet side). Nye familier F1004 og F1005.</li>
+<li>Fredriksen-familien i Violgaten 1910 (S1002): Petter August «Samfundsvært», Kristian Reidar født 1901-03-23. Lilly står med 1900 som fødselsår, som må være feil. Lillys død 1980-05-09 bekreftet (S1005).</li>
+<li>Nye kilder S1026 (tellingen 1920 for Fredrikshald) og S1027.</li>
+<li>Bjarne Skrams utkast (I43) skrevet om etter oppslagene: dåp og uekte fødsel, farens død 1910, tellingen 1910 hos mormoren, vielsen 1927 og døden 1986. Fortsatt utkast til Jørgen har lest.</li>
+<li>Jørgen godkjente fortellingene for Erling (I8), Malfrid (I9), Olaf (I15), Esther (I47) og Mads (I45). De er de første som er <code>fortelling: ferdig</code> og vises i det offentlige bygget.</li>
+<li>En slektning mener Esther var den de kalte «tyttebærkjerringa». Ført som kallenavn med status sekundær og kilde S24, og som åpent spørsmål.</li>
+<li>Utsnitt vises nå på personsidene under kildelinja. Vielser vises som egen faktalinje med kilde og notat (før sto bare dato).</li>
+<li>Ny <code>skript/sjekk_lenker.py</code>. Første kjøring: 118 lenker, 111 virker, 7 døde. De døde er gamle arkivverket.no-lenker (URN-bilder fra 2006 og 2007, og to kb_read-lenker) i kildene S2, S3, S9, S12, S13, S18 og S26, lagret av MyHeritage. Nye adresser må finnes for hånd på Digitalarkivet. Python trengte certifi for sertifikatene (lagt i requirements.txt).</li>
+<li>Bjarne Skram (I43), sett på skannede sider av Claude etter Jørgens ja: født 6.5.1904, hjemmedøpt 27.5 og framstilt i kirken 5.6 (klokkerboka, S1023 s. 52 nr. 57). Begge datoene i treet og søket var altså riktige. Ført som uekte: foreldrene maskinist Bjarne Skram (I161) på Sørhalden og pike Signe Nilsen i Banken, Olsensgaard, var ikke gift (notat i F54). Vielsen med Lilly Fredriksen 19.2.1927 (S1025 s. 42 nr. 4): tilskjærer ved skofabrikk, Østre Bankegate 23; Lilly skotøyarbeider, Os allé 12. Død 9.4.1986 i Halden (S1005).</li>
+<li>Faren Bjarne Skram (I161) døde 8.5.1910 av «Tumor cerebri», ugift, tidligere maskinist, begravet 13.5 (S1024 s. 23 nr. 31). Merknaden nevner foreldrene Ole Skram og Antonette Karoline, så koblingen i treet holder.</li>
+<li>Utsnitt av de skannede radene er lagret i <code>bilder/kilder/</code> og koblet til sitatene med feltet <code>utsnitt</code>. Første gang; tidligere oppslag har ikke utsnitt.</li>
+<li>Aviser på Digitalarkivet lagt til i kildeserien for aviser, etter tips fra Jørgen.</li>
+</ul>
+<h2>2026-12-10</h2>
+<ul>
+<li>Svar fra Nasjonalarkivet samme dag på innsynsbegjæringen for Esther Sofie Olsens (I47) landssviksak, lnr. 1136/45, Halden politikammer (ref. 2026/24766, saksbehandler Leif Thingsrud, arkivar). Saken har ingen taushetsbelagte opplysninger og er fritt tilgjengelig på lesesalen i Oslo. Den er ikke skannet; alle person- og firmamappene i Landssvikarkivet skal etter planen bli tilgjengelige på Digitalarkivet om fem til seks år. Lesesalbestilling må inn minst to virkedager før besøket. Innholdet i saken er ikke kjent ennå, så hendelsen står fortsatt med status sekundær. Se SPOR.md.</li>
+</ul>
+<h2>2026-12-09 (natt)</h2>
+<p>Oppslag i Digitalarkivet gjort av Claude fra arbeidsområdet. Kirkebøker der den skannede siden er sett, har status sjekket; der bare transkripsjonen er lest, står de som sitert med lenke.</p>
+<ul>
+<li>Esther Sofie (I47) heter Esther Sofie Henriksen. Født 1897-07-30 på Kjøkøy («Kiøgøen»), døpt i Glemmen 1898-01-02 (S1008, s. 109 nr. 3, skannet side sett; transkripsjonen sier feilaktig 2. november). Foreldrene steinhugger Karl Anton Henriksen (f. 1869-09-14) og Olivia Mathilde Andreasdatter (f. 1867-07-25), begge født i Sverige, er nye personer I1009 og I1010 i familie F1002, med fem søsken av Esther fra tellingen 1910 i Glemmen (I1011 til I1015, S1009). Fila heter nå <code>I47-esther-sofie-henriksen.md</code>. Karl og Olivia er nye aner nr. 18 og 19: kjør <code>anetavle.py</code>.</li>
+<li>Vielsen til Olaf og Esther (F8) var 1916-12-16 i Idd, ikke 1914 (S1007, viede nr. 17 s. 336, skannet side sett). Olaf heter «Olaf Olsen Fagerli», skogsarbeider, konfirmert 1903. Edvard står som skogsarbeider. Esther står med «Exam. 1913» i stedet for konfirmasjon, og dåpen har merknaden «Intet samfund»: foreldrene sto trolig utenfor statskirken.</li>
+<li>Erlings dåp 1918-02-17 (S1007), fødested Idd. Mary Andrea (I274) født 1919-11-02, døpt 1919-12-25. Tellingen 1920 for Idd (S1010): familien på Herrebøkasa, Olaf skogsarbeider.</li>
+<li>Edvards dåp 1865 (S9, nr. 126) og Andreas dåp 1867 (S18, nr. 140) sett i skannet side, og vielsen 1886-12-30 i Vinger (S1011). Andreas foreldre bodde på Hauklien under Paulsmoen, og faren skrives Johannes Martensen. Speismark nevnes ikke. Edvards konfirmasjon 1879 (S1012) og tellingen 1875 på Godtland (S1013) lagt inn.</li>
+<li>Mads Mathiassen (I45) døde 1971-11-27 i Fredrikstad (S1005); han står i dødsregisteret uten mellomnavn. Første vielse 1905-12-17 med Nilsine Claudine Torsby (I475, S1014). Nilsine døde 1915-11-22 (S1016). Barna Harry Marentius (I1016) og Hans (I1017) er nye i F167. Tellingen 1910 (S1017): «Skipstømmermand tilsjøs», Borggaten 21. Andre vielse 1916-12-17 med Ragnhild Halvorsen (S1015). Ragnhild (I46) født 1885-08-14 i Fredrikstad (tellingen 1920, S1018).</li>
+<li>Jakob (I516) og Rutt Birgitte (I523) døpt 1923 og 1924 i Glemmen (S1019, transkripsjon). Lucy (I513) har trolig «Liessy Merione», f. 1919-10-12, i tellingen 1920.</li>
+<li>Nye kilder S1007 til S1019. Nye lenker i S9, S18 og S1005. Oppgavene idd-1875-6, idd-1875-7, vinger-1, vinger-2, dode-1951-5, glemmen-4, glemmen-5 og telling-fredrikstad-1 er løst.</li>
+<li>Dødsdatoer fra Døde 1951-2017 (S1005): Olaf Jørgen Olsen (I15) 1966-03-07 i Halden, 76 år; Esther Sofie Olsen (I47) 1975-02-07 i Halden, 77 år.</li>
+<li>Henriksen-familien bor i Samuelsdalen i Idd i 1920 (S1010). Karl Anton står der som «Karl Anton Hendriksen Hult», gråsteinsmurer. Olivia Mathilde er trolig den som flyttet fra Håby i Bohuslän til Idd i 1878, elleve år gammel (S1020, samme fødselsdato).</li>
+<li>Esther Sofie Olsen (f. 1897-07-30) står i registeret til Landssvikarkivet for Halden politikammer, lnr. 1136/45 (ny kilde S1021). Bare registeroppføringen er sett, ikke saken. Ført som hendelse med status sekundær.</li>
+<li>10.12.2026: Jørgen sendte innsynsbegjæring for landssviksaken til Esther (lnr. 1136/45) via Nasjonalarkivets skjema for landssviksaker.</li>
+<li>Ragnhild Halvorsen (I46) var trolig mor til John Ragnar Klouman, født utenfor ekteskap 15.2.1916, døpt 19.3.1916 i Vestre Fredrikstad, med Johan Jakob Sandengen som far (S1022, skannet side sett). Nye: I1018, I1019, F1003. Han bor ikke hos familien i 1920.</li>
+<li>Malfrids fødselsår 1913 i tellingen 1920 står slik på selve personseddelen; feilen er tellerens. Mads arbeidet i 1920 for A/S Glommens mekaniske verksted.</li>
+<li>Valideringen er ikke kjørt (Claude hadde bare de berørte filene). Kjør <code>valider.py</code> og <code>anetavle.py</code> før commit.</li>
+</ul>
+<h2>2026-12-09 (kveld)</h2>
+<ul>
+<li>Farmor (I9) heter nå Malfrid Viktoria Mathiassen. Jørgen: hun het Malfrid, og det fikk familien streng beskjed om. Maalfrid og Målfrid er alias, siden kildene og MyHeritage bruker dem; bildetitlene fra MyHeritage er beholdt som de var. Nye kilder sett av Jørgen: dåp i Glemmen (født 1917-09-12, døpt 1917-10-21, S1004), vielse med Erling 1941-09-13 i klokkerboka for Halden, bosted Skippergt. 6 (S1006, i F4), og død 2005-09-14 i Halden (S1005). Fortellingsutkastene for I9, I8, I45 og I46 er rettet. Oppgavene glemmen-6, dode-1951-7 og idd-1925-2 er løst.</li>
+<li>Nye personer: Sevrin Nilsen (I1001, styrmann, f. 1843 i Skanør) og Alma Nilsen (I1002, f. 1855-11-06), foreldrene til Signe Nilsen (I162), med barna Ferdinand, Dagmar Johanne, Carl Ludvig, Axel August, Villiam og Bergliot (I1003 til I1008), familie F1001. Sevrin og Alma er ane nr. 58 og 59. Kilder: 1900-tellingen (t1900-107, godkjent) og 1910-tellingen i Peder Ankersgate 23. Signe har fått fødselsdato 1884-08-14 fra 1910-tellingen (før: 1884, ingen kilde). Bosted 1910 lagt inn for Alma, Signe, Aksel, Hiljam, Bergliot og Bjarne Skram (I43).</li>
+<li>t1900-1662 avvist: Edvard Olsen, vedkjører i Storgaden, er en annen mann enn I42.</li>
+<li>Jørgen fant i gravregisteret at Hilda, Otto, Aage og Else står i felt AML på Os. Trolig familiegrav, gravnummer ikke notert.</li>
+<li>Jørgen godkjente sju husstander fra 1900-tellingen: t1900-469 (Albert Einar Stenmark), t1900-1997 (Fredriksen), t1900-1261 (Lovise og Agnette Stenmark), t1900-242 (Ole Andersen Skram), t1900-1820 (Bigum), t1900-228 (Lornts Røed) og t1900-229 (Ole Pettersen). 33 personer har fått bosted 1900 med status sjekket og kilde S21. To koblinger rettet av Jørgen før godkjenning: «Bernhart Stenmark 1886» er Johan Bernhard Stenmark (I62), ikke Johan Bernhardt Lund (I74), og «Martha Bigum 1895» er Martha Otilie Bigum (I501). Håndkoblinger lagres som <code>rettelser</code> i forslagsfila.</li>
+<li>Neste versjon: oppgaver som data (<code>data/oppgaver.yaml</code>, 75 oppgaver i 18 kildeserier), siden «Neste oppslag» (bare privat), forslag fra 1900-tellingen for Fredrikshald vurdert per husstand (25 forslag, 7 gode), «Rett på GitHub» på utkast og portretter i treet.</li>
+<li>Signe Nilsen (I162) i 1900: datteren til Sevrin og Alma Nilsen i Gamle Sørhaugen (t1900-107), ikke tjenestepiken hos Fogth (t1900-354, avvist). Avgjort med 1910-tellingen, der Bjarne bor som dattersønn hos enken Alma Nilsen i Peder Ankers gate 23 med Signe (f. 1884-08-14) og søsknene. https://www.digitalarkivet.no/census/person/pf01036333005186</li>
+<li>Personsøk på Digitalarkivet etter Bjarne Skram ga funn som venter på å bli åpnet og lagt inn: dåp 1904-06-05 (treet sier 27.5), vielse 1927-02-19 (gullbryllupshypotesen holder), farens død 1910-05-13 og egen død 1986-04-09. Ført som «funn» i oppgavene.</li>
+<li>Bildene fra MyHeritage er berget før lenkene slutter å virke 16.12.2026. Jørgen ga lov til å laste ned sine egne bilder fra lenkene i GEDCOM-fila, og kjørte <code>skript/engangs/hent_myheritage_bilder.py</code> selv. 271 av 271 filer kom ned (53 MB, alle gyldige jpg, samme størrelse som <code>_FILESIZE</code>). Logg i <code>bilder/myheritage/nedlasting.yaml</code>. Alle 411 oppføringer i <code>myheritage-bilder</code> har fått <code>lokal</code>, og lenkene er beholdt. Personsidene viser dem under «Fra MyHeritage».</li>
+<li>Vifta kan zoomes og flyttes (musehjul, dra, to fingre, knapper) og tilpasser seg mobil. Ny side «Treet»: klassisk slektstre med anene over, søsken og ektefeller på samme rad og barna under. Klikk flytter fokus, og hver personside har lenka «Vis i treet». I det offentlige bygget har treet bare med skjulte personer som er direkte aner, uten navn.</li>
+<li>Fortellingsutkast for 23 nærmeste aner (I6, I7, I8, I9, I15, I16, I21, I26, I42 til I47, I61, I122, I150, I151, I154, I445, I446, I447, I493). Skrevet av Claude med tre hjelpeagenter ut fra fakta, notater og Jørgens bildebeskrivelser, uten noe annet. Lagt under «## Fortelling» og «## Åpne spørsmål», med <code>fortelling: utkast</code>. Vises bare i privat bygg og teller ikke før Jørgen har gått gjennom dem. Avvik agentene fant, er ført i SPOR.md.</li>
+<li>I445 Marthe: kildefeltet for tellingen 1910 sier nå at lenka går til Oles personside i samme husstand.</li>
+<li>Koblingene mellom bilder og personer fra MyHeritage har fått kilde: ny kilde S1003 «Merket av Jørgen i MyHeritage, ca. 2011», type muntlig, nivå sekundær. Lagt på 411 oppføringer i <code>myheritage-bilder</code> og som <code>kilde-personer</code> på 6 bilder i <code>bilder/bilder.yaml</code> som er beskrevet som «fra MyHeritage-treet». I GEDCOM-eksporten skrives kilden som <code>_SOUR</code> under bildet, fordi 5.5.1 ikke har kilder på bildelenker.</li>
+</ul>
+<h2>2026-12-09</h2>
+<p>Rettelser etter import (<code>skript/engangs/rettelser_2026_12_09.py</code>):</p>
+<ul>
+<li>Hilda Kaspara Jacobsen (I26): død 1946-09-13, ikke 1945. Gravlagt Os 1946-09-18. Kilde: Slekt og Data, gravminner (ny kilde S1001). Sjekket.</li>
+<li>En slektning (I7): død 2015-12-19, gravlagt Os 2015-12-29. Kilde S1001. Sjekket. Satt til ikke levende.</li>
+<li>Bjarne Marinius Skram (I43): død 1986-04-09. «Bjarne Marenius Skram» lagt til som alias. Kilde ikke oppgitt, status «ingen».</li>
+<li>Lilly Fredriksen (I44): død 1980-05-09. Kilde ikke oppgitt, status «ingen».</li>
+<li>Marthe Thoresdatter (I445): tellingen 1910 sier født 1830-05-16, treet sier 1830-05-22. Begge beholdt (<code>andre-datoer</code>). Bosted 1910 Skippergaten 79, bakbygning, lagt til.</li>
+<li>Mads Mathiassen (I45): mellomnavn Marentius (dåp 1880), ikke Magentius som i MyHeritage. Fila har fått nytt navn. «Mads Marenius Mathiassen» lagt til som alias.</li>
+<li>Edvard Olsen (I42): bosted 1900 Fagerli, gnr. 81 lnr. 12, Idd, «Husmand u j». Ny lenke til personsiden i tellingen. Sjekket.</li>
+<li>Ole Pettersen (I154): 1910 Skippergaten 79, bakbygning, husleie «Intet - har frit - av sin søn». Ny kilde S1002 (1910-tellingen for Fredrikshald). Sjekket.</li>
+<li>Lornts Severin Røed (I474): skotøifabrikant, Urtegata, 1910. Kilde S1002. Sjekket. «Lorentz Rød» lagt til som alias.</li>
+<li>Gulbrand Gulbrandsen (I198, f. 1779): dødsdatoen var kopiert fra sønnen (I197, f. 1804). Fjernet, satt som ukjent.</li>
+<li>Magnus Petri Becklind (I33): fødselsåret 1683 er umulig (kona Anna Rudén er født 1659). Merket som feil, nytt år ikke gjettet.</li>
+<li>Barna I500504, I500505 og I500506 av Elof Matteson og Annecka Jonsdotter (født 1785 til 1794, foreldrene på 1540-tallet) og Halstein Eriksen Trandem (I500520, født før foreldrene) er merket som importfeil.</li>
+</ul>
+<h2>2026-12-09 (import)</h2>
+<ul>
+<li>Import av <code>gedcom/myheritage-2026-12-09.ged</code> med <code>skript/import_gedcom.py</code>: 710 personer, 229 familier, 41 kilder og 252 ulike stedsnavn.</li>
+<li>Alt som ikke har et eget felt, er bevart som rå GEDCOM i feltet <code>ekstra</code>, så eksporten kan skrive det tilbake.</li>
+<li>Notatene fra MyHeritage var HTML. De er gjort om til ren tekst under frontmatter.</li>
+<li>To datoer kunne ikke tolkes og står slik de sto i fila: <code>13 NOV</code> (I492, dåp, mangler år) og <code>31 mar 1709/ 1706</code> (I500304, født, to ulike år).</li>
+<li>«levende» er satt ut fra død eller gravlagt, ellers fra fødselsår (kjent, eller anslått fra foreldre, barn og ektefeller, grense 110 år).</li>
+<li>I88888888 «Unassociated photos» er ikke en person, men MyHeritage sin samleplass for bilder uten person. Beholdt, merket <code>ikke-person: true</code>.</li>
+<li>Kildestatus ved import: «sitert» når fakta har en kilde av typen kirkebok, folketelling eller gravminne; «sekundær» for andres trær, brev, e-post, bygdebøker og muntlige opplysninger; ellers «ingen». Ingenting ble satt til «sjekket» ved import.</li>
+<li>Kildene S23, S24 og S25 er personer i familien (Jørgen, to slektninger). Ført som muntlige kilder, nivå sekundær.</li>
+<li>Gamle lenker til <code>webcens.exe</code> og <code>arkivverket.no/URN</code> er beholdt og merket <code>død: true</code>.</li>
+<li>Bildelenkene fra MyHeritage (<code>sites-cf.mhcache.com</code>) i feltet <code>myheritage-bilder</code> er signerte og slutter å virke 16. desember 2026. Se SPOR.md.</li>
+</ul></div>
+</main>
+<footer class="bunn"><div>Bygget 12.12.2026 fra tekstfilene i repoet «slekt».
+Levende personer og personer født etter 1926 er ikke med.</div></footer>
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slekta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap">
+<link rel="stylesheet" href="stil.css">
+<script>document.documentElement.classList.add("js")</script>
+
+
+</head>
+<body class="forside">
+<header class="topp"><div class="topp-indre">
+<a class="merke" href="index.html">Slekta</a>
+<button type="button" class="meny-knapp" aria-expanded="false" aria-controls="hovedmeny">Meny</button>
+<div class="menyer" id="hovedmeny">
+<nav class="meny" aria-label="Hovedmeny"><a href="index.html" aria-current="page">Fortellinger</a><a href="vifte.html">Vifta</a><a href="tre.html">Treet</a><a href="kart.html">Kartet</a><a href="flukt.html">Flukten</a><a href="personer/index.html">Personer</a><a href="skuter/index.html">Skutene</a><a href="bilder.html">Bilder</a><a href="tall.html">I tall</a></nav>
+<details class="arbeidsbord"><summary>Arbeidsbord</summary>
+<nav class="arbeid-lenker" aria-label="Arbeidsbord"><a href="kilder.html">Kilder</a><a href="spor.html">Spor</a><a href="logg.html">Logg</a></nav></details>
+
+</div>
+</div></header>
+<script>
+(function () {
+  var k = document.querySelector(".meny-knapp"), t = document.querySelector(".topp");
+  var d = document.querySelector(".arbeidsbord");
+  k.addEventListener("click", function () {
+    var apen = t.classList.toggle("apen");
+    k.setAttribute("aria-expanded", String(apen));
+    if (apen) d.open = true;
+  });
+  document.addEventListener("click", function (e) { if (d.open && !d.contains(e.target) && !matchMedia("(max-width: 760px)").matches) d.open = false; });
+})();
+</script>
+<main>
+
+<section class="forside-topp">
+<div>
+<h1>Slekta</h1>
+<p class="ingress">Olsen, Mathiassen, Stenmark og Skram. Menneskene bak navnene, med historiene vi kjenner og
+kildene vi har sett. Målet er ikke flest mulig navn, men å vite mer om dem som er med.</p>
+</div>
+<form class="forside-sok" role="search" action="personer/index.html"><label for="sok">Finn en person</label><span class="sokefelt"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg><input id="sok" name="q" type="search" placeholder="Navn eller årstall" autocomplete="off"></span><span class="etikett">608 personer, 206 av dem direkte aner</span></form>
+</section>
+
+<section class="forside-del">
+<div class="del-hode"><h2>Fortellingene</h2><span class="etikett">10 aner har en ferdig fortelling.</span></div>
+<h3 class="fgruppe">Foreldre og besteforeldre</h3><div class="fkort-rad to"><a class="fkort stor" href="personer/I8.html"><img class="portrett" loading="lazy" src="bilder/myheritage/000135_328976f7a2120j049vq69d_Z.jpg" alt=""><span class="fkort-tekst"><span class="fkort-rolle">Farfar · Olsen</span><span class="fkort-navn">Erling Adolf Olsen</span><span class="fkort-aar">1917-2001</span><span class="fkort-smak">En ung mann i uniform står foran en brakkeleir i Sverige. Det er Erling Adolf Olsen, Jørgens farfar, i polititroppenes uniform i Sverige, trolig i 1944.</span></span></a><a class="fkort stor" href="personer/I9.html"><img class="portrett" loading="lazy" src="bilder/myheritage/000212_7854339d54g118as04e1ub_Y.jpg" alt=""><span class="fkort-tekst"><span class="fkort-rolle">Farmor · Mathiassen</span><span class="fkort-navn">Malfrid Viktoria Mathiassen</span><span class="fkort-aar">1917-2005</span><span class="fkort-smak">En polaroid fra 1970-tallet viser henne i sofaen sammen med Erling. Det er originalen til bildet som står på hylla. Malfrid Viktoria Olsen, født Mathiassen, var Jørgens farmor.</span></span></a></div><h3 class="fgruppe">Oldeforeldre</h3><div class="fkort-rad fire"><a class="fkort" href="personer/I15.html"><img class="portrett" loading="lazy" src="bilder/myheritage/000213_300184jd9448a1601bg8vk_Y.jpg" alt=""><span class="fkort-tekst"><span class="fkort-rolle">Farfars far · Olsen</span><span class="fkort-navn">Olaf Jørgen Olsen</span><span class="fkort-aar">1889-1966</span><span class="fkort-smak">Tre generasjoner sitter oppstilt hos fotografen i Halden i 1959: Olaf Jørgen Olsen, sønnen Erling og barnebarnet.</span></span></a><a class="fkort" href="personer/I47.html"><span class="portrett tom" aria-hidden="true">EH</span><span class="fkort-tekst"><span class="fkort-rolle">Farfars mor · Olsen</span><span class="fkort-navn">Esther Sofie Henriksen</span><span class="fkort-aar">1897-1975</span><span class="fkort-smak">Esther Sofie Henriksen ble født 30. juli 1897 på Kjøkøy utenfor Fredrikstad, der faren Karl Anton Henriksen var steinhugger.</span></span></a><a class="fkort" href="personer/I45.html"><img class="portrett" loading="lazy" src="bilder/myheritage/000188_756320dbgi43e48m9010ac_Y.jpg" alt=""><span class="fkort-tekst"><span class="fkort-rolle">Farmors far · Mathiassen</span><span class="fkort-navn">Mads Marentius Mathiassen</span><span class="fkort-aar">1880-1971</span><span class="fkort-smak">Han står ute blant georginer, med skyggelue og pipe.</span></span></a><a class="fkort" href="personer/I46.html"><span class="portrett tom" aria-hidden="true">RH</span><span class="fkort-tekst"><span class="fkort-rolle">Farmors mor · Mathiassen</span><span class="fkort-navn">Ragnhild Halvorsen</span><span class="fkort-aar">1885-1949</span><span class="fkort-smak">Ragnhild Halvorsen var Jørgens oldemor på farssiden, mor til Malfrid.</span></span></a><a class="fkort" href="personer/I16.html"><img class="portrett" loading="lazy" src="bilder/myheritage/000191_105288u0af34u8tbddg194_Y.jpg" alt=""><span class="fkort-tekst"><span class="fkort-rolle">Morfars far · Stenmark</span><span class="fkort-navn">Oskar Andreas Otto Stenmark</span><span class="fkort-aar">1898-1971</span><span class="fkort-smak">Et lite fotografi er festet på et kartotekkort fra Kjesäter høsten 1944: en mann i dress og slips, med flyktningnummer 34088.</span></span></a><a class="fkort" href="personer/I26.html"><img class="portrett" loading="lazy" src="bilder/myheritage/000195_4676329duben8gvj1a340b_Y.jpg" alt=""><span class="fkort-tekst"><span class="fkort-rolle">Morfars mor · Stenmark</span><span class="fkort-navn">Hilda Kaspara Jacobsen</span><span class="fkort-aar">1895-1946</span><span class="fkort-smak">På et atelierbilde trykt som postkort står en ung kvinne ved siden av en eldre kvinne som sitter.</span></span></a><a class="fkort" href="personer/I43.html"><img class="portrett" loading="lazy" src="bilder/myheritage/000192_61606989y4b1vqdi3wab0d_Y.jpg" alt=""><span class="fkort-tekst"><span class="fkort-rolle">Mormors far · Skram</span><span class="fkort-navn">Bjarne Marinius Skram</span><span class="fkort-aar">1904-1986</span><span class="fkort-smak">I et atelierbilde fra 1940-tallet sitter Bjarne Marinius Skram foran sammen med kona Lilly, mens de fire barna, to sønner og to døtre, står bak dem.</span></span></a><a class="fkort" href="personer/I44.html"><img class="portrett" loading="lazy" src="bilder/myheritage/000193_928533bg78l309jb41edau_Y.jpg" alt=""><span class="fkort-tekst"><span class="fkort-rolle">Mormors mor · Skram</span><span class="fkort-navn">Lilly Fredriksen</span><span class="fkort-aar">1899-1980</span><span class="fkort-smak">Rundt et kaffebord utendørs i Fredrikshald, trolig en gang mellom 1906 og 1908, sitter familien Fredriksen for fotografen Olaf M.</span></span></a></div>
+</section>
+
+<section class="forside-kart">
+<a class="kartkort mork" href="flukt.html"><span class="etikett">Kart, 1943 til 1945</span>
+<span class="kartkort-tittel">Flukten til Sverige</span>
+<span class="kartkort-tekst">Åtte i familien flyktet over grensa. Flyktningkortene fra Kjesäter viser leirene og
+adressene de bodde på, én rute per person.</span><span class="kartkort-lenke">Se rutene</span></a>
+<a class="kartkort" href="kart.html"><span class="etikett">Kart, Fredrikshald 1905</span>
+<span class="kartkort-tittel">Hvor slekta bodde i byen</span>
+<span class="kartkort-tekst">Husene fra folketellingene, tegnet på kartet fra 1905. Der bare gata er kjent, markeres
+hele gata.</span><span class="kartkort-lenke">Åpne kartet</span></a>
+</section>
+
+<section class="forside-del">
+<div class="del-hode"><h2>Hvor godt kjenner vi linjene?</h2>
+<span class="forklaring-vifte"><span><i style="background:#27445c"></i>Sjekket</span><span><i style="background:#5b7d98"></i>Sitert</span>
+<span><i style="background:#a7bccd"></i>Sekundær</span><span><i class="ingen"></i>Uten kilde</span></span></div>
+<div class="linjer"><section class="linjekort">
+<p class="linjekort-hode"><span class="linjekort-navn">Olsen</span><span>Farfars linje</span></p>
+<div class="stolpe" role="img" aria-label="Kildestatus for 78 kjente aner: 12 sjekket, 6 sitert, 23 sekundær, 37 uten kilde"><span style="width:15.4%;background:var(--sjekket)" title="Sjekket: 12"></span><span style="width:7.7%;background:var(--sitert)" title="Sitert: 6"></span><span style="width:29.5%;background:var(--sekundaer)" title="Sekundær: 23"></span><span style="width:47.4%;background:var(--ingen)" title="Ingen kilde: 37"></span></div>
+<p class="forklaring">78 kjente aner, 18 med primærkilde.
+3 fortellinger, 4 med bilder.</p>
+</section><section class="linjekort">
+<p class="linjekort-hode"><span class="linjekort-navn">Mathiassen</span><span>Farmors linje</span></p>
+<div class="stolpe" role="img" aria-label="Kildestatus for 32 kjente aner: 16 sjekket, 3 sitert, 6 sekundær, 7 uten kilde"><span style="width:50.0%;background:var(--sjekket)" title="Sjekket: 16"></span><span style="width:9.4%;background:var(--sitert)" title="Sitert: 3"></span><span style="width:18.8%;background:var(--sekundaer)" title="Sekundær: 6"></span><span style="width:21.9%;background:var(--ingen)" title="Ingen kilde: 7"></span></div>
+<p class="forklaring">32 kjente aner, 19 med primærkilde.
+3 fortellinger, 2 med bilder.</p>
+</section><section class="linjekort">
+<p class="linjekort-hode"><span class="linjekort-navn">Stenmark</span><span>Morfars linje</span></p>
+<div class="stolpe" role="img" aria-label="Kildestatus for 57 kjente aner: 15 sjekket, 2 sitert, 0 sekundær, 40 uten kilde"><span style="width:26.3%;background:var(--sjekket)" title="Sjekket: 15"></span><span style="width:3.5%;background:var(--sitert)" title="Sitert: 2"></span><span style="width:70.2%;background:var(--ingen)" title="Ingen kilde: 40"></span></div>
+<p class="forklaring">57 kjente aner, 17 med primærkilde.
+2 fortellinger, 7 med bilder.</p>
+</section><section class="linjekort">
+<p class="linjekort-hode"><span class="linjekort-navn">Skram og Fredriksen</span><span>Mormors linje</span></p>
+<div class="stolpe" role="img" aria-label="Kildestatus for 40 kjente aner: 24 sjekket, 2 sitert, 0 sekundær, 14 uten kilde"><span style="width:60.0%;background:var(--sjekket)" title="Sjekket: 24"></span><span style="width:5.0%;background:var(--sitert)" title="Sitert: 2"></span><span style="width:35.0%;background:var(--ingen)" title="Ingen kilde: 14"></span></div>
+<p class="forklaring">40 kjente aner, 26 med primærkilde.
+2 fortellinger, 7 med bilder.</p>
+</section></div>
+<p class="etikett smal">Stolpene teller aner etter den beste kilden vi har for hver av dem. Sjekket betyr at vi selv
+har sett primærkilden. Sitert betyr at en kirkebok eller telling er oppgitt, men ikke sett av oss. Sekundær er andres
+trær, brev og bygdebøker. Tallene per fakta står under <a href="kilder.html">Kilder</a>.</p>
+</section>
+
+<p class="etikett forside-logg">Sist i loggen: 11.12.2026. <a href="logg.html">Hele loggen</a> og <a href="spor.html">åpne spor</a>.</p>
+
+</main>
+<footer class="bunn"><div>Bygget 12.12.2026 fra tekstfilene i repoet «slekt».
+Levende personer og personer født etter 1926 er ikke med.</div></footer>
+</body>
+</html>

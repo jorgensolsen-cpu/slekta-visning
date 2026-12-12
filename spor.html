@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spor | Slekta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap">
+<link rel="stylesheet" href="stil.css">
+<script>document.documentElement.classList.add("js")</script>
+
+
+</head>
+<body class="">
+<header class="topp"><div class="topp-indre">
+<a class="merke" href="index.html">Slekta</a>
+<button type="button" class="meny-knapp" aria-expanded="false" aria-controls="hovedmeny">Meny</button>
+<div class="menyer" id="hovedmeny">
+<nav class="meny" aria-label="Hovedmeny"><a href="index.html">Fortellinger</a><a href="vifte.html">Vifta</a><a href="tre.html">Treet</a><a href="kart.html">Kartet</a><a href="flukt.html">Flukten</a><a href="personer/index.html">Personer</a><a href="skuter/index.html">Skutene</a><a href="bilder.html">Bilder</a><a href="tall.html">I tall</a></nav>
+<details class="arbeidsbord" data-aktiv><summary>Arbeidsbord</summary>
+<nav class="arbeid-lenker" aria-label="Arbeidsbord"><a href="kilder.html">Kilder</a><a href="spor.html" aria-current="page">Spor</a><a href="logg.html">Logg</a></nav></details>
+
+</div>
+</div></header>
+<script>
+(function () {
+  var k = document.querySelector(".meny-knapp"), t = document.querySelector(".topp");
+  var d = document.querySelector(".arbeidsbord");
+  k.addEventListener("click", function () {
+    var apen = t.classList.toggle("apen");
+    k.setAttribute("aria-expanded", String(apen));
+    if (apen) d.open = true;
+  });
+  document.addEventListener("click", function (e) { if (d.open && !d.contains(e.target) && !matchMedia("(max-width: 760px)").matches) d.open = false; });
+})();
+</script>
+<main>
+<h1>Spor</h1><div class="smal"><p>Åpne spor og oppgaver. Kryss av med <code>[x]</code> når noe er gjort, og skriv det i LOGG.md.</p>
+<h2>Fra oppslagene 10.12.2026</h2>
+<ul>
+<li>☐ Kartet: Peder Ankers gate løpenr. 307a (Alma Nilsen og Bjarne i 1910, 26 leiligheter) finnes i matrikkelen, men er ikke tegnet som parsell i Halden Historisk. Tegnes i QGIS?</li>
+<li>☐ Kartet: 1920-adressene (Nedre Bankegate 23, Os allé 12) og Østre Bankegate 23 (1927, 1933) trenger løpenummer fra en kilde før de kan plasseres.</li>
+<li>☐ Margit Lovise (I1021), Bjarnes halvsøster, født 1.4.1907: hun bor ikke hos mormoren i 1910. Døde hun, eller vokste hun opp et annet sted? Etternavnet er ukjent.</li>
+<li>☐ Bjørn Egil Hansen (I1020), Bjarnes halvbror: faren Oskar Hansen er bare kjent fra vielsen 1933. Dåpen 1911 er ikke åpnet.</li>
+<li>☑ Olafs dåp 1889 (I15): lest 10.12.2026 på s. 96 nr. 35 i Idd ministerialbok 1878-1903. Den gamle bilde-ID-en virket via media.digitalarkivet.no.</li>
+</ul>
+<h2>Fra 1900-tellingen (2026-12-09)</h2>
+<ul>
+<li>☐ Bjarne Skram (I161, f. 1878) er ikke i husstanden til Ole Skram i 1900. Finn ham et annet sted i tellingen. Personsøket viser en Bjarne Skram f. 1878 som mekanisk arbeider i Bakke Gade 16 i Kristiania i 1900.</li>
+<li>☐ Martha Otilie Bigum (I501): født 1895 i tellingen, 1897 i treet.</li>
+<li>☐ Mina Amalie Olsdatter (I489): står som «Mina Jonette» i tellingen.</li>
+<li>☑ Ole Pettersen og Lornts Severin Røed bodde i samme gård i Skippergaden i 1900 (gf01036993000084). Ført i filene.</li>
+<li>☐ Sevrin og Alma Nilsen, foreldrene til Signe Nilsen (I162), er ikke i treet. Se t1900-107 og 1910-tellingen.</li>
+</ul>
+<h2>Fra fortellingsutkastene (2026-12-09)</h2>
+<p>Subagentene som skrev utkastene, fant disse avvikene. Hver person har også egne «Åpne spørsmål» i fila si.</p>
+<ul>
+<li>☐ Albert Einar Stenmark (I21): Kongens fortjenstmedalje 1.7.1947 (treet) eller 5.1.1948 (bildebeskrivelsen)?</li>
+<li>☐ Kjell Stenmark (I6): vielsesstedet står som «Immanuels kirke, Immanuels kirke, Østfold, 1767». Sjekk kirkeboka for Immanuel 1951, som også kan bekrefte yrket tilskjærer.</li>
+<li>☐ Otto Stenmark (I16): samme kilde (brevet fra Kjell) står to ganger under fødselen.</li>
+<li>☐ Natalie og Solveig Stenmark er begge født 1903. Tvillinger eller feil?</li>
+<li>☐ Lovise Lindquist (I493): skrives Lindquist, brødrene Lindkvist. Dødsdato og vielse mangler.</li>
+<li>☑ Bildebeskrivelsen av postkortet med Hilda: rettet til 1946 i bilder.yaml 10.12.2026 (Innhold.txt i zip-fila er ikke rettet).</li>
+<li>☐ Olaf Olsen (I15): fødselen har fødselsregisteret 1917 (Erlings fødsel) som kilde. Dåpen 10.11.1889 står trolig på samme side som fødselen (Idd, side 96).</li>
+<li>☑ Edvard og Andrea (I42, I122): «gravlagt Solli gravlund» er sitert fra gravsteinen, men bildet sier «nedlagt kirkegård, hvilken er ikke notert».
+    Løst 9.12.2026: Jørgen bekrefter at det er Solli. Han tok bildet av steinen der sammen med mor. Om steinen står der i dag er ukjent; kan spørres om skriftlig hos kirkevergen i Halden (gravregister, gravnummer).</li>
+<li>☑ Esther Sofie (I47): vielsen 1914 står som sitert uten kilde. Pikenavn mangler. Født 1897 gir alder 16 eller 17 ved vielsen.
+    Løst 9.12.2026: Esther Sofie Henriksen, viet 16.12.1916, nitten år. Se LOGG.md.</li>
+<li>☑ Mads Mathiassen (I45): sjømann i 1900-tellingen, skipstømmermann i bildeteksten, og faren Hans er skibstømmermand i 1900. Er yrkene byttet om?
+    Løst 9.12.2026: tellingen 1910 har «Skipstømmermand tilsjøs». Begge stemmer.</li>
+<li>☐ Edvard Olsen (I42): jernbanearbeider (1900, uten kilde) mot «Husmann u j» i tellingen samme år.</li>
+<li>☐ Bjarne og Lilly Skram (I43, I44): fødselsdatoene er sitert fra en slektnings dåp 1928, ikke egen dåp. Vielsen mangler. Gullbryllup 19.2.1977 ville gi vielse 19.2.1927.</li>
+<li>☐ Ole Pettersen (I154): yrket «Skotøiarbeider» 1910 står uten kilde, men tellingen 1910 er sjekket. Kan løftes.</li>
+<li>☐ Marthe Thoresdatter (I445): har bare lenke til Oles personside i tellingen 1910. Finn hennes egen.</li>
+<li>☑ Kristian Reidar Fredriksen: 1901 i treet, «1901/02» i bildeteksten.
+    Løst 10.12.2026: tellingen 1910 har 1901-03-23.</li>
+<li>☐ Husleiesitatet «Intet - har frit - av sin søn» (1910): sjekk tegnsettingen mot selve tellingen.</li>
+</ul>
+<h2>Fra oppslagene natt til 10.12.2026</h2>
+<ul>
+<li>☑ Tellingen 1920 for Glemmen har Malfrid født 1913-09-12. Dåpen sier 1917.
+    Sjekket 10.12.2026: telleren skrev selv 1913 på personseddelen. Feilen er i originalen, ikke i transkripsjonen. Dåpen 1917 gjelder.</li>
+<li>☑ Dåpen 19.3.1916 i Vestre Fredrikstad (nr. 16, s. 365) sett i skannet side: John Ragnar, f. 15.2.1916, uekte, mor tjenestepike Ragnhild Halvorsen, Borggaten 5, f. 1885; far Johan Jakob Sandengen, Glemmingegaten 51. Trolig vår Ragnhild. Ført som I1018, I1019, F1003. Åpent: hvor ble John Ragnar av?</li>
+<li>☐ Ingerid Mathiassen (I519) finnes ikke i tellingen 1920. Født etter 1920, eller feil i treet?</li>
+<li>☐ Andrea Johannesdatter (I122): fødested Speismark i treet, Hauklien under Paulsmoen i dåpen. Er Hauklien en plass under Speismark?</li>
+<li>☐ Karoline Miklasdatter (f. 1840 i Sverige) bor hos Henriksen-familien i 1910. Mormor eller farmor til Esther?</li>
+<li>☐ Merknaden i vielsen 1916 om bruden og trossamfunnet er bare delvis lest.</li>
+<li>
+<p>☐ Andreas dåp 1908 i Vestre Fredrikstad (mor «Nilsine Klaudine Thorsby», Wereskaldg 11): ikke åpnet. https://www.digitalarkivet.no/view/255/pd00000034920474</p>
+</li>
+<li>
+<p>☐ Esther Sofie Olsen (I47): lese landssviksaken lnr. 1136/45, Halden politikammer, på lesesalen til Nasjonalarkivet i Oslo. Innsyn bestilt 10.12.2026 og besvart samme dag (Nasjonalarkivet ref. 2026/24766, saksbehandler Leif Thingsrud): saken har ingen taushetsbelagte opplysninger og er fritt tilgjengelig på lesesalen. Den er ikke skannet, men skal etter planen ligge gratis på Digitalarkivet om fem til seks år. Bestill den til lesesal minst to virkedager før besøket.
+    Samme tur kan dekke Yc L0168 og L0169 (Forsvarets nøytralitetsvern), som også bare kan bestilles til lesesal. Navnekartoteket for Halden er sperret til 2048.</p>
+</li>
+</ul>
+<h2>Bilder</h2>
+<ul>
+<li>☑ Bildene fra MyHeritage er berget 9.12.2026: 271 filer i <code>bilder/myheritage/</code>, koblet til personene.</li>
+<li>☐ Mange MyHeritage-bilder heter bare «Bilde (33)» og lignende. Gi dem titler og beskrivelser etter hvert.</li>
+<li>☐ 174 av bildene er portrettutsnitt. De kan brukes som små portretter i treet.</li>
+</ul>
+<h2>Kilder å sjekke</h2>
+<ul>
+<li>☐ Marthe Thoresdatter (I445): fødselsdato 1830-05-16 (telling 1910) eller 1830-05-22 (treet). Sjekk kirkeboka for Enningdalen.</li>
+<li>☐ Bjarne Marinius Skram (I43) og Lilly Fredriksen (I44): finn kilde for dødsdatoene 1986-04-09 og 1980-05-09.</li>
+<li>☐ Gulbrand Gulbrandsen (I198, f. 1779): finn dødsdato og -sted.</li>
+<li>☐ Magnus Petri Becklind (I33): finn riktig fødselsår.</li>
+<li>☐ Elof Matteson og Annecka Jonsdotter: tre barn født på 1700-tallet er trolig feilkoblet. Finn ut hvor de hører hjemme.</li>
+<li>☐ Halstein Eriksen Trandem (I500520): født før foreldrene. Rett rekkefølgen i Trandem-linja.</li>
+<li>☐ I492: dåp «13 NOV» mangler år.</li>
+<li>☐ I500304: fødselsdato «31 mar 1709/ 1706», to ulike år.</li>
+</ul></div>
+</main>
+<footer class="bunn"><div>Bygget 12.12.2026 fra tekstfilene i repoet «slekt».
+Levende personer og personer født etter 1926 er ikke med.</div></footer>
+</body>
+</html>

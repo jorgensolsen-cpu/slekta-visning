@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>«Peter Anker» | Slekta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap">
+<link rel="stylesheet" href="../stil.css">
+<script>document.documentElement.classList.add("js")</script>
+
+<script src="../lysbilde.js" defer></script>
+</head>
+<body class="">
+<header class="topp"><div class="topp-indre">
+<a class="merke" href="../index.html">Slekta</a>
+<button type="button" class="meny-knapp" aria-expanded="false" aria-controls="hovedmeny">Meny</button>
+<div class="menyer" id="hovedmeny">
+<nav class="meny" aria-label="Hovedmeny"><a href="../index.html">Fortellinger</a><a href="../vifte.html">Vifta</a><a href="../tre.html">Treet</a><a href="../kart.html">Kartet</a><a href="../flukt.html">Flukten</a><a href="../personer/index.html">Personer</a><a href="../skuter/index.html" aria-current="page">Skutene</a><a href="../bilder.html">Bilder</a><a href="../tall.html">I tall</a></nav>
+<details class="arbeidsbord"><summary>Arbeidsbord</summary>
+<nav class="arbeid-lenker" aria-label="Arbeidsbord"><a href="../kilder.html">Kilder</a><a href="../spor.html">Spor</a><a href="../logg.html">Logg</a></nav></details>
+
+</div>
+</div></header>
+<script>
+(function () {
+  var k = document.querySelector(".meny-knapp"), t = document.querySelector(".topp");
+  var d = document.querySelector(".arbeidsbord");
+  k.addEventListener("click", function () {
+    var apen = t.classList.toggle("apen");
+    k.setAttribute("aria-expanded", String(apen));
+    if (apen) d.open = true;
+  });
+  document.addEventListener("click", function (e) { if (d.open && !d.contains(e.target) && !matchMedia("(max-width: 760px)").matches) d.open = false; });
+})();
+</script>
+<main>
+<p class="smal"><a href="index.html">Alle skutene</a></p><article class="skuteside"><div class="skuteside-hode"><span class="skutemerke stor tegning" title="Tegning av en skonnert, ikke et bilde av akkurat denne skuta: to master med gaffelseil på begge"><svg class="rigg" viewBox="0 0 80 52" aria-hidden="true"><path class="skrog" d="M7 40 L73 37 L67 48 L13 48 Z"/><line class="mast" x1="71" y1="38" x2="79" y2="33"/><polygon class="seil" points="55.0,14.0 78.5,33.5 57.0,36"/><line class="mast" x1="54" y1="9" x2="54" y2="40"/><polygon class="seil" points="53.4,13.0 43.0,9.0 41.0,35.0 53.4,35.0"/><line class="mast" x1="34" y1="7" x2="34" y2="40"/><polygon class="seil" points="33.4,11.0 21.0,7.0 19.0,35.0 33.4,35.0"/></svg><span class="merke-tekst">skonnert</span></span><div><h1>«Peter Anker»</h1><p class="skute-type">Skonnert av tre, bygget 1839 i Örost (Orust), Sverige. <span class="dempet">En skonnert har to master med gaffelseil på begge.</span></p><p><span class="etikett">Drektighet</span> 58½ kommerselester</p><p><span class="etikett">Hjemsted</span> Fredrikshald</p><p><span class="etikett">Rederi</span> Peter Anker m.fl. fra 1839, N. E. Mossige 1860, Johan Spørck m.fl. 1870, J. Jonassen 1871</p><p><span class="etikett">Førere</span> N. Mossevig 1865</p><p><span class="etikett">Skjebne</span> Kom til Kragerø som vrak i 1872. Solgt til Sandefjord 1873 og Kristiania 1877. Drev i land ved Margate.</p><details class="reise-kilder"><summary>Notat</summary><p>Bygget som skonnert, senere rigget om til bark. Rulla til Johan Petter har 52½ kommerselester i 1860, databasen 58½. Tegningen i utskriften fra Sandefjords Historie er en generell bark, ikke skuta.</p></details><p class="sam-kilde">Kilde: <a href="../kilder.html#S1180">Sandefjords Historie (sandefjordshistorie.no), skip «PETER ANKER» (HFBD), etter Haakon Hansen og Johan Knap, «Seilskip i Sandar og Sandefjord»</a>; <a href="../kilder.html#S1187">Klasseregister over norske Skibe. 1865 Vol. 1 (Det Norske Veritas)</a>, s. 156, nr. 32</p></div></div><section class="om-bord"><h2>Om bord <span class="etikett">1 i slekta, fra sjøfartsrullene og mønstringene</span></h2><ul class="om-bord-liste"><li class="om-bord-person"><div><a href="../personer/I41.html">Johan Petter Stenmark</a> <span class="etikett">1838-1873</span></div><ul><li><a href="../personer/I41.html#reise1">13.6.1860 til 31.7.1860</a> <span class="dempet">skonnert, Fredrikshald til Rouen</span></li><li><a href="../personer/I41.html#reise2">10.8.1860 til 2.10.1860</a> <span class="dempet">skonnert, Fredrikshald til Fécamp[?]</span></li></ul></li></ul></section></article>
+</main>
+<footer class="bunn"><div>Bygget 12.12.2026 fra tekstfilene i repoet «slekt».
+Levende personer og personer født etter 1926 er ikke med.</div></footer>
+</body>
+</html>

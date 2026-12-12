@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mårten Nilsson | Slekta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap">
+<link rel="stylesheet" href="../stil.css">
+<script>document.documentElement.classList.add("js")</script>
+
+<script>try{["samtid","verden"].forEach(function(n){if(localStorage.getItem("slekt-"+n)==="på")document.documentElement.classList.add(n+"-paa")})}catch(e){}</script><script src="../lysbilde.js" defer></script>
+</head>
+<body class="">
+<header class="topp"><div class="topp-indre">
+<a class="merke" href="../index.html">Slekta</a>
+<button type="button" class="meny-knapp" aria-expanded="false" aria-controls="hovedmeny">Meny</button>
+<div class="menyer" id="hovedmeny">
+<nav class="meny" aria-label="Hovedmeny"><a href="../index.html">Fortellinger</a><a href="../vifte.html">Vifta</a><a href="../tre.html">Treet</a><a href="../kart.html">Kartet</a><a href="../flukt.html">Flukten</a><a href="../personer/index.html">Personer</a><a href="../skuter/index.html">Skutene</a><a href="../bilder.html">Bilder</a><a href="../tall.html">I tall</a></nav>
+<details class="arbeidsbord"><summary>Arbeidsbord</summary>
+<nav class="arbeid-lenker" aria-label="Arbeidsbord"><a href="../kilder.html">Kilder</a><a href="../spor.html">Spor</a><a href="../logg.html">Logg</a></nav></details>
+
+</div>
+</div></header>
+<script>
+(function () {
+  var k = document.querySelector(".meny-knapp"), t = document.querySelector(".topp");
+  var d = document.querySelector(".arbeidsbord");
+  k.addEventListener("click", function () {
+    var apen = t.classList.toggle("apen");
+    k.setAttribute("aria-expanded", String(apen));
+    if (apen) d.open = true;
+  });
+  document.addEventListener("click", function (e) { if (d.open && !d.contains(e.target) && !matchMedia("(max-width: 760px)").matches) d.open = false; });
+})();
+</script>
+<main>
+<div class="personhode"><p class="slektskap">Ane i 9. generasjon på morssiden · ane nr. 768 · Stenmark-linja</p><h1>Mårten Nilsson</h1><p class="livslop">Født 1676, død 1745</p><p class="person-knapper ikke-trykk"><a href="../tre.html#I25">Vis i treet</a></p></div><nav class="hoppmeny ikke-trykk" aria-label="På denne siden"><a href="#tekst">Kort fortalt</a><a href="#familie">Familie</a><a href="#kildene">Livet i kildene <span>4</span></a></nav><section class="livslinje ikke-trykk" aria-label="Livslinje"><div class="ll-hode"><h2>Livslinje</h2><span class="etikett">Prikkene er hendelsene i kildene.<span class="kun-samtid"> Numrene er hendelser i samtiden, forklart under.</span></span></div><div class="ll-flate"><div class="ll-rad"><span class="ll-rolle"><small></small>Mårten</span><span class="ll-spor"><span class="ll-bar selv" style="left:2.74%;width:94.52%" title="Mårten 1676-1745"></span><a class="ll-prikk" href="#k0" style="left:2.74%" title="1676 (0 år): Født"><span class="skjult-tekst">1676 (0 år): Født</span></a><a class="ll-prikk" href="#k1" style="left:97.26%" title="1745 (69 år): Død"><span class="skjult-tekst">1745 (69 år): Død</span></a></span></div><div class="ll-rad"><span class="ll-rolle"><small>Gift med</small><a href="../personer/I27.html">Kerstin</a></span><span class="ll-spor"><span class="ll-bar slekt apen-slutt" style="left:15.07%;width:84.93%" title="Kerstin Andersdotter 1685-1751"></span></span></div><div class="ll-rad"><span class="ll-rolle"><small>Barn</small></span><span class="ll-spor"><a class="ll-barn" href="I24.html" style="left:64.38%" title="Anders Stenmark født 1721, da Mårten var 45 år"><span class="skjult-tekst">Anders Stenmark født 1721</span></a></span></div><div class="ll-rad ll-akse"><span class="ll-rolle"></span><span class="ll-spor"><span class="ll-aar" style="left:8.22%">1680<small>4 år</small></span><span class="ll-aar" style="left:35.62%">1700<small>24 år</small></span><span class="ll-aar" style="left:63.01%">1720<small>44 år</small></span><span class="ll-aar" style="left:90.41%">1740<small>64 år</small></span></span></div></div></section><div class="personoppsett"><div id="tekst"><section class="kort-fortalt"><h2>Kort fortalt</h2><p>Mårten ble født 1676. I kildene står han som bonde i Stenåsen, Nyed. Han giftet seg med <a href="../personer/I27.html">Kerstin Andersdotter</a>, og de fikk 1 barn vi kjenner til. Han døde 1745, 69 år gammel.</p><p class="etikett">Satt sammen fra faktaene i «Livet i kildene». Ingen fortelling er skrevet ennå.</p></section></div><aside class="personside-hoyre"><section class="faktaboks familieboks" id="familie"><h2>Familie</h2><ul class="familie"><li><span class="rolle">Gift med</span><a href="../personer/I27.html">Kerstin Andersdotter</a> <span class="etikett">1685-1751</span></li><li><span class="rolle">Barn</span><a href="../personer/I24.html">Anders Stenmark</a> <span class="etikett">1721-1780</span></li></ul></section><section class="tidslinje" id="kildene"><div class="tidslinje-hode"><h2>Livet i kildene</h2><span class="etikett">4 ingen kilde</span></div><ul class="fakta"><li id="k0"><span class="tl-aar">1676</span><span class="tl-innhold"><span class="hva"><span class="status ingen" title="Ingen kilde"><span class="skjult-tekst">Ingen kilde</span></span>Født</span>1676<span class="kilde">Ingen kilde ennå</span></span></li><li id="k1"><span class="tl-aar">1745</span><span class="tl-innhold"><span class="hva"><span class="status ingen" title="Ingen kilde"><span class="skjult-tekst">Ingen kilde</span></span>Død</span>1745<span class="kilde">Ingen kilde ennå</span></span></li><li id="k2"><span class="tl-aar"></span><span class="tl-innhold"><span class="hva"><span class="status ingen" title="Ingen kilde"><span class="skjult-tekst">Ingen kilde</span></span>Yrke</span>Bonde i Stenåsen, Nyed i Stenåsen, Nyed, Värmland, Sverige<span class="kilde">Ingen kilde ennå</span></span></li><li id="k3"><span class="tl-aar"></span><span class="tl-innhold"><span class="hva"><span class="status ingen" title="Ingen kilde"><span class="skjult-tekst">Ingen kilde</span></span>Nasjonalitet</span>Svensk i Sverige<span class="kilde">Ingen kilde ennå</span></span></li></ul><p class="forklaring-status etikett"><span><span class="status sjekket"></span>Sjekket</span><span><span class="status sitert"></span>Sitert</span><span><span class="status sekundær"></span>Sekundær</span><span><span class="status ingen"></span>Ingen kilde</span></p><p class="etikett" style="margin-top:22px">ID I25. Fil: data/personer/I25-marten-nilsson.md</p></section></aside></div>
+</main>
+<footer class="bunn"><div>Bygget 12.12.2026 fra tekstfilene i repoet «slekt».
+Levende personer og personer født etter 1926 er ikke med.</div></footer>
+</body>
+</html>
