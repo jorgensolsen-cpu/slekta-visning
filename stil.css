@@ -354,7 +354,8 @@ td.tall, th.tall { text-align: right; font-variant-numeric: tabular-nums; }
   body { font-size: 11pt; }
   .vifte-flate svg { max-height: none; }
   .zoomflate { border: 0; }
-  @page { size: A3 landscape; margin: 12mm; }
+  .vifte-side main { page: stor; }
+  @page stor { size: A3 landscape; margin: 12mm; }
 }
 
 /* Utsnitt av skannede kilder */
@@ -755,3 +756,64 @@ a.stedlenke:hover, a.stedlenke:focus-visible { color: var(--lenke); text-decorat
   .stedsliste li { grid-template-columns: 72px minmax(0, 1fr); gap: 0 10px; }
 }
 .leaflet-container .leaflet-control-attribution, .leaflet-container .leaflet-control-attribution a { color: var(--skifer); }
+
+/* Bokutgaven: personsiden som et kapittel i en bok, til utskrift (bok/<id>.html).
+   Store bokstaver for eldre lesere, svart på hvitt, datoer med ord og kildene som sluttnoter. */
+.bokside { background: var(--flate); }
+.bok-verktoy { position: sticky; top: 0; z-index: 2; display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: center;
+  padding: 12px 24px; background: var(--skifer); color: #fff; font-family: var(--etikett); font-size: var(--t-2); }
+.bok-verktoy a { color: #fff; }
+.bok-verktoy button { font-family: var(--etikett); font-size: var(--t-3); font-weight: 600; padding: 8px 22px; border: 0;
+  border-radius: 2px; background: #fff; color: var(--skifer); cursor: pointer; }
+.bok-verktoy button:hover { background: var(--flate); }
+.bok-verktoy span { color: #dfe6ec; }
+.bok { max-width: 210mm; margin: 28px auto 60px; padding: 22mm 22mm 18mm; background: #fff; color: #1a1a1a;
+  box-shadow: 0 1px 4px rgba(43,61,79,.18); font-size: 21px; line-height: 1.55; }
+.bok-hode { overflow: hidden; margin-bottom: 1.2em; }
+.bok-over { font-family: var(--etikett); font-size: .72em; letter-spacing: .04em; text-transform: uppercase; color: #444; margin: 0 0 .4em; }
+.bok h1 { font-size: 2.1em; font-weight: 500; line-height: 1.12; margin: 0 0 .35em; }
+.bok-livslop { margin: 0; font-size: 1.05em; }
+.bok-portrett { float: right; width: 34%; margin: 0 0 .8em 1.4em; }
+.bok-portrett img { width: 100%; border: 1px solid #ccc; }
+.bok-portrett figcaption, .bok-galleri figcaption { font-size: .72em; line-height: 1.35; color: #444; margin-top: .35em; }
+.bok h2 { font-size: 1.3em; font-weight: 500; margin: 1.6em 0 .5em; padding-bottom: .2em; border-bottom: 1px solid #999; break-after: avoid; }
+.bok p { margin: 0 0 .75em; }
+.bok-fortelling figure { margin: 1em 0; break-inside: avoid; }
+.bok-fortelling figure img { max-height: 120mm; width: auto; margin: 0 auto; }
+.bok-fortelling figcaption { font-size: .72em; color: #444; text-align: center; }
+.bok-fortelling blockquote { margin: 1em 1.5em; font-style: italic; }
+.bok-kort h2 { margin-top: 0; }
+.bok-utkast { font-family: var(--etikett); font-size: .72em; border: 1px solid #999; padding: .6em .9em; }
+.bok-tom, .bok-ingress { font-size: .86em; color: #333; }
+.bok table { width: 100%; border-collapse: collapse; font: inherit; }
+.bok th, .bok td { font-family: var(--brod); font-size: inherit; color: inherit; letter-spacing: 0; text-transform: none; background: none; }
+.bok tr { break-inside: avoid; }
+.bok-familie th { width: 7em; text-align: left; vertical-align: top; font-weight: 600; padding: .35em 1em .35em 0; }
+.bok-familie td, .bok-liv td { vertical-align: top; padding: .35em 0; border-bottom: 1px solid #ddd; }
+.bok-familie th { border-bottom: 1px solid #ddd; }
+.bok-liv { font-size: .9em; }
+.bok-liv .bok-aar { width: 3.6em; font-variant-numeric: tabular-nums; font-weight: 600; padding-right: .8em; }
+.bok-tid { display: block; font-size: .9em; color: #444; }
+.bok-note { font-family: var(--etikett); font-size: .62em; color: #444; margin-left: .15em; }
+.bok-galleri { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2em 1.4em; }
+.bok-galleri figure { margin: 0; break-inside: avoid; }
+.bok-galleri img { width: 100%; max-height: 80mm; object-fit: contain; object-position: left top; }
+.bok-kred { display: block; }
+.bok-kilder ol { font-size: .8em; line-height: 1.4; padding-left: 1.8em; margin: 0; }
+.bok-kilder li { margin-bottom: .3em; break-inside: avoid; }
+.bok-fot { margin-top: 2.4em; padding-top: .6em; border-top: 1px solid #999; font-size: .72em; color: #444; }
+@media screen and (max-width: 760px) {
+  .bok { margin: 0; padding: 24px 18px 40px; font-size: 19px; box-shadow: none; }
+  .bok-portrett { float: none; width: 62%; margin: 0 0 1em; }
+  .bok-galleri { grid-template-columns: 1fr; }
+  .bok-verktoy { padding: 10px 16px; }
+}
+@media print {
+  .bokside { background: #fff; }
+  .bok-verktoy { display: none; }
+  .bok { page: bok; max-width: none; margin: 0; padding: 0; box-shadow: none; font-size: 13pt; color: #000; }
+  .bok-portrett figcaption, .bok-galleri figcaption, .bok-tid, .bok-note, .bok-fot, .bok-over { color: #333; }
+  .bok h2 { border-color: #666; }
+}
+@page bok { size: A4; margin: 20mm 20mm 22mm;
+  @bottom-center { content: counter(page); font-family: "Newsreader", Georgia, serif; font-size: 10pt; color: #444; } }
