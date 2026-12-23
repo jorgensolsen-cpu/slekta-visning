@@ -4,9 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Oleanna Andersdotter | Slekta</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap">
 <link rel="stylesheet" href="../stil.css">
 <script>document.documentElement.classList.add("js")</script>
 
@@ -17,7 +14,7 @@
 <a class="merke" href="../index.html">Slekta</a>
 <button type="button" class="meny-knapp" aria-expanded="false" aria-controls="hovedmeny">Meny</button>
 <div class="menyer" id="hovedmeny">
-<nav class="meny" aria-label="Hovedmeny"><a href="../index.html">Fortellinger</a><a href="../vifte.html">Vifta</a><a href="../tre.html">Treet</a><a href="../kart.html">Kartet</a><a href="../flukt.html">Flukten</a><a href="../personer/index.html">Personer</a><a href="../skuter/index.html">Skutene</a><a href="../bilder.html">Bilder</a><a href="../tall.html">I tall</a></nav>
+<nav class="meny" aria-label="Hovedmeny"><a href="../index.html">Fortellinger</a><a href="../vifte.html">Vifta</a><a href="../tre.html">Treet</a><a href="../kart.html">Kartet</a><a href="../flukt.html">Flukten</a><a href="../personer/index.html">Personer</a><a href="../skuter/index.html">Skutene</a><a href="../steder/index.html">Stedene</a><a href="../bilder.html">Bilder</a><a href="../tall.html">I tall</a></nav>
 <details class="arbeidsbord"><summary>Arbeidsbord</summary>
 <nav class="arbeid-lenker" aria-label="Arbeidsbord"><a href="../kilder.html">Kilder</a><a href="../spor.html">Spor</a><a href="../logg.html">Logg</a></nav></details>
 
@@ -30,6 +27,7 @@
   k.addEventListener("click", function () {
     var apen = t.classList.toggle("apen");
     k.setAttribute("aria-expanded", String(apen));
+    k.textContent = apen ? "Lukk" : "Meny";
     if (apen) d.open = true;
   });
   document.addEventListener("click", function (e) { if (d.open && !d.contains(e.target) && !matchMedia("(max-width: 760px)").matches) d.open = false; });
@@ -40,7 +38,7 @@
 <li>Kjent bare fra dåpsindeksen 1841.</li>
 </ul></details></div></div><aside class="personside-hoyre"><section class="faktaboks familieboks" id="familie"><h2>Familie</h2><ul class="familie"><li><span class="rolle">Gift med</span><a href="../personer/I1225.html">Nicklas Hjalmanne</a></li><li><span class="rolle">Barn</span><a href="../personer/I1041.html">Caroline Niklasdotter</a> <span class="etikett">f. 1840</span></li></ul></section><section class="tidslinje" id="kildene"><div class="tidslinje-hode"><h2>Livet i kildene</h2><span class="etikett">1 sitert</span></div><ul class="fakta"><li id="k0"><span class="tl-aar">1841</span><span class="tl-innhold"><span class="hva"><span class="status sitert" title="Sitert"><span class="skjult-tekst">Sitert</span></span>Nevnt</span>6.1.1841 i Skee, Bohuslän<span class="notat">Mor ved datteren Carolinas dåp, ifølge dåpsindeksen</span><span class="kilde">Kilde: <a href="../kilder.html#S1170">Sweden, Baptisms, 1611-1920 (FamilySearch-indeks)</a>, <a href="https://www.familysearch.org/ark:/61903/1:1:V7R3-3QH">lenke</a></span><span class="utsnitt"><a class="lys" data-gruppe="kilder" data-tekst="&lt;strong&gt;Utsnitt av kilden&lt;/strong&gt;&lt;a href=&quot;../kilder.html#S1170&quot;&gt;Sweden, Baptisms, 1611-1920 (FamilySearch-indeks)&lt;/a&gt;, &lt;a href=&quot;https://www.familysearch.org/ark:/61903/1:1:V7R3-3QH&quot;&gt;lenke&lt;/a&gt;" href="../bilder/kilder/sverige-familysearch-dop-1841-carolina-indeks.jpg"><img src="../bilder/kilder/sverige-familysearch-dop-1841-carolina-indeks.jpg" alt="Utsnitt av kilden" loading="lazy"></a></span></span></li></ul><p class="forklaring-status etikett"><span><span class="status sjekket"></span>Sjekket</span><span><span class="status sitert"></span>Sitert</span><span><span class="status sekundær"></span>Sekundær</span><span><span class="status ingen"></span>Ingen kilde</span></p><p class="etikett" style="margin-top:22px">ID I1226. Fil: data/personer/I1226-oleanna-andersdotter.md</p></section></aside></div>
 </main>
-<footer class="bunn"><div>Bygget 12.12.2026 fra tekstfilene i repoet «slekt».
+<footer class="bunn"><div>Bygget 23.12.2026 fra tekstfilene i repoet «slekt».
 Levende personer og personer født etter 1926 er ikke med.</div></footer>
 </body>
 </html>

@@ -4,9 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kilder | Slekta</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap">
 <link rel="stylesheet" href="stil.css">
 <script>document.documentElement.classList.add("js")</script>
 
@@ -17,7 +14,7 @@
 <a class="merke" href="index.html">Slekta</a>
 <button type="button" class="meny-knapp" aria-expanded="false" aria-controls="hovedmeny">Meny</button>
 <div class="menyer" id="hovedmeny">
-<nav class="meny" aria-label="Hovedmeny"><a href="index.html">Fortellinger</a><a href="vifte.html">Vifta</a><a href="tre.html">Treet</a><a href="kart.html">Kartet</a><a href="flukt.html">Flukten</a><a href="personer/index.html">Personer</a><a href="skuter/index.html">Skutene</a><a href="bilder.html">Bilder</a><a href="tall.html">I tall</a></nav>
+<nav class="meny" aria-label="Hovedmeny"><a href="index.html">Fortellinger</a><a href="vifte.html">Vifta</a><a href="tre.html">Treet</a><a href="kart.html">Kartet</a><a href="flukt.html">Flukten</a><a href="personer/index.html">Personer</a><a href="skuter/index.html">Skutene</a><a href="steder/index.html">Stedene</a><a href="bilder.html">Bilder</a><a href="tall.html">I tall</a></nav>
 <details class="arbeidsbord" data-aktiv><summary>Arbeidsbord</summary>
 <nav class="arbeid-lenker" aria-label="Arbeidsbord"><a href="kilder.html" aria-current="page">Kilder</a><a href="spor.html">Spor</a><a href="logg.html">Logg</a></nav></details>
 
@@ -30,6 +27,7 @@
   k.addEventListener("click", function () {
     var apen = t.classList.toggle("apen");
     k.setAttribute("aria-expanded", String(apen));
+    k.textContent = apen ? "Lukk" : "Meny";
     if (apen) d.open = true;
   });
   document.addEventListener("click", function (e) { if (d.open && !d.contains(e.target) && !matchMedia("(max-width: 760px)").matches) d.open = false; });
@@ -39,10 +37,15 @@
 <h1>Kilder</h1>
 <p class="ingress smal">Hvor godt er slekta dokumentert? Tabellen teller fakta (fødsel, dåp, død, gravferd,
 yrker, bosteder og andre hendelser) etter kildestatus.</p>
-<h2>Kildestatus per linje</h2><table><thead><tr><th>Linje</th><th class="tall">Sjekket</th><th class="tall">Sitert</th><th class="tall">Sekundær</th><th class="tall">Ingen kilde</th></tr></thead><tbody><tr><td>Olsen</td><td class="tall">114</td><td class="tall">119</td><td class="tall">82</td><td class="tall">462</td></tr><tr><td>Mathiassen</td><td class="tall">94</td><td class="tall">91</td><td class="tall">39</td><td class="tall">265</td></tr><tr><td>Stenmark</td><td class="tall">144</td><td class="tall">129</td><td class="tall">76</td><td class="tall">278</td></tr><tr><td>Skram og Fredriksen</td><td class="tall">150</td><td class="tall">57</td><td class="tall">5</td><td class="tall">95</td></tr></tbody></table>
+<h2>Kildestatus per linje</h2><table><thead><tr><th>Linje</th><th class="tall">Sjekket</th><th class="tall">Sitert</th><th class="tall">Sekundær</th><th class="tall">Ingen kilde</th></tr></thead><tbody><tr><td>Olsen</td><td class="tall">176</td><td class="tall">139</td><td class="tall">75</td><td class="tall">461</td></tr><tr><td>Mathiassen</td><td class="tall">164</td><td class="tall">163</td><td class="tall">34</td><td class="tall">255</td></tr><tr><td>Stenmark</td><td class="tall">314</td><td class="tall">188</td><td class="tall">80</td><td class="tall">261</td></tr><tr><td>Skram og Fredriksen</td><td class="tall">232</td><td class="tall">66</td><td class="tall">6</td><td class="tall">87</td></tr></tbody></table>
 <h2>Alle kilder</h2>
 <p class="etikett smal">Primærkilder først. Døde lenker er beholdt og merket.</p>
-<table><thead><tr><th>ID</th><th>Kilde</th><th>Type</th><th>Nivå</th></tr></thead><tbody><tr id="S1038"><td>S1038</td><td><strong>Flyktningkontoret i Stockholm, Kjesäterkartoteket (RA-S-6753), bolk 9-11</strong>
+<table><thead><tr><th>ID</th><th>Kilde</th><th>Type</th><th>Nivå</th></tr></thead><tbody><tr id="S1253"><td>S1253</td><td><strong>Attest fra Wendel Skoindustri A/S, Halden 5.1.1957, for Kjell Stenmark</strong>
+
+
+<br><span class="dempet">Papir i familiens eie, funnet på loftet av Jørgen 13.12.2026. Lest av Klokkeren på notater/skanninger-baksider/loftsfunn-2026-12-13-oversikt-mobil.jpg. Skal fotograferes på nytt.</span>
+<br><span class="etikett">Brukt hos: <a href="personer/I6.html">Kjell Albert Stenmark</a></span></td>
+<td>arkiv</td><td>primær</td></tr><tr id="S1038"><td>S1038</td><td><strong>Flyktningkontoret i Stockholm, Kjesäterkartoteket (RA-S-6753), bolk 9-11</strong>
 <br><span class="dempet">Digitalarkivet</span>
 
 <br><span class="dempet">Kortene finnes via «Søk i flyktninger til Sverige 1940-1945» på Digitalarkivet. Lest i tidligere chatter, se notater/krigsarene.md.</span>
@@ -52,15 +55,45 @@ yrker, bosteder og andre hendelser) etter kildestatus.</p>
 
 
 <br><span class="etikett">Brukt hos: <a href="personer/I17.html">Aage Bernhardt Stenmark</a>, <a href="personer/I26.html">Hilda Kaspara Jacobsen</a>, <a href="personer/I6.html">Kjell Albert Stenmark</a>, <a href="personer/I16.html">Oskar Andreas Otto Stenmark</a></span></td>
+<td>arkiv</td><td>primær</td></tr><tr id="S1252"><td>S1252</td><td><strong>Legitimasjonskort for H.S. nr. 5484, Kjell Stenmark, Sarpsborg</strong>
+
+
+<br><span class="dempet">Papir i familiens eie, funnet på loftet av Jørgen 13.12.2026. H.S. er trolig Hjemmestyrkene. Datoen ser ut til å være endret: et siffer foran 6-tallet er trolig skrapet bort, og siste siffer i årstallet er stemplet over. Lest på mobilbilder i notater/loftsfunn-kjell-2026-12-13/. Skal fotograferes på</span>
+<br><span class="etikett">Brukt hos: <a href="personer/I6.html">Kjell Albert Stenmark</a></span></td>
 <td>arkiv</td><td>primær</td></tr><tr id="S1042"><td>S1042</td><td><strong>Oslo politidistrikt, Emigrantprotokoll nr. 6 (1876-1880), Digitalarkivet</strong>
 <br><span class="dempet">Digitalarkivet</span>
 
 
 <br><span class="etikett">Brukt hos: <a href="personer/I128.html">Embret Olsen</a></span></td>
-<td>arkiv</td><td>primær</td></tr><tr id="S1230"><td>S1230</td><td><strong>Aftenposten (avis)</strong>
+<td>arkiv</td><td>primær</td></tr><tr id="S1251"><td>S1251</td><td><strong>Vernepliktbok for Kjell Albert Stenmark, nr. 16-14855/46 B, Halden 9.10.1950</strong>
+
+
+<br><span class="dempet">Papir i familiens eie, funnet på loftet av Jørgen 13.12.2026. Lest på mobilbilder i notater/loftsfunn-kjell-2026-12-13/ av Postmesteren og Klokkeren. Skal fotograferes på nytt.</span>
+<br><span class="etikett">Brukt hos: <a href="personer/I6.html">Kjell Albert Stenmark</a>, <a href="personer/I16.html">Oskar Andreas Otto Stenmark</a></span></td>
+<td>arkiv</td><td>primær</td></tr><tr id="S1293"><td>S1293</td><td><strong>Aftenbladet (Kristiania), 21. juli 1863</strong>
+
+<br><a href="https://www.nb.no/items/d02e927dc3f0f4f3d9498535ecc353e9">S. 3, «Ankomne og afgaaede Fartøjer»</a>
+<br><span class="dempet">Lest på skannet side av Skipperen 14.12.2026. Fri hos Nasjonalbiblioteket.</span>
+</td>
+<td>avis</td><td>primær</td></tr><tr id="S1230"><td>S1230</td><td><strong>Aftenposten (avis)</strong>
 <br><span class="dempet">Nasjonalbiblioteket</span>
 
 <br><span class="dempet">Lest i Nasjonalbibliotekets avissamling, nb.no</span>
+</td>
+<td>avis</td><td>primær</td></tr><tr id="S1269"><td>S1269</td><td><strong>Australske aviser om «Gladys» i januar 1910 (Trove, National Library of Australia)</strong>
+
+<br><a href="https://nla.gov.au/nla.news-article10828098">The Argus, Melbourne, 18.1.1910 s. 4</a><br><a href="https://nla.gov.au/nla.news-article196087297">The Age, Melbourne, 18.1.1910 s. 6</a>
+<br><span class="dempet">Lest på skannet side av Skipperen 14.12.2026. The Argus, kommet 17. januar: «Gladys, bq., 1,345 tons, F. Gray, from Fredrikstadt, Norway. John Sharp and Sons, agents.» The Age har det samme med «Gray, from Fredrikstadt». Lasten var 600 standards gulvbord, panel og kledning til John Sharp and Sons (m</span>
+</td>
+<td>avis</td><td>primær</td></tr><tr id="S1266"><td>S1266</td><td><strong>Australske aviser om «Lota» i 1909 (Trove, National Library of Australia)</strong>
+
+<br><a href="https://nla.gov.au/nla.news-article196143461">The Age, Melbourne, 25.1.1909 s. 4</a>
+<br><span class="dempet">The Age er lest på skannet side av Skipperen 14.12.2026: kom 23. januar, bark, 1529 tonn, «Brown, from Friedrichstadt», agent J. Sharp and Sons. Resten er lest som maskintekst i trefflista i Trove: Daily Commercial News and Shipping List (Sydney) 1.-5.3.1909 s. 5 har henne i havn i Melbourne, «Brown</span>
+</td>
+<td>avis</td><td>primær</td></tr><tr id="S1262"><td>S1262</td><td><strong>Australske aviser om «Polymnia» i 1900 (Trove, National Library of Australia)</strong>
+
+<br><a href="https://trove.nla.gov.au/search/category/newspapers?keyword=Polymnia&amp;l-decade=190&amp;l-year=1900&amp;l-month=08&amp;sortBy=dateAsc">Søket i Trove</a><br><a href="https://nla.gov.au/nla.news-article9055200">The Argus, Melbourne, 5.4.1900 s. 4</a>
+<br><span class="dempet">The Argus 5.4.1900 er åpnet av Skipperen 14.12.2026: første del av artikkelen er lest på siden, og slutten bare som maskintekst. Tysk firemaster, trelast fra Fredrikstad, avreise 3. januar, hardt vær i starten og så en vanlig reise, skal til Newcastle etter kull. Resten under er bare lest som utdrag</span>
 </td>
 <td>avis</td><td>primær</td></tr><tr id="S1248"><td>S1248</td><td><strong>Christiania Nyheds- og Avertissementsblad (avis, Kristiania)</strong>
 <br><span class="dempet">Nasjonalbiblioteket</span>
@@ -81,7 +114,7 @@ yrker, bosteder og andre hendelser) etter kildestatus.</p>
 <br><span class="dempet">Nasjonalbiblioteket</span>
 
 <br><span class="dempet">Lest i Nasjonalbibliotekets avissamling, nb.no</span>
-<br><span class="etikett">Brukt hos: <a href="personer/I45.html">Mads Marentius Mathiassen</a>, <a href="personer/I46.html">Ragnhild Halvorsen</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I45.html">Mads Marentius Mathiassen</a>, <a href="personer/I46.html">Ragnhild Halvorsen</a>, <a href="personer/I500549.html">Truls Otto Stenmark</a></span></td>
 <td>avis</td><td>primær</td></tr><tr id="S1075"><td>S1075</td><td><strong>Fjordenes Blad</strong>
 <br><span class="dempet">Nasjonalbiblioteket</span>
 
@@ -91,7 +124,7 @@ yrker, bosteder og andre hendelser) etter kildestatus.</p>
 <br><span class="dempet">Nasjonalbiblioteket</span>
 
 <br><span class="dempet">Lest i Nasjonalbibliotekets avissamling, nb.no</span>
-<br><span class="etikett">Brukt hos: <a href="personer/I61.html">Otilde Gregorine Nathalie Nielsdatter</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I16.html">Oskar Andreas Otto Stenmark</a>, <a href="personer/I61.html">Otilde Gregorine Nathalie Nielsdatter</a></span></td>
 <td>avis</td><td>primær</td></tr><tr id="S1235"><td>S1235</td><td><strong>Fredrikshalds Tilskuer (avis)</strong>
 <br><span class="dempet">Nasjonalbiblioteket</span>
 
@@ -106,7 +139,7 @@ yrker, bosteder og andre hendelser) etter kildestatus.</p>
 <br><span class="dempet">Nasjonalbiblioteket</span>
 
 <br><span class="dempet">Lest i Nasjonalbibliotekets avissamling, nb.no</span>
-<br><span class="etikett">Brukt hos: <a href="personer/I21.html">Albert Einar Stenmark</a>, <a href="personer/I1002.html">Alma Nilsen</a>, <a href="personer/I43.html">Bjarne Marinius Skram</a>, <a href="personer/I42.html">Edvard Olsen</a>, <a href="personer/I47.html">Esther Sofie Henriksen</a>, <a href="personer/I496.html">Gustav Konrad Jacobsen</a>, <a href="personer/I495.html">Haakon Jacobsen</a>, <a href="personer/I26.html">Hilda Kaspara Jacobsen</a>, <a href="personer/I152.html">Klaus Fredriksen</a>, <a href="personer/I153.html">Kristian Reidar Fredriksen</a>, <a href="personer/I44.html">Lilly Fredriksen</a>, <a href="personer/I493.html">Lovise Lindquist</a>, <a href="personer/I15.html">Olaf Jørgen Olsen</a>, <a href="personer/I16.html">Oskar Andreas Otto Stenmark</a>, <a href="personer/I497.html">Oskar Jacobsen</a>, <a href="personer/I162.html">Signe Nilsen</a>, <a href="personer/I151.html">Trine Marie Pettersen</a>, <a href="personer/I494.html">Valborg Jacobsen</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I17.html">Aage Bernhardt Stenmark</a>, <a href="personer/I21.html">Albert Einar Stenmark</a>, <a href="personer/I1002.html">Alma Nilsen</a>, <a href="personer/I43.html">Bjarne Marinius Skram</a>, <a href="personer/I42.html">Edvard Olsen</a>, <a href="personer/I47.html">Esther Sofie Henriksen</a>, <a href="personer/I496.html">Gustav Konrad Jacobsen</a>, <a href="personer/I495.html">Haakon Jacobsen</a>, <a href="personer/I19.html">Helge Gotfred Stenmark</a>, <a href="personer/I26.html">Hilda Kaspara Jacobsen</a>, <a href="personer/I6.html">Kjell Albert Stenmark</a>, <a href="personer/I152.html">Klaus Fredriksen</a>, <a href="personer/I153.html">Kristian Reidar Fredriksen</a>, <a href="personer/I44.html">Lilly Fredriksen</a>, <a href="personer/I493.html">Lovise Lindquist</a>, <a href="personer/I498.html">Marit Jacobsen</a>, <a href="personer/I500548.html">Marvel Signora Andersen</a>, <a href="personer/I15.html">Olaf Jørgen Olsen</a>, <a href="personer/I16.html">Oskar Andreas Otto Stenmark</a>, <a href="personer/I497.html">Oskar Jacobsen</a>, <a href="personer/I162.html">Signe Nilsen</a>, <a href="personer/I151.html">Trine Marie Pettersen</a>, <a href="personer/I500549.html">Truls Otto Stenmark</a>, <a href="personer/I494.html">Valborg Jacobsen</a></span></td>
 <td>avis</td><td>primær</td></tr><tr id="S1115"><td>S1115</td><td><strong>Morgenbladet (avis)</strong>
 
 
@@ -141,7 +174,7 @@ yrker, bosteder og andre hendelser) etter kildestatus.</p>
 
 
 
-<br><span class="etikett">Brukt hos: <a href="personer/I1160.html">Daniel Stenmark</a>, <a href="personer/I41.html">Johan Petter Stenmark</a>, <a href="personer/I1165.html">Josef Stenmark</a>, <a href="personer/I58.html">Truls August Stenmark</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I1160.html">Daniel Stenmark</a>, <a href="personer/I41.html">Johan Petter Stenmark</a>, <a href="personer/I1165.html">Josef Stenmark</a>, <a href="personer/I58.html">Truls August Stenmark</a>, <a href="personer/I500549.html">Truls Otto Stenmark</a></span></td>
 <td>avis</td><td>primær</td></tr><tr id="S1148"><td>S1148</td><td><strong>Sarpsborg Arbeiderblad</strong>
 <br><span class="dempet">Nasjonalbiblioteket</span>
 
@@ -151,7 +184,7 @@ yrker, bosteder og andre hendelser) etter kildestatus.</p>
 <br><span class="dempet">Nasjonalbiblioteket</span>
 
 <br><span class="dempet">Lest i Nasjonalbibliotekets avissamling, nb.no</span>
-<br><span class="etikett">Brukt hos: <a href="personer/I21.html">Albert Einar Stenmark</a>, <a href="personer/I1002.html">Alma Nilsen</a>, <a href="personer/I122.html">Andrea Johannesdatter Liukoinen</a>, <a href="personer/I42.html">Edvard Olsen</a>, <a href="personer/I22.html">Johan Henrik Stenmark</a>, <a href="personer/I61.html">Otilde Gregorine Nathalie Nielsdatter</a>, <a href="personer/I162.html">Signe Nilsen</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I21.html">Albert Einar Stenmark</a>, <a href="personer/I1002.html">Alma Nilsen</a>, <a href="personer/I122.html">Andrea Johannesdatter Liukoinen</a>, <a href="personer/I42.html">Edvard Olsen</a>, <a href="personer/I491.html">Emelie Røed</a>, <a href="personer/I26.html">Hilda Kaspara Jacobsen</a>, <a href="personer/I22.html">Johan Henrik Stenmark</a>, <a href="personer/I474.html">Lornts Severin Røed</a>, <a href="personer/I489.html">Mina Amalie Olsdatter</a>, <a href="personer/I154.html">Ole Pettersen</a>, <a href="personer/I16.html">Oskar Andreas Otto Stenmark</a>, <a href="personer/I61.html">Otilde Gregorine Nathalie Nielsdatter</a>, <a href="personer/I162.html">Signe Nilsen</a></span></td>
 <td>avis</td><td>primær</td></tr><tr id="S1229"><td>S1229</td><td><strong>Stavangeren (avis)</strong>
 <br><span class="dempet">Nasjonalbiblioteket</span>
 
@@ -192,36 +225,71 @@ yrker, bosteder og andre hendelser) etter kildestatus.</p>
 
 
 <br><span class="etikett">Brukt hos: <a href="personer/I1050.html">Johan Anton Ludvig Halvorsen</a></span></td>
-<td>fangeprotokoll</td><td>primær</td></tr><tr id="S10"><td>S10</td><td><strong>1865-telling for 0420 Eidskog</strong>
+<td>fangeprotokoll</td><td>primær</td></tr><tr id="S1305"><td>S1305</td><td><strong>1865-telling for 0116P Berg prestegjeld, Digitalarkivet</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+<br><span class="etikett">Brukt hos: <a href="personer/I500580.html">Anne Kirstine Nilsdatter</a>, <a href="personer/I500581.html">Jonas Pedersen</a>, <a href="personer/I61.html">Otilde Gregorine Nathalie Nielsdatter</a></span></td>
+<td>folketelling</td><td>primær</td></tr><tr id="S1295"><td>S1295</td><td><strong>1865-telling for 0125P Eidsberg prestegjeld, Digitalarkivet</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+<br><span class="etikett">Brukt hos: <a href="personer/I1229.html">Anne Maria Olsdatter</a>, <a href="personer/I500565.html">Johan Olsen</a>, <a href="personer/I500562.html">Karoline Olsdatter</a>, <a href="personer/I1051.html">Maren Oline Olsdatter</a>, <a href="personer/I1062.html">Marie Andersdatter</a>, <a href="personer/I500563.html">Ole Anton Olsen</a>, <a href="personer/I1061.html">Ole Olsen</a>, <a href="personer/I500564.html">Regine Olsdatter</a></span></td>
+<td>folketelling</td><td>primær</td></tr><tr id="S1303"><td>S1303</td><td><strong>1865-telling for 0236P Nes prestegjeld (Romerike), Digitalarkivet</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+<br><span class="etikett">Brukt hos: <a href="personer/I500569.html">Marte Carlsdatter</a>, <a href="personer/I500568.html">Torger Toresen</a></span></td>
+<td>folketelling</td><td>primær</td></tr><tr id="S10"><td>S10</td><td><strong>1865-telling for 0420 Eidskog</strong>
 
 <br><span class="dod-lenke">http://digitalarkivet.no/cgi-win/webcens.exe?slag=visbase&amp;filnamn=f60420&amp;personpostnr=2518&amp;merk=2518</span> <span class="merknad-dod">død lenke</span>
 
 <br><span class="etikett">Brukt hos: <a href="personer/I129.html">Arne Olsen</a>, <a href="personer/I42.html">Edvard Olsen</a>, <a href="personer/I128.html">Embret Olsen</a>, <a href="personer/I131.html">Kristian Olsen</a>, <a href="personer/I134.html">Maren Olsdatter</a>, <a href="personer/I127.html">Marthe Embretsdatter</a>, <a href="personer/I135.html">Marthea Olsdatter</a>, <a href="personer/I126.html">Ole Hansen</a>, <a href="personer/I130.html">Ole Olsen</a>, <a href="personer/I133.html">Olia Olsdatter</a>, <a href="personer/I132.html">Sigvard Olsen</a></span></td>
+<td>folketelling</td><td>primær</td></tr><tr id="S1311"><td>S1311</td><td><strong>1865-telling for 0421L Vinger prestegjeld, Digitalarkivet</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+<br><span class="etikett">Brukt hos: <a href="personer/I500510.html">Anton Johannesen Liukoinen</a>, <a href="personer/I500509.html">Gunerius Johannesen Liukoinen</a>, <a href="personer/I177.html">Gunhild Gulbrandsdatter</a>, <a href="personer/I176.html">Johannes Mortensen Liukoinen</a>, <a href="personer/I500512.html">Karen Johannesdatter Liukoinen</a>, <a href="personer/I500508.html">Martin Johannesen Liukoinen</a>, <a href="personer/I500507.html">Ole Johannesen Liukoinen</a>, <a href="personer/I500513.html">Oline Johannesdatter Liukoinen</a></span></td>
 <td>folketelling</td><td>primær</td></tr><tr id="S1064"><td>S1064</td><td><strong>1865-telling for Glemmen prestegjeld, Digitalarkivet</strong>
 <br><span class="dempet">Digitalarkivet</span>
 
 
-<br><span class="etikett">Brukt hos: <a href="personer/I447.html">Margrethe Marie Guttormsen</a>, <a href="personer/I454.html">Mons Guttormsen</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I446.html">Hans Mathiassen</a>, <a href="personer/I463.html">Maren Louise Andersdatter</a>, <a href="personer/I447.html">Margrethe Marie Guttormsen</a>, <a href="personer/I462.html">Mathias Jakobsen</a>, <a href="personer/I454.html">Mons Guttormsen</a></span></td>
 <td>folketelling</td><td>primær</td></tr><tr id="S1084"><td>S1084</td><td><strong>1875-telling for 0101 Fredrikshald, Digitalarkivet</strong>
 <br><span class="dempet">Digitalarkivet</span>
 
 
 <br><span class="etikett">Brukt hos: <a href="personer/I1081.html">Augusta Andersdatter</a>, <a href="personer/I1080.html">Peter Fredriksen</a>, <a href="personer/I150.html">Petter August Fredriksen</a></span></td>
+<td>folketelling</td><td>primær</td></tr><tr id="S1306"><td>S1306</td><td><strong>1875-telling for 0116P Berg prestegjeld, Digitalarkivet</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+<br><span class="etikett">Brukt hos: <a href="personer/I500580.html">Anne Kirstine Nilsdatter</a>, <a href="personer/I500578.html">Brynild Nilsen</a>, <a href="personer/I500581.html">Jonas Pedersen</a>, <a href="personer/I61.html">Otilde Gregorine Nathalie Nielsdatter</a></span></td>
+<td>folketelling</td><td>primær</td></tr><tr id="S1310"><td>S1310</td><td><strong>1875-telling for 0402B Kongsvinger kjøpstad, Digitalarkivet</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+<br><span class="etikett">Brukt hos: <a href="personer/I122.html">Andrea Johannesdatter Liukoinen</a>, <a href="personer/I177.html">Gunhild Gulbrandsdatter</a>, <a href="personer/I500514.html">Gustava Johannesdatter Liukoinen</a>, <a href="personer/I176.html">Johannes Mortensen Liukoinen</a>, <a href="personer/I500511.html">Julius Johannesen Liukoinen</a></span></td>
 <td>folketelling</td><td>primær</td></tr><tr id="S1013"><td>S1013</td><td><strong>1875-telling for 0420P Eidskog prestegjeld, Digitalarkivet</strong>
 
 <br><a href="https://www.digitalarkivet.no/census/person/pf01052066003075">Edvard Olsen hos foreldrene på Godtland, krets 5 Fjeld</a>
 
 <br><span class="etikett">Brukt hos: <a href="personer/I42.html">Edvard Olsen</a>, <a href="personer/I131.html">Kristian Olsen</a>, <a href="personer/I127.html">Marthe Embretsdatter</a>, <a href="personer/I135.html">Marthea Olsdatter</a>, <a href="personer/I126.html">Ole Hansen</a>, <a href="personer/I132.html">Sigvard Olsen</a></span></td>
+<td>folketelling</td><td>primær</td></tr><tr id="S1312"><td>S1312</td><td><strong>1875-telling for 0421L Vinger prestegjeld, Digitalarkivet</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+<br><span class="etikett">Brukt hos: <a href="personer/I176.html">Johannes Mortensen Liukoinen</a>, <a href="personer/I500512.html">Karen Johannesdatter Liukoinen</a>, <a href="personer/I500513.html">Oline Johannesdatter Liukoinen</a></span></td>
 <td>folketelling</td><td>primær</td></tr><tr id="S1085"><td>S1085</td><td><strong>1885-telling for 0101 Fredrikshald, Digitalarkivet</strong>
 <br><span class="dempet">Digitalarkivet</span>
 
 
-<br><span class="etikett">Brukt hos: <a href="personer/I171.html">Antonette Karoline Beian</a>, <a href="personer/I1081.html">Augusta Andersdatter</a>, <a href="personer/I161.html">Bjarne Skram</a>, <a href="personer/I170.html">Ole Andersen Skram</a>, <a href="personer/I1080.html">Peter Fredriksen</a>, <a href="personer/I150.html">Petter August Fredriksen</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I1002.html">Alma Nilsen</a>, <a href="personer/I171.html">Antonette Karoline Beian</a>, <a href="personer/I1081.html">Augusta Andersdatter</a>, <a href="personer/I161.html">Bjarne Skram</a>, <a href="personer/I491.html">Emelie Røed</a>, <a href="personer/I474.html">Lornts Severin Røed</a>, <a href="personer/I60.html">Lovise Sofie Brynildsen</a>, <a href="personer/I445.html">Marthe Thoresdatter</a>, <a href="personer/I170.html">Ole Andersen Skram</a>, <a href="personer/I154.html">Ole Pettersen</a>, <a href="personer/I1080.html">Peter Fredriksen</a>, <a href="personer/I150.html">Petter August Fredriksen</a>, <a href="personer/I1001.html">Sevrin Nilsen</a>, <a href="personer/I162.html">Signe Nilsen</a>, <a href="personer/I151.html">Trine Marie Pettersen</a></span></td>
 <td>folketelling</td><td>primær</td></tr><tr id="S1065"><td>S1065</td><td><strong>1885-telling for 0103 Fredrikstad kjøpstad, Digitalarkivet</strong>
 <br><span class="dempet">Digitalarkivet</span>
 
 
-<br><span class="etikett">Brukt hos: <a href="personer/I1053.html">Clara Marie Halvorsen</a>, <a href="personer/I1052.html">Jenny Olava Halvorsen</a>, <a href="personer/I1050.html">Johan Anton Ludvig Halvorsen</a>, <a href="personer/I1051.html">Maren Oline Olsdatter</a>, <a href="personer/I46.html">Ragnhild Halvorsen</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I1053.html">Clara Marie Halvorsen</a>, <a href="personer/I1200.html">Halvor Torgersen</a>, <a href="personer/I500574.html">Hanna Mathea Mathisdatter</a>, <a href="personer/I1052.html">Jenny Olava Halvorsen</a>, <a href="personer/I1050.html">Johan Anton Ludvig Halvorsen</a>, <a href="personer/I1201.html">Karen Jakobsdatter</a>, <a href="personer/I463.html">Maren Louise Andersdatter</a>, <a href="personer/I1051.html">Maren Oline Olsdatter</a>, <a href="personer/I500573.html">Margrete Sofie Mathisdatter</a>, <a href="personer/I462.html">Mathias Jakobsen</a>, <a href="personer/I46.html">Ragnhild Halvorsen</a></span></td>
 <td>folketelling</td><td>primær</td></tr><tr id="S1183"><td>S1183</td><td><strong>1885-telling for 1001 Kristiansand kjøpstad, Digitalarkivet</strong>
 <br><span class="dempet">Digitalarkivet</span>
 <br><a href="https://www.digitalarkivet.no/census/person/pf01053284001930">Nilssine Klaudine Nilsen, pleiepike, Tordenskjoldsgade</a>
@@ -231,12 +299,12 @@ yrker, bosteder og andre hendelser) etter kildestatus.</p>
 <br><span class="dempet">Digitalarkivet</span>
 
 
-<br><span class="etikett">Brukt hos: <a href="personer/I171.html">Antonette Karoline Beian</a>, <a href="personer/I1081.html">Augusta Andersdatter</a>, <a href="personer/I161.html">Bjarne Skram</a>, <a href="personer/I170.html">Ole Andersen Skram</a>, <a href="personer/I1080.html">Peter Fredriksen</a>, <a href="personer/I150.html">Petter August Fredriksen</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I1002.html">Alma Nilsen</a>, <a href="personer/I171.html">Antonette Karoline Beian</a>, <a href="personer/I1081.html">Augusta Andersdatter</a>, <a href="personer/I161.html">Bjarne Skram</a>, <a href="personer/I60.html">Lovise Sofie Brynildsen</a>, <a href="personer/I445.html">Marthe Thoresdatter</a>, <a href="personer/I170.html">Ole Andersen Skram</a>, <a href="personer/I154.html">Ole Pettersen</a>, <a href="personer/I1080.html">Peter Fredriksen</a>, <a href="personer/I150.html">Petter August Fredriksen</a>, <a href="personer/I1001.html">Sevrin Nilsen</a>, <a href="personer/I162.html">Signe Nilsen</a>, <a href="personer/I151.html">Trine Marie Pettersen</a></span></td>
 <td>folketelling</td><td>primær</td></tr><tr id="S1066"><td>S1066</td><td><strong>1891-telling for 0103 Fredrikstad kjøpstad, Digitalarkivet</strong>
 <br><span class="dempet">Digitalarkivet</span>
 
 
-<br><span class="etikett">Brukt hos: <a href="personer/I1053.html">Clara Marie Halvorsen</a>, <a href="personer/I1055.html">Hans Martin Theodor Halvorsen</a>, <a href="personer/I1052.html">Jenny Olava Halvorsen</a>, <a href="personer/I1050.html">Johan Anton Ludvig Halvorsen</a>, <a href="personer/I1054.html">Johan Ludvig Halvorsen</a>, <a href="personer/I1051.html">Maren Oline Olsdatter</a>, <a href="personer/I1056.html">Ole Kristian Halvorsen</a>, <a href="personer/I46.html">Ragnhild Halvorsen</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I1053.html">Clara Marie Halvorsen</a>, <a href="personer/I1200.html">Halvor Torgersen</a>, <a href="personer/I1055.html">Hans Martin Theodor Halvorsen</a>, <a href="personer/I446.html">Hans Mathiassen</a>, <a href="personer/I1052.html">Jenny Olava Halvorsen</a>, <a href="personer/I1050.html">Johan Anton Ludvig Halvorsen</a>, <a href="personer/I1054.html">Johan Ludvig Halvorsen</a>, <a href="personer/I1201.html">Karen Jakobsdatter</a>, <a href="personer/I45.html">Mads Marentius Mathiassen</a>, <a href="personer/I463.html">Maren Louise Andersdatter</a>, <a href="personer/I1051.html">Maren Oline Olsdatter</a>, <a href="personer/I447.html">Margrethe Marie Guttormsen</a>, <a href="personer/I462.html">Mathias Jakobsen</a>, <a href="personer/I1056.html">Ole Kristian Halvorsen</a>, <a href="personer/I46.html">Ragnhild Halvorsen</a></span></td>
 <td>folketelling</td><td>primær</td></tr><tr id="S1141"><td>S1141</td><td><strong>1891-telling for 0116 Berg herred, Digitalarkivet</strong>
 <br><span class="dempet">Digitalarkivet</span>
 
@@ -246,7 +314,22 @@ yrker, bosteder og andre hendelser) etter kildestatus.</p>
 <br><span class="dempet">Digitalarkivet</span>
 
 
-<br><span class="etikett">Brukt hos: <a href="personer/I122.html">Andrea Johannesdatter Liukoinen</a>, <a href="personer/I42.html">Edvard Olsen</a>, <a href="personer/I123.html">Gunda Mathilde Edvardsdatter</a>, <a href="personer/I15.html">Olaf Jørgen Olsen</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I500553.html">Agnes Andreasdatter</a>, <a href="personer/I500555.html">Albertine Hansdatter</a>, <a href="personer/I122.html">Andrea Johannesdatter Liukoinen</a>, <a href="personer/I1040.html">Andreas Johannesson</a>, <a href="personer/I500571.html">Annette Marie Gustavsdatter</a>, <a href="personer/I1041.html">Caroline Niklasdotter</a>, <a href="personer/I42.html">Edvard Olsen</a>, <a href="personer/I123.html">Gunda Mathilde Edvardsdatter</a>, <a href="personer/I601.html">Gustav Karlson Lindquist</a>, <a href="personer/I607.html">Jakob Larsen</a>, <a href="personer/I500572.html">Karl Johan Gustavsen Lindqvist</a>, <a href="personer/I602.html">Karoline Johansdotter Lindström</a>, <a href="personer/I500552.html">Marie Andreasdatter</a>, <a href="personer/I15.html">Olaf Jørgen Olsen</a>, <a href="personer/I500570.html">Ole Herman Gustavsen Lindqvist</a>, <a href="personer/I1010.html">Olivia Mathilde Andreasdatter</a>, <a href="personer/I500551.html">Teodor Andreasen</a></span></td>
+<td>folketelling</td><td>primær</td></tr><tr id="S1296"><td>S1296</td><td><strong>1891-telling for 0132 Glemmen herred, Digitalarkivet</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+<br><span class="etikett">Brukt hos: <a href="personer/I1062.html">Marie Andersdatter</a>, <a href="personer/I1061.html">Ole Olsen</a></span></td>
+<td>folketelling</td><td>primær</td></tr><tr id="S1333"><td>S1333</td><td><strong>1891-telling for 0402 Kongsvinger kjøpstad, Digitalarkivet</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+<br><span class="etikett">Brukt hos: <a href="personer/I177.html">Gunhild Gulbrandsdatter</a></span></td>
+<td>folketelling</td><td>primær</td></tr><tr id="S1334"><td>S1334</td><td><strong>1891-telling for 0420 Eidskog herred, Digitalarkivet</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+<br><span class="etikett">Brukt hos: <a href="personer/I126.html">Ole Hansen</a></span></td>
 <td>folketelling</td><td>primær</td></tr><tr id="S21"><td>S21</td><td><strong>1900-telling for 0101 Fredrikshald</strong>
 <br><span class="dempet">Digitalarkivet</span>
 <br><span class="dod-lenke">http://digitalarkivet.no/cgi-win/webcens.exe?slag=visbase&amp;filnamn=f00101&amp;personpostnr=5790&amp;merk=5790</span> <span class="merknad-dod">død lenke</span>
@@ -256,7 +339,17 @@ yrker, bosteder og andre hendelser) etter kildestatus.</p>
 
 <br><span class="dod-lenke">http://digitalarkivet.no/cgi-win/webcens.exe?slag=visbase&amp;filnamn=f00103&amp;personpostnr=8967&amp;merk=8967</span> <span class="merknad-dod">død lenke</span>
 
-<br><span class="etikett">Brukt hos: <a href="personer/I446.html">Hans Mathiassen</a>, <a href="personer/I45.html">Mads Marentius Mathiassen</a>, <a href="personer/I447.html">Margrethe Marie Guttormsen</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I1200.html">Halvor Torgersen</a>, <a href="personer/I446.html">Hans Mathiassen</a>, <a href="personer/I448.html">Harrik Mathiassen</a>, <a href="personer/I1201.html">Karen Jakobsdatter</a>, <a href="personer/I45.html">Mads Marentius Mathiassen</a>, <a href="personer/I447.html">Margrethe Marie Guttormsen</a></span></td>
+<td>folketelling</td><td>primær</td></tr><tr id="S1309"><td>S1309</td><td><strong>1900-telling for 0111 Hvaler herred, Digitalarkivet</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+<br><span class="etikett">Brukt hos: <a href="personer/I1041.html">Caroline Niklasdotter</a>, <a href="personer/I47.html">Esther Sofie Henriksen</a>, <a href="personer/I1011.html">Henry Andre Henriksen</a>, <a href="personer/I1009.html">Karl Anton Henriksen</a>, <a href="personer/I1043.html">Mathea Henriksen</a>, <a href="personer/I1010.html">Olivia Mathilde Andreasdatter</a>, <a href="personer/I1044.html">Signe Konstanse Henriksen</a>, <a href="personer/I500551.html">Teodor Andreasen</a></span></td>
+<td>folketelling</td><td>primær</td></tr><tr id="S1335"><td>S1335</td><td><strong>1900-telling for 0116 Berg herred, Digitalarkivet</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+<br><span class="etikett">Brukt hos: <a href="personer/I1081.html">Augusta Andersdatter</a></span></td>
 <td>folketelling</td><td>primær</td></tr><tr id="S4"><td>S4</td><td><strong>1900-telling for 0117 Id, Digitalarkivet</strong>
 
 <br><span class="dod-lenke">http://digitalarkivet.no/cgi-win/webcens.exe?slag=visbase&amp;sidenr=16&amp;filnamn=f00117&amp;gardpostnr=232</span> <span class="merknad-dod">død lenke</span><br><a href="https://www.digitalarkivet.no/census/person/pf01037002001692">Edvard Olsen, Fagerli. Ny lenke, sett 9.12.2026.</a>
@@ -266,17 +359,22 @@ yrker, bosteder og andre hendelser) etter kildestatus.</p>
 <br><span class="dempet">Digitalarkivet</span>
 
 
-<br><span class="etikett">Brukt hos: <a href="personer/I496.html">Gustav Konrad Jacobsen</a>, <a href="personer/I492.html">Hans Jakobsen</a>, <a href="personer/I26.html">Hilda Kaspara Jacobsen</a>, <a href="personer/I493.html">Lovise Lindquist</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I601.html">Gustav Karlson Lindquist</a>, <a href="personer/I496.html">Gustav Konrad Jacobsen</a>, <a href="personer/I492.html">Hans Jakobsen</a>, <a href="personer/I26.html">Hilda Kaspara Jacobsen</a>, <a href="personer/I607.html">Jakob Larsen</a>, <a href="personer/I602.html">Karoline Johansdotter Lindström</a>, <a href="personer/I493.html">Lovise Lindquist</a></span></td>
 <td>folketelling</td><td>primær</td></tr><tr id="S1067"><td>S1067</td><td><strong>1900-telling for 0132 Glemmen herred, Digitalarkivet</strong>
 <br><span class="dempet">Digitalarkivet</span>
 
 
-<br><span class="etikett">Brukt hos: <a href="personer/I1059.html">Birger Klaumand Halvorsen</a>, <a href="personer/I1055.html">Hans Martin Theodor Halvorsen</a>, <a href="personer/I1050.html">Johan Anton Ludvig Halvorsen</a>, <a href="personer/I1054.html">Johan Ludvig Halvorsen</a>, <a href="personer/I1060.html">Lilli Ovidia Halvorsen</a>, <a href="personer/I1051.html">Maren Oline Olsdatter</a>, <a href="personer/I1056.html">Ole Kristian Halvorsen</a>, <a href="personer/I46.html">Ragnhild Halvorsen</a>, <a href="personer/I1057.html">Sigvard Halvorsen</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I1059.html">Birger Klaumand Halvorsen</a>, <a href="personer/I1055.html">Hans Martin Theodor Halvorsen</a>, <a href="personer/I1050.html">Johan Anton Ludvig Halvorsen</a>, <a href="personer/I1054.html">Johan Ludvig Halvorsen</a>, <a href="personer/I1060.html">Lilli Ovidia Halvorsen</a>, <a href="personer/I1051.html">Maren Oline Olsdatter</a>, <a href="personer/I1062.html">Marie Andersdatter</a>, <a href="personer/I1056.html">Ole Kristian Halvorsen</a>, <a href="personer/I1061.html">Ole Olsen</a>, <a href="personer/I46.html">Ragnhild Halvorsen</a>, <a href="personer/I1057.html">Sigvard Halvorsen</a></span></td>
 <td>folketelling</td><td>primær</td></tr><tr id="S14"><td>S14</td><td><strong>1900-telling for 0301 Kristiania</strong>
 
 <br><span class="dod-lenke">http://digitalarkivet.no/cgi-win/webcens.exe?slag=visbase&amp;filnamn=f00301&amp;personpostnr=16435&amp;merk=16435</span> <span class="merknad-dod">død lenke</span>
 
 <br><span class="etikett">Brukt hos: <a href="personer/I161.html">Bjarne Skram</a></span></td>
+<td>folketelling</td><td>primær</td></tr><tr id="S1331"><td>S1331</td><td><strong>1900-telling for 0402 Kongsvinger kjøpstad, Digitalarkivet</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+<br><span class="etikett">Brukt hos: <a href="personer/I177.html">Gunhild Gulbrandsdatter</a></span></td>
 <td>folketelling</td><td>primær</td></tr><tr id="S1041"><td>S1041</td><td><strong>1900-telling for 0420 Eidskog herred, Digitalarkivet</strong>
 <br><span class="dempet">Digitalarkivet</span>
 
@@ -286,37 +384,42 @@ yrker, bosteder og andre hendelser) etter kildestatus.</p>
 
 <br><a href="https://www.digitalarkivet.no/census/person/pf01036333001757">Ole Pettersen, Skippergaten 79</a><br><a href="https://www.digitalarkivet.no/census/person/pf01036333009515">Lornts Røed, Urtegata</a>
 
-<br><span class="etikett">Brukt hos: <a href="personer/I21.html">Albert Einar Stenmark</a>, <a href="personer/I72.html">Alma Elise Stenmark</a>, <a href="personer/I1002.html">Alma Nilsen</a>, <a href="personer/I171.html">Antonette Karoline Beian</a>, <a href="personer/I1006.html">Axel August Nilsen</a>, <a href="personer/I1008.html">Bergliot Nilsen</a>, <a href="personer/I43.html">Bjarne Marinius Skram</a>, <a href="personer/I152.html">Klaus Fredriksen</a>, <a href="personer/I153.html">Kristian Reidar Fredriksen</a>, <a href="personer/I44.html">Lilly Fredriksen</a>, <a href="personer/I474.html">Lornts Severin Røed</a>, <a href="personer/I60.html">Lovise Sofie Brynildsen</a>, <a href="personer/I445.html">Marthe Thoresdatter</a>, <a href="personer/I170.html">Ole Andersen Skram</a>, <a href="personer/I154.html">Ole Pettersen</a>, <a href="personer/I16.html">Oskar Andreas Otto Stenmark</a>, <a href="personer/I150.html">Petter August Fredriksen</a>, <a href="personer/I162.html">Signe Nilsen</a>, <a href="personer/I151.html">Trine Marie Pettersen</a>, <a href="personer/I1007.html">Villiam Nilsen</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I21.html">Albert Einar Stenmark</a>, <a href="personer/I72.html">Alma Elise Stenmark</a>, <a href="personer/I1002.html">Alma Nilsen</a>, <a href="personer/I171.html">Antonette Karoline Beian</a>, <a href="personer/I1081.html">Augusta Andersdatter</a>, <a href="personer/I1006.html">Axel August Nilsen</a>, <a href="personer/I1008.html">Bergliot Nilsen</a>, <a href="personer/I43.html">Bjarne Marinius Skram</a>, <a href="personer/I152.html">Klaus Fredriksen</a>, <a href="personer/I153.html">Kristian Reidar Fredriksen</a>, <a href="personer/I44.html">Lilly Fredriksen</a>, <a href="personer/I474.html">Lornts Severin Røed</a>, <a href="personer/I60.html">Lovise Sofie Brynildsen</a>, <a href="personer/I445.html">Marthe Thoresdatter</a>, <a href="personer/I500548.html">Marvel Signora Andersen</a>, <a href="personer/I170.html">Ole Andersen Skram</a>, <a href="personer/I154.html">Ole Pettersen</a>, <a href="personer/I16.html">Oskar Andreas Otto Stenmark</a>, <a href="personer/I61.html">Otilde Gregorine Nathalie Nielsdatter</a>, <a href="personer/I150.html">Petter August Fredriksen</a>, <a href="personer/I162.html">Signe Nilsen</a>, <a href="personer/I151.html">Trine Marie Pettersen</a>, <a href="personer/I1007.html">Villiam Nilsen</a></span></td>
 <td>folketelling</td><td>primær</td></tr><tr id="S1017"><td>S1017</td><td><strong>1910-telling for 0103 Fredrikstad kjøpstad, Digitalarkivet</strong>
 
 <br><a href="https://www.digitalarkivet.no/census/person/pf01036335017455">Mads og Nilsine Mathiassen med Andrea, Borggaten 21</a>
 
-<br><span class="etikett">Brukt hos: <a href="personer/I476.html">Andrea Mathiassen</a>, <a href="personer/I1059.html">Birger Klaumand Halvorsen</a>, <a href="personer/I446.html">Hans Mathiassen</a>, <a href="personer/I1050.html">Johan Anton Ludvig Halvorsen</a>, <a href="personer/I1054.html">Johan Ludvig Halvorsen</a>, <a href="personer/I1060.html">Lilli Ovidia Halvorsen</a>, <a href="personer/I45.html">Mads Marentius Mathiassen</a>, <a href="personer/I1051.html">Maren Oline Olsdatter</a>, <a href="personer/I447.html">Margrethe Marie Guttormsen</a>, <a href="personer/I475.html">Nilsine Claudine Torsby</a>, <a href="personer/I1056.html">Ole Kristian Halvorsen</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I476.html">Andrea Mathiassen</a>, <a href="personer/I1059.html">Birger Klaumand Halvorsen</a>, <a href="personer/I453.html">Christian Mathiassen</a>, <a href="personer/I1200.html">Halvor Torgersen</a>, <a href="personer/I446.html">Hans Mathiassen</a>, <a href="personer/I448.html">Harrik Mathiassen</a>, <a href="personer/I449.html">Jakob Mathiassen</a>, <a href="personer/I1050.html">Johan Anton Ludvig Halvorsen</a>, <a href="personer/I1054.html">Johan Ludvig Halvorsen</a>, <a href="personer/I1201.html">Karen Jakobsdatter</a>, <a href="personer/I1060.html">Lilli Ovidia Halvorsen</a>, <a href="personer/I45.html">Mads Marentius Mathiassen</a>, <a href="personer/I1051.html">Maren Oline Olsdatter</a>, <a href="personer/I447.html">Margrethe Marie Guttormsen</a>, <a href="personer/I475.html">Nilsine Claudine Torsby</a>, <a href="personer/I1056.html">Ole Kristian Halvorsen</a></span></td>
 <td>folketelling</td><td>primær</td></tr><tr id="S1032"><td>S1032</td><td><strong>1910-telling for 0117 Idd herred, Digitalarkivet</strong>
 <br><span class="dempet">Digitalarkivet</span>
 
 
-<br><span class="etikett">Brukt hos: <a href="personer/I178.html">Aksel Eilif Olsen</a>, <a href="personer/I122.html">Andrea Johannesdatter Liukoinen</a>, <a href="personer/I124.html">Anna Elida Olsen</a>, <a href="personer/I42.html">Edvard Olsen</a>, <a href="personer/I600.html">Eli Jacobsen</a>, <a href="personer/I123.html">Gunda Mathilde Edvardsdatter</a>, <a href="personer/I496.html">Gustav Konrad Jacobsen</a>, <a href="personer/I495.html">Haakon Jacobsen</a>, <a href="personer/I492.html">Hans Jakobsen</a>, <a href="personer/I26.html">Hilda Kaspara Jacobsen</a>, <a href="personer/I493.html">Lovise Lindquist</a>, <a href="personer/I125.html">Marie Konstanse Olsen</a>, <a href="personer/I15.html">Olaf Jørgen Olsen</a>, <a href="personer/I497.html">Oskar Jacobsen</a>, <a href="personer/I1030.html">Sigurd Karlsen</a>, <a href="personer/I494.html">Valborg Jacobsen</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I178.html">Aksel Eilif Olsen</a>, <a href="personer/I122.html">Andrea Johannesdatter Liukoinen</a>, <a href="personer/I124.html">Anna Elida Olsen</a>, <a href="personer/I42.html">Edvard Olsen</a>, <a href="personer/I600.html">Eli Jacobsen</a>, <a href="personer/I123.html">Gunda Mathilde Edvardsdatter</a>, <a href="personer/I601.html">Gustav Karlson Lindquist</a>, <a href="personer/I496.html">Gustav Konrad Jacobsen</a>, <a href="personer/I495.html">Haakon Jacobsen</a>, <a href="personer/I492.html">Hans Jakobsen</a>, <a href="personer/I26.html">Hilda Kaspara Jacobsen</a>, <a href="personer/I607.html">Jakob Larsen</a>, <a href="personer/I602.html">Karoline Johansdotter Lindström</a>, <a href="personer/I493.html">Lovise Lindquist</a>, <a href="personer/I125.html">Marie Konstanse Olsen</a>, <a href="personer/I15.html">Olaf Jørgen Olsen</a>, <a href="personer/I497.html">Oskar Jacobsen</a>, <a href="personer/I1030.html">Sigurd Karlsen</a>, <a href="personer/I494.html">Valborg Jacobsen</a>, <a href="personer/I500589.html">Vilhelmine Lovise Johannesdatter</a></span></td>
 <td>folketelling</td><td>primær</td></tr><tr id="S1140"><td>S1140</td><td><strong>1910-telling for 0130 Tune herred, Digitalarkivet</strong>
 <br><span class="dempet">Digitalarkivet</span>
 
 
-<br><span class="etikett">Brukt hos: <a href="personer/I1098.html">Andreas Stenmark</a>, <a href="personer/I1160.html">Daniel Stenmark</a>, <a href="personer/I1161.html">Ester Stenmark</a>, <a href="personer/I1099.html">Inger Martha Elstad</a>, <a href="personer/I1164.html">Inger Stenmark</a>, <a href="personer/I1162.html">Judith Stenmark</a>, <a href="personer/I1163.html">Lydia Stenmark</a>, <a href="personer/I58.html">Truls August Stenmark</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I1098.html">Andreas Stenmark</a>, <a href="personer/I1160.html">Daniel Stenmark</a>, <a href="personer/I1161.html">Ester Stenmark</a>, <a href="personer/I1099.html">Inger Martha Elstad</a>, <a href="personer/I1164.html">Inger Stenmark</a>, <a href="personer/I1162.html">Judith Stenmark</a>, <a href="personer/I1163.html">Lydia Stenmark</a>, <a href="personer/I500551.html">Teodor Andreasen</a>, <a href="personer/I58.html">Truls August Stenmark</a></span></td>
 <td>folketelling</td><td>primær</td></tr><tr id="S1009"><td>S1009</td><td><strong>1910-telling for 0132 Glemmen herred, Digitalarkivet</strong>
 
 <br><a href="https://www.digitalarkivet.no/census/person/pf01036355008029">Ester Sofie Henriksen hos foreldrene, under Nygaard (gnr. 8 bnr. 1), krets Trara</a>
 
-<br><span class="etikett">Brukt hos: <a href="personer/I1013.html">Agnes Marie Henriksen</a>, <a href="personer/I1041.html">Caroline Niklasdotter</a>, <a href="personer/I47.html">Esther Sofie Henriksen</a>, <a href="personer/I1011.html">Henry Andre Henriksen</a>, <a href="personer/I1009.html">Karl Anton Henriksen</a>, <a href="personer/I1010.html">Olivia Mathilde Andreasdatter</a>, <a href="personer/I1012.html">Ragnvald Georg Henriksen</a>, <a href="personer/I1015.html">Ruth Karoline Henriksen</a>, <a href="personer/I1014.html">Solveig Margrete Henriksen</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I1013.html">Agnes Marie Henriksen</a>, <a href="personer/I1041.html">Caroline Niklasdotter</a>, <a href="personer/I47.html">Esther Sofie Henriksen</a>, <a href="personer/I1011.html">Henry Andre Henriksen</a>, <a href="personer/I1009.html">Karl Anton Henriksen</a>, <a href="personer/I1062.html">Marie Andersdatter</a>, <a href="personer/I1061.html">Ole Olsen</a>, <a href="personer/I1010.html">Olivia Mathilde Andreasdatter</a>, <a href="personer/I1012.html">Ragnvald Georg Henriksen</a>, <a href="personer/I1015.html">Ruth Karoline Henriksen</a>, <a href="personer/I1014.html">Solveig Margrete Henriksen</a></span></td>
+<td>folketelling</td><td>primær</td></tr><tr id="S1332"><td>S1332</td><td><strong>1910-telling for 0402 Kongsvinger kjøpstad, Digitalarkivet</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+<br><span class="etikett">Brukt hos: <a href="personer/I177.html">Gunhild Gulbrandsdatter</a></span></td>
 <td>folketelling</td><td>primær</td></tr><tr id="S1026"><td>S1026</td><td><strong>1920-telling for 0101 Fredrikshald, Digitalarkivet</strong>
 
 
 
-<br><span class="etikett">Brukt hos: <a href="personer/I21.html">Albert Einar Stenmark</a>, <a href="personer/I171.html">Antonette Karoline Beian</a>, <a href="personer/I43.html">Bjarne Marinius Skram</a>, <a href="personer/I1020.html">Bjørn Egil Hansen</a>, <a href="personer/I170.html">Ole Andersen Skram</a>, <a href="personer/I61.html">Otilde Gregorine Nathalie Nielsdatter</a>, <a href="personer/I150.html">Petter August Fredriksen</a>, <a href="personer/I162.html">Signe Nilsen</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I21.html">Albert Einar Stenmark</a>, <a href="personer/I1002.html">Alma Nilsen</a>, <a href="personer/I171.html">Antonette Karoline Beian</a>, <a href="personer/I1081.html">Augusta Andersdatter</a>, <a href="personer/I43.html">Bjarne Marinius Skram</a>, <a href="personer/I1020.html">Bjørn Egil Hansen</a>, <a href="personer/I153.html">Kristian Reidar Fredriksen</a>, <a href="personer/I44.html">Lilly Fredriksen</a>, <a href="personer/I500548.html">Marvel Signora Andersen</a>, <a href="personer/I170.html">Ole Andersen Skram</a>, <a href="personer/I154.html">Ole Pettersen</a>, <a href="personer/I61.html">Otilde Gregorine Nathalie Nielsdatter</a>, <a href="personer/I150.html">Petter August Fredriksen</a>, <a href="personer/I162.html">Signe Nilsen</a>, <a href="personer/I151.html">Trine Marie Pettersen</a></span></td>
 <td>folketelling</td><td>primær</td></tr><tr id="S1068"><td>S1068</td><td><strong>1920-telling for 0103 Fredrikstad kjøpstad, Digitalarkivet</strong>
 <br><span class="dempet">Digitalarkivet</span>
 
 
-<br><span class="etikett">Brukt hos: <a href="personer/I1050.html">Johan Anton Ludvig Halvorsen</a>, <a href="personer/I1051.html">Maren Oline Olsdatter</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I453.html">Christian Mathiassen</a>, <a href="personer/I446.html">Hans Mathiassen</a>, <a href="personer/I1050.html">Johan Anton Ludvig Halvorsen</a>, <a href="personer/I1051.html">Maren Oline Olsdatter</a>, <a href="personer/I447.html">Margrethe Marie Guttormsen</a></span></td>
 <td>folketelling</td><td>primær</td></tr><tr id="S1010"><td>S1010</td><td><strong>1920-telling for 0117 Idd herred, Digitalarkivet</strong>
 
 <br><a href="https://www.digitalarkivet.no/census/person/pf01073647004582">Jørgen Olaf Olsen med familie, Herrebøkasa</a><br><a href="https://www.digitalarkivet.no/census/person/pf01073647004624">Karl Anton Hendriksen Hult med familie, Samuelsdalen</a>
@@ -326,27 +429,37 @@ yrker, bosteder og andre hendelser) etter kildestatus.</p>
 <br><span class="dempet">Digitalarkivet</span>
 
 
-<br><span class="etikett">Brukt hos: <a href="personer/I26.html">Hilda Kaspara Jacobsen</a>, <a href="personer/I16.html">Oskar Andreas Otto Stenmark</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I492.html">Hans Jakobsen</a>, <a href="personer/I26.html">Hilda Kaspara Jacobsen</a>, <a href="personer/I602.html">Karoline Johansdotter Lindström</a>, <a href="personer/I493.html">Lovise Lindquist</a>, <a href="personer/I16.html">Oskar Andreas Otto Stenmark</a></span></td>
 <td>folketelling</td><td>primær</td></tr><tr id="S1078"><td>S1078</td><td><strong>1920-telling for 0124 Askim herred, Digitalarkivet</strong>
 <br><span class="dempet">Digitalarkivet</span>
 
 
 <br><span class="etikett">Brukt hos: <a href="personer/I492.html">Hans Jakobsen</a></span></td>
+<td>folketelling</td><td>primær</td></tr><tr id="S1277"><td>S1277</td><td><strong>1920-telling for 0130 Tune herred, Digitalarkivet</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+<br><span class="etikett">Brukt hos: <a href="personer/I500551.html">Teodor Andreasen</a></span></td>
 <td>folketelling</td><td>primær</td></tr><tr id="S1018"><td>S1018</td><td><strong>1920-telling for 0132 Glemmen herred, Digitalarkivet</strong>
 
 <br><a href="https://www.digitalarkivet.no/census/person/pf01073662007835">Mads Marentius Mathiassen med familie, Aasebråten</a>
 
-<br><span class="etikett">Brukt hos: <a href="personer/I476.html">Andrea Mathiassen</a>, <a href="personer/I1017.html">Hans Mathiassen</a>, <a href="personer/I1016.html">Harry Marentius Mathiassen</a>, <a href="personer/I513.html">Lucy (Vesla) Mathiassen</a>, <a href="personer/I45.html">Mads Marentius Mathiassen</a>, <a href="personer/I46.html">Ragnhild Halvorsen</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I500550.html">Agnes Olava Olsen</a>, <a href="personer/I476.html">Andrea Mathiassen</a>, <a href="personer/I1017.html">Hans Mathiassen</a>, <a href="personer/I1016.html">Harry Marentius Mathiassen</a>, <a href="personer/I1165.html">Josef Stenmark</a>, <a href="personer/I513.html">Lucy (Vesla) Mathiassen</a>, <a href="personer/I45.html">Mads Marentius Mathiassen</a>, <a href="personer/I46.html">Ragnhild Halvorsen</a>, <a href="personer/I500549.html">Truls Otto Stenmark</a></span></td>
+<td>folketelling</td><td>primær</td></tr><tr id="S1342"><td>S1342</td><td><strong>Folketelling 1801 for 0117P Idd prestegjeld</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+<br><span class="etikett">Brukt hos: <a href="personer/I500602.html">Anne Johnsdatter</a>, <a href="personer/I500603.html">Hans Iversen</a>, <a href="personer/I500601.html">Iver Olsen</a></span></td>
 <td>folketelling</td><td>primær</td></tr><tr id="S1162"><td>S1162</td><td><strong>Folketellingene 1865 og 1875 for Fredrikstad, Digitalarkivet</strong>
 <br><span class="dempet">Digitalarkivet</span>
 
 
-<br><span class="etikett">Brukt hos: <a href="personer/I1200.html">Halvor Torgersen</a>, <a href="personer/I1050.html">Johan Anton Ludvig Halvorsen</a>, <a href="personer/I1201.html">Karen Jakobsdatter</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I458.html">Andrea Guttormsen</a>, <a href="personer/I461.html">Anne G. H. Guttormsen</a>, <a href="personer/I1200.html">Halvor Torgersen</a>, <a href="personer/I500574.html">Hanna Mathea Mathisdatter</a>, <a href="personer/I446.html">Hans Mathiassen</a>, <a href="personer/I457.html">Horek Guttormsen</a>, <a href="personer/I1050.html">Johan Anton Ludvig Halvorsen</a>, <a href="personer/I1201.html">Karen Jakobsdatter</a>, <a href="personer/I460.html">Karoline Guttormsen</a>, <a href="personer/I500566.html">Ludvig Olsen</a>, <a href="personer/I463.html">Maren Louise Andersdatter</a>, <a href="personer/I500573.html">Margrete Sofie Mathisdatter</a>, <a href="personer/I447.html">Margrethe Marie Guttormsen</a>, <a href="personer/I1062.html">Marie Andersdatter</a>, <a href="personer/I462.html">Mathias Jakobsen</a>, <a href="personer/I454.html">Mons Guttormsen</a>, <a href="personer/I500563.html">Ole Anton Olsen</a>, <a href="personer/I1061.html">Ole Olsen</a>, <a href="personer/I500564.html">Regine Olsdatter</a>, <a href="personer/I500567.html">Sigvard Olsen</a></span></td>
 <td>folketelling</td><td>primær</td></tr><tr id="S1077"><td>S1077</td><td><strong>Folketellingene 1865, 1870, 1875, 1885 og 1891 for Fredrikshald og Idd, Digitalarkivet</strong>
 <br><span class="dempet">Digitalarkivet</span>
 
 <br><span class="dempet">Samlekilde for fem tellinger. Lenken i hver henvisning peker på riktig telling og person.</span>
-<br><span class="etikett">Brukt hos: <a href="personer/I70.html">Agnete Albertine Stenmark</a>, <a href="personer/I21.html">Albert Einar Stenmark</a>, <a href="personer/I72.html">Alma Elise Stenmark</a>, <a href="personer/I1002.html">Alma Nilsen</a>, <a href="personer/I1186.html">Anne Marie Johannesdatter</a>, <a href="personer/I57.html">Carl Gustav Stenmark</a>, <a href="personer/I492.html">Hans Jakobsen</a>, <a href="personer/I607.html">Jakob Larsen</a>, <a href="personer/I22.html">Johan Henrik Stenmark</a>, <a href="personer/I41.html">Johan Petter Stenmark</a>, <a href="personer/I608.html">Juliane Olsdatter</a>, <a href="personer/I1185.html">Lars Carlsen</a>, <a href="personer/I60.html">Lovise Sofie Brynildsen</a>, <a href="personer/I61.html">Otilde Gregorine Nathalie Nielsdatter</a>, <a href="personer/I58.html">Truls August Stenmark</a>, <a href="personer/I71.html">Valborg Emelie Stenmark</a>, <a href="personer/I59.html">Wilhelm Oscar Stenmark</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I70.html">Agnete Albertine Stenmark</a>, <a href="personer/I21.html">Albert Einar Stenmark</a>, <a href="personer/I72.html">Alma Elise Stenmark</a>, <a href="personer/I1002.html">Alma Nilsen</a>, <a href="personer/I1186.html">Anne Marie Johannesdatter</a>, <a href="personer/I500571.html">Annette Marie Gustavsdatter</a>, <a href="personer/I57.html">Carl Gustav Stenmark</a>, <a href="personer/I491.html">Emelie Røed</a>, <a href="personer/I500558.html">Ferdinand Wilhelm Larsen</a>, <a href="personer/I601.html">Gustav Karlson Lindquist</a>, <a href="personer/I473.html">Hanna Lovise Pettersen</a>, <a href="personer/I492.html">Hans Jakobsen</a>, <a href="personer/I500592.html">Ida Olava Jakobsdatter</a>, <a href="personer/I500556.html">Ida Sofie Olsdatter</a>, <a href="personer/I500587.html">Inger Johnsdatter</a>, <a href="personer/I607.html">Jakob Larsen</a>, <a href="personer/I22.html">Johan Henrik Stenmark</a>, <a href="personer/I41.html">Johan Petter Stenmark</a>, <a href="personer/I608.html">Juliane Olsdatter</a>, <a href="personer/I602.html">Karoline Johansdotter Lindström</a>, <a href="personer/I1185.html">Lars Carlsen</a>, <a href="personer/I474.html">Lornts Severin Røed</a>, <a href="personer/I493.html">Lovise Lindquist</a>, <a href="personer/I60.html">Lovise Sofie Brynildsen</a>, <a href="personer/I445.html">Marthe Thoresdatter</a>, <a href="personer/I489.html">Mina Amalie Olsdatter</a>, <a href="personer/I500570.html">Ole Herman Gustavsen Lindqvist</a>, <a href="personer/I154.html">Ole Pettersen</a>, <a href="personer/I61.html">Otilde Gregorine Nathalie Nielsdatter</a>, <a href="personer/I151.html">Trine Marie Pettersen</a>, <a href="personer/I58.html">Truls August Stenmark</a>, <a href="personer/I71.html">Valborg Emelie Stenmark</a>, <a href="personer/I59.html">Wilhelm Oscar Stenmark</a></span></td>
 <td>folketelling</td><td>primær</td></tr><tr id="S1054"><td>S1054</td><td><strong>Folkräkning 1880, Ed församling, Älvsborgs län (Riksarkivet, Sverige)</strong>
 <br><span class="dempet">Riksarkivet</span>
 <br><a href="https://sok.riksarkivet.se/folkrakningar">Postid Folk_120818259: Karl Anton, f. 1869 Dals-Ed, hos Henrik Jönsson, Skalltorp</a>
@@ -371,7 +484,7 @@ yrker, bosteder og andre hendelser) etter kildestatus.</p>
 
 <br><a href="https://www.slektogdata.no/gravminner">https://www.slektogdata.no/gravminner</a>
 <br><span class="dempet">Gravminnebasen til Slekt og Data. Oppslag gjort for hånd 9.12.2026.</span>
-<br><span class="etikett">Brukt hos: <a href="personer/I26.html">Hilda Kaspara Jacobsen</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I26.html">Hilda Kaspara Jacobsen</a>, <a href="personer/I6.html">Kjell Albert Stenmark</a></span></td>
 <td>gravminne</td><td>primær</td></tr><tr id="S1172"><td>S1172</td><td><strong>Dals-Ed församling, husförhörslängd AI:17 1876-1885 (SE/GLA/13082/A I/17)</strong>
 <br><span class="dempet">FamilySearch / ArkivDigital</span>
 <br><a href="https://www.familysearch.org/ark:/61903/1:1:QLKN-Y5K7">Skalltorp s. 313, bilde 320 av 353</a>
@@ -401,27 +514,62 @@ yrker, bosteder og andre hendelser) etter kildestatus.</p>
 
 <br><span class="dod-lenke">http://www.arkivverket.no/URN:kb_read?show=28&amp;uid=244101&amp;urnread_imagesize=full&amp;hode=nei&amp;ls=1</span> <span class="merknad-dod">død lenke</span>
 
-<br><span class="etikett">Brukt hos: <a href="personer/I8.html">Erling Adolf Olsen</a>, <a href="personer/I15.html">Olaf Jørgen Olsen</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I8.html">Erling Adolf Olsen</a>, <a href="personer/I601.html">Gustav Karlson Lindquist</a>, <a href="personer/I607.html">Jakob Larsen</a>, <a href="personer/I15.html">Olaf Jørgen Olsen</a></span></td>
 <td>kirkebok</td><td>primær</td></tr><tr id="S1125"><td>S1125</td><td><strong>Klokkerbok for Berg prestegjeld (Østfold) 1815-1832</strong>
 <br><span class="dempet">Digitalarkivet</span>
 
 
-<br><span class="etikett">Brukt hos: <a href="personer/I48.html">Andreetta</a>, <a href="personer/I51.html">Lisa Grehte Stenmark</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I48.html">Andreetta</a>, <a href="personer/I500559.html">Carl Larsen</a>, <a href="personer/I500560.html">Elen Olsdatter</a>, <a href="personer/I1185.html">Lars Carlsen</a>, <a href="personer/I51.html">Lisa Grehte Stenmark</a>, <a href="personer/I500576.html">Marie Nilsdatter</a>, <a href="personer/I500401.html">Niels Nielsen</a>, <a href="personer/I500575.html">Nils Brynildsen</a>, <a href="personer/I500579.html">Stine Nilsdatter</a></span></td>
+<td>kirkebok</td><td>primær</td></tr><tr id="S1308"><td>S1308</td><td><strong>Klokkerbok for Berg prestegjeld (Østfold), Berg og Asak sokn 1850-1866</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+<br><span class="etikett">Brukt hos: <a href="personer/I500575.html">Nils Brynildsen</a></span></td>
 <td>kirkebok</td><td>primær</td></tr><tr id="S1213"><td>S1213</td><td><strong>Klokkerbok for Eidsberg prestegjeld 1814-1831</strong>
 <br><span class="dempet">Digitalarkivet</span>
 
 
 <br><span class="etikett">Brukt hos: <a href="personer/I1231.html">Anders Larsen</a>, <a href="personer/I1062.html">Marie Andersdatter</a>, <a href="personer/I1232.html">Ragnild Olsdatter</a></span></td>
+<td>kirkebok</td><td>primær</td></tr><tr id="S1323"><td>S1323</td><td><strong>Klokkerbok for Eidskog prestegjeld, Eidskog sokn 1895-1917</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+<br><span class="etikett">Brukt hos: <a href="personer/I126.html">Ole Hansen</a></span></td>
+<td>kirkebok</td><td>primær</td></tr><tr id="S1302"><td>S1302</td><td><strong>Klokkerbok for Fredrikstad prestegjeld (fra 1883 Vestre Fredrikstad), Vestre Fredrikstad sokn 1876-1922</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+</td>
+<td>kirkebok</td><td>primær</td></tr><tr id="S1314"><td>S1314</td><td><strong>Klokkerbok for Fredrikstad prestegjeld (fra 1883 Vestre Fredrikstad), Vestre Fredrikstad sokn 1880-1900</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+<br><span class="etikett">Brukt hos: <a href="personer/I463.html">Maren Louise Andersdatter</a>, <a href="personer/I462.html">Mathias Jakobsen</a></span></td>
 <td>kirkebok</td><td>primær</td></tr><tr id="S1160"><td>S1160</td><td><strong>Klokkerbok for Fredrikstad prestegjeld, Fredrikstad sokn 1824-1879 (0103Q)</strong>
 <br><span class="dempet">Digitalarkivet</span>
 
 
 <br><span class="etikett">Brukt hos: <a href="personer/I1200.html">Halvor Torgersen</a>, <a href="personer/I1050.html">Johan Anton Ludvig Halvorsen</a></span></td>
+<td>kirkebok</td><td>primær</td></tr><tr id="S1297"><td>S1297</td><td><strong>Klokkerbok for Glemmen prestegjeld 1867-1875</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+<br><span class="etikett">Brukt hos: <a href="personer/I1062.html">Marie Andersdatter</a>, <a href="personer/I1061.html">Ole Olsen</a>, <a href="personer/I500567.html">Sigvard Olsen</a></span></td>
+<td>kirkebok</td><td>primær</td></tr><tr id="S1318"><td>S1318</td><td><strong>Klokkerbok for Glemmen prestegjeld 1876-1893</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+<br><span class="etikett">Brukt hos: <a href="personer/I454.html">Mons Guttormsen</a></span></td>
 <td>kirkebok</td><td>primær</td></tr><tr id="S1050"><td>S1050</td><td><strong>Klokkerbok for Glemmen prestegjeld 1894-1908</strong>
 <br><span class="dempet">Digitalarkivet</span>
 <br><a href="https://www.digitalarkivet.no/view/255/pd00000032813129">Dåp 1899 s. 69-70 nr. 237: Henry Andre</a>
 
 <br><span class="etikett">Brukt hos: <a href="personer/I1011.html">Henry Andre Henriksen</a>, <a href="personer/I1009.html">Karl Anton Henriksen</a></span></td>
+<td>kirkebok</td><td>primær</td></tr><tr id="S1322"><td>S1322</td><td><strong>Klokkerbok for Glemmen prestegjeld 1909-1930</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+<br><span class="etikett">Brukt hos: <a href="personer/I1062.html">Marie Andersdatter</a>, <a href="personer/I1061.html">Ole Olsen</a></span></td>
 <td>kirkebok</td><td>primær</td></tr><tr id="S1019"><td>S1019</td><td><strong>Klokkerbok for Glemmen prestegjeld 1917-1939</strong>
 
 <br><a href="https://www.digitalarkivet.no/view/255/pd00000035524707">Fødte og døpte 1923 nr. 11, s. 105: Jakob</a><br><a href="https://www.digitalarkivet.no/view/255/pd00000035525706">Fødte og døpte 1924 nr. 37, s. 123: Rutt Birgitte</a>
@@ -431,7 +579,17 @@ yrker, bosteder og andre hendelser) etter kildestatus.</p>
 <br><span class="dempet">Digitalarkivet</span>
 
 
-<br><span class="etikett">Brukt hos: <a href="personer/I1182.html">Fredrik Christensen</a>, <a href="personer/I1080.html">Peter Fredriksen</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I1182.html">Fredrik Christensen</a>, <a href="personer/I41.html">Johan Petter Stenmark</a>, <a href="personer/I1080.html">Peter Fredriksen</a></span></td>
+<td>kirkebok</td><td>primær</td></tr><tr id="S1278"><td>S1278</td><td><strong>Klokkerbok for Halden prestegjeld 1845-1854 (0101P)</strong>
+<br><span class="dempet">Digitalarkivet</span>
+<br><a href="https://www.digitalarkivet.no/source/7420">https://www.digitalarkivet.no/source/7420</a>
+
+<br><span class="etikett">Brukt hos: <a href="personer/I1186.html">Anne Marie Johannesdatter</a>, <a href="personer/I500557.html">Carl Ludvig Larsen</a>, <a href="personer/I500558.html">Ferdinand Wilhelm Larsen</a>, <a href="personer/I1185.html">Lars Carlsen</a></span></td>
+<td>kirkebok</td><td>primær</td></tr><tr id="S1279"><td>S1279</td><td><strong>Klokkerbok for Halden prestegjeld 1855-1864 (0101P)</strong>
+<br><span class="dempet">Digitalarkivet</span>
+<br><a href="https://www.digitalarkivet.no/source/7421">https://www.digitalarkivet.no/source/7421</a>
+
+<br><span class="etikett">Brukt hos: <a href="personer/I500557.html">Carl Ludvig Larsen</a>, <a href="personer/I500590.html">Marie Albertine Stenmark</a>, <a href="personer/I500403.html">Petter August Nilsen</a></span></td>
 <td>kirkebok</td><td>primær</td></tr><tr id="S1070"><td>S1070</td><td><strong>Klokkerbok for Halden prestegjeld 1864-1868</strong>
 <br><span class="dempet">Digitalarkivet</span>
 
@@ -451,7 +609,7 @@ yrker, bosteder og andre hendelser) etter kildestatus.</p>
 <br><span class="dempet">Digitalarkivet</span>
 
 
-<br><span class="etikett">Brukt hos: <a href="personer/I21.html">Albert Einar Stenmark</a>, <a href="personer/I41.html">Johan Petter Stenmark</a>, <a href="personer/I61.html">Otilde Gregorine Nathalie Nielsdatter</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I21.html">Albert Einar Stenmark</a>, <a href="personer/I41.html">Johan Petter Stenmark</a>, <a href="personer/I61.html">Otilde Gregorine Nathalie Nielsdatter</a>, <a href="personer/I1080.html">Peter Fredriksen</a></span></td>
 <td>kirkebok</td><td>primær</td></tr><tr id="S1023"><td>S1023</td><td><strong>Klokkerbok for Halden prestegjeld 1900-1923</strong>
 <br><span class="dempet">Digitalarkivet</span>
 
@@ -461,12 +619,17 @@ yrker, bosteder og andre hendelser) etter kildestatus.</p>
 <br><span class="dempet">Digitalarkivet</span>
 
 
-<br><span class="etikett">Brukt hos: <a href="personer/I170.html">Ole Andersen Skram</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I62.html">Johan Bernhard Stenmark</a>, <a href="personer/I445.html">Marthe Thoresdatter</a>, <a href="personer/I170.html">Ole Andersen Skram</a>, <a href="personer/I1001.html">Sevrin Nilsen</a></span></td>
 <td>kirkebok</td><td>primær</td></tr><tr id="S1006"><td>S1006</td><td><strong>Klokkerbok for Halden prestegjeld 1925-1943</strong>
 <br><span class="dempet">Digitalarkivet</span>
 
 
-<br><span class="etikett">Brukt hos: <a href="personer/I9.html">Malfrid Viktoria Mathiassen</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I9.html">Malfrid Viktoria Mathiassen</a>, <a href="personer/I500548.html">Marvel Signora Andersen</a></span></td>
+<td>kirkebok</td><td>primær</td></tr><tr id="S1340"><td>S1340</td><td><strong>Klokkerbok for Idd prestegjeld 1815-1826</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+</td>
 <td>kirkebok</td><td>primær</td></tr><tr id="S1167"><td>S1167</td><td><strong>Klokkerbok for Trondheim, Vår Frue kirke sokn 1846-1856 (1601M5)</strong>
 <br><span class="dempet">Digitalarkivet</span>
 
@@ -477,6 +640,11 @@ yrker, bosteder og andre hendelser) etter kildestatus.</p>
 <br><a href="https://www.digitalarkivet.no/view/255/pd00000021342355">Fødte og døpte 1916 nr. 16, s. 365: John Ragnar, uekte, mor tjenestepike Ragnhild Halvorsen, Borggaten 5. Skannet side sett 10.12.2026</a><br><a href="https://www.digitalarkivet.no/view/255/pd00000024119113">Fødselsregisteret 1916: John Ragnar Klouman, far Johan Sandengen</a>
 
 <br><span class="etikett">Brukt hos: <a href="personer/I1019.html">Johan Jakob Sandengen</a>, <a href="personer/I1018.html">John Ragnar Klouman</a>, <a href="personer/I1009.html">Karl Anton Henriksen</a>, <a href="personer/I1043.html">Mathea Henriksen</a>, <a href="personer/I1044.html">Signe Konstanse Henriksen</a></span></td>
+<td>kirkebok</td><td>primær</td></tr><tr id="S1320"><td>S1320</td><td><strong>Klokkerbok for Østre Fredrikstad prestegjeld 1900-1919</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+<br><span class="etikett">Brukt hos: <a href="personer/I1201.html">Karen Jakobsdatter</a></span></td>
 <td>kirkebok</td><td>primær</td></tr><tr id="S15"><td>S15</td><td><strong>Konfirmerte i Fredrikshald prestegjeld 1890-1906</strong>
 
 <br><span class="dod-lenke">http://digitalarkivet.no/cgi-win/webcens.exe?slag=visbase&amp;filnamn=kf01011890&amp;personpostnr=2101&amp;merk=2101</span> <span class="merknad-dod">død lenke</span>
@@ -491,12 +659,17 @@ yrker, bosteder og andre hendelser) etter kildestatus.</p>
 <br><span class="dempet">Digitalarkivet</span>
 
 
-<br><span class="etikett">Brukt hos: <a href="personer/I1181.html">Ane Svendsdatter</a>, <a href="personer/I1180.html">Brynild Larsen</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I1181.html">Ane Svendsdatter</a>, <a href="personer/I500580.html">Anne Kirstine Nilsdatter</a>, <a href="personer/I1180.html">Brynild Larsen</a>, <a href="personer/I500578.html">Brynild Nilsen</a>, <a href="personer/I500559.html">Carl Larsen</a>, <a href="personer/I500560.html">Elen Olsdatter</a>, <a href="personer/I1185.html">Lars Carlsen</a>, <a href="personer/I500576.html">Marie Nilsdatter</a>, <a href="personer/I500401.html">Niels Nielsen</a>, <a href="personer/I500575.html">Nils Brynildsen</a></span></td>
 <td>kirkebok</td><td>primær</td></tr><tr id="S1150"><td>S1150</td><td><strong>Ministerialbok for Berg prestegjeld (Østfold) 1832-1842</strong>
 <br><span class="dempet">Digitalarkivet</span>
 
 
 <br><span class="etikett">Brukt hos: <a href="personer/I1180.html">Brynild Larsen</a>, <a href="personer/I60.html">Lovise Sofie Brynildsen</a></span></td>
+<td>kirkebok</td><td>primær</td></tr><tr id="S1307"><td>S1307</td><td><strong>Ministerialbok for Berg prestegjeld (Østfold) 1843-1860</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+<br><span class="etikett">Brukt hos: <a href="personer/I500576.html">Marie Nilsdatter</a>, <a href="personer/I500401.html">Niels Nielsen</a>, <a href="personer/I500575.html">Nils Brynildsen</a>, <a href="personer/I500402.html">Oleane Olsdatter</a></span></td>
 <td>kirkebok</td><td>primær</td></tr><tr id="S1080"><td>S1080</td><td><strong>Ministerialbok for Brevik prestegjeld 1866-1881</strong>
 <br><span class="dempet">Digitalarkivet</span>
 
@@ -506,27 +679,52 @@ yrker, bosteder og andre hendelser) etter kildestatus.</p>
 
 <br><a href="https://www.digitalarkivet.no/view/279/pk00000001581368">Konfirmerte 1879 nr. 63, s. 175: Edvard Olsen, Godtlund</a>
 
-<br><span class="etikett">Brukt hos: <a href="personer/I42.html">Edvard Olsen</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I42.html">Edvard Olsen</a>, <a href="personer/I127.html">Marthe Embretsdatter</a></span></td>
 <td>kirkebok</td><td>primær</td></tr><tr id="S1236"><td>S1236</td><td><strong>Ministerialbok for Fredrikstad prestegjeld (fra 1883 Vestre Fredrikstad), Vestre Fredrikstad sokn 1878-1894</strong>
 <br><span class="dempet">Digitalarkivet</span>
 
 
 <br><span class="etikett">Brukt hos: <a href="personer/I450.html">Hanna Mathiassen</a></span></td>
+<td>kirkebok</td><td>primær</td></tr><tr id="S1313"><td>S1313</td><td><strong>Ministerialbok for Fredrikstad prestegjeld (fra 1883 Vestre Fredrikstad), Vestre Fredrikstad sokn 1878-1904</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+<br><span class="etikett">Brukt hos: <a href="personer/I463.html">Maren Louise Andersdatter</a>, <a href="personer/I462.html">Mathias Jakobsen</a></span></td>
 <td>kirkebok</td><td>primær</td></tr><tr id="S1161"><td>S1161</td><td><strong>Ministerialbok for Fredrikstad prestegjeld 1857-1878</strong>
 <br><span class="dempet">Digitalarkivet</span>
 
 
 <br><span class="etikett">Brukt hos: <a href="personer/I1200.html">Halvor Torgersen</a>, <a href="personer/I1201.html">Karen Jakobsdatter</a></span></td>
+<td>kirkebok</td><td>primær</td></tr><tr id="S1301"><td>S1301</td><td><strong>Ministerialbok for Fredrikstad prestegjeld, Fredrikstad sokn 1835-1856</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+<br><span class="etikett">Brukt hos: <a href="personer/I1200.html">Halvor Torgersen</a></span></td>
+<td>kirkebok</td><td>primær</td></tr><tr id="S1317"><td>S1317</td><td><strong>Ministerialbok for Fredrikstad prestegjeld, Glemmen sokn 1803-1815</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+<br><span class="etikett">Brukt hos: <a href="personer/I454.html">Mons Guttormsen</a></span></td>
+<td>kirkebok</td><td>primær</td></tr><tr id="S1316"><td>S1316</td><td><strong>Ministerialbok for Fredrikstad prestegjeld, Glemmen sokn 1816-1838</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+<br><span class="etikett">Brukt hos: <a href="personer/I463.html">Maren Louise Andersdatter</a></span></td>
 <td>kirkebok</td><td>primær</td></tr><tr id="S1155"><td>S1155</td><td><strong>Ministerialbok for Fredrikstad prestegjeld, Glemmen sokn 1838-1852</strong>
 <br><span class="dempet">Digitalarkivet</span>
 
 
 <br><span class="etikett">Brukt hos: <a href="personer/I1090.html">Anne Gurine Madsdatter</a>, <a href="personer/I1187.html">Mads Andersen</a></span></td>
+<td>kirkebok</td><td>primær</td></tr><tr id="S1319"><td>S1319</td><td><strong>Ministerialbok for Fredrikstad prestegjeld, Glemmen sokn 1862-1871</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+<br><span class="etikett">Brukt hos: <a href="personer/I1090.html">Anne Gurine Madsdatter</a></span></td>
 <td>kirkebok</td><td>primær</td></tr><tr id="S1181"><td>S1181</td><td><strong>Ministerialbok for Glemmen prestegjeld 1878-1917</strong>
 <br><span class="dempet">Digitalarkivet</span>
 <br><a href="https://www.digitalarkivet.no/view/255/pd00000019648090">Fødte 1880 s. 43 nr. 114: Mads (først «Mons») Marentius, sønn av Hans Mathiassen</a>
 
-<br><span class="etikett">Brukt hos: <a href="personer/I45.html">Mads Marentius Mathiassen</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I45.html">Mads Marentius Mathiassen</a>, <a href="personer/I462.html">Mathias Jakobsen</a></span></td>
 <td>kirkebok</td><td>primær</td></tr><tr id="S1008"><td>S1008</td><td><strong>Ministerialbok for Glemmen prestegjeld 1892-1907</strong>
 
 <br><a href="https://www.digitalarkivet.no/view/255/pd00000005786142">Fødte og døpte 1898, s. 109, pikebarn nr. 3: Ester Sofie. Skannet side sett 9.12.2026; dåpsdatoen er 2. januar 1898, ikke 2. november som i transkripsjonen</a>
@@ -536,17 +734,27 @@ yrker, bosteder og andre hendelser) etter kildestatus.</p>
 
 <br><a href="https://www.digitalarkivet.no/view/267/pg00000004085762">Døde 1915 nr. 71, s. 158: Nilsine Mathiassen</a>
 
-<br><span class="etikett">Brukt hos: <a href="personer/I475.html">Nilsine Claudine Torsby</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I1062.html">Marie Andersdatter</a>, <a href="personer/I475.html">Nilsine Claudine Torsby</a>, <a href="personer/I1061.html">Ole Olsen</a></span></td>
 <td>kirkebok</td><td>primær</td></tr><tr id="S1004"><td>S1004</td><td><strong>Ministerialbok for Glemmen prestegjeld 1911-1936</strong>
 <br><span class="dempet">Digitalarkivet</span>
 
 
 <br><span class="etikett">Brukt hos: <a href="personer/I9.html">Malfrid Viktoria Mathiassen</a></span></td>
+<td>kirkebok</td><td>primær</td></tr><tr id="S1272"><td>S1272</td><td><strong>Ministerialbok for Grønland prestegjeld 1906-1934 (0301M5)</strong>
+
+<br><a href="https://www.digitalarkivet.no/view/327/pv00000003612985">Josef Stenmark og Agnes Olava Olsen, viet 1906-08-27</a>
+
+<br><span class="etikett">Brukt hos: <a href="personer/I500550.html">Agnes Olava Olsen</a></span></td>
 <td>kirkebok</td><td>primær</td></tr><tr id="S1153"><td>S1153</td><td><strong>Ministerialbok for Halden prestegjeld 1815-1834</strong>
 <br><span class="dempet">Digitalarkivet</span>
 
 
 <br><span class="etikett">Brukt hos: <a href="personer/I1183.html">Frederikke Olsdatter</a>, <a href="personer/I1182.html">Fredrik Christensen</a></span></td>
+<td>kirkebok</td><td>primær</td></tr><tr id="S1330"><td>S1330</td><td><strong>Ministerialbok for Halden prestegjeld 1834-1845</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+<br><span class="etikett">Brukt hos: <a href="personer/I41.html">Johan Petter Stenmark</a></span></td>
 <td>kirkebok</td><td>primær</td></tr><tr id="S1154"><td>S1154</td><td><strong>Ministerialbok for Halden prestegjeld 1845-1856</strong>
 <br><span class="dempet">Digitalarkivet</span>
 
@@ -556,7 +764,7 @@ yrker, bosteder og andre hendelser) etter kildestatus.</p>
 <br><span class="dempet">Digitalarkivet</span>
 
 
-<br><span class="etikett">Brukt hos: <a href="personer/I500401.html">Niels Nielsen</a>, <a href="personer/I500402.html">Oleane Olsdatter</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I500401.html">Niels Nielsen</a>, <a href="personer/I500402.html">Oleane Olsdatter</a>, <a href="personer/I61.html">Otilde Gregorine Nathalie Nielsdatter</a></span></td>
 <td>kirkebok</td><td>primær</td></tr><tr id="S1082"><td>S1082</td><td><strong>Ministerialbok for Halden prestegjeld 1866-1877</strong>
 <br><span class="dempet">Digitalarkivet</span>
 
@@ -576,12 +784,12 @@ yrker, bosteder og andre hendelser) etter kildestatus.</p>
 <br><span class="dempet">Digitalarkivet</span>
 
 
-<br><span class="etikett">Brukt hos: <a href="personer/I171.html">Antonette Karoline Beian</a>, <a href="personer/I1081.html">Augusta Andersdatter</a>, <a href="personer/I161.html">Bjarne Skram</a>, <a href="personer/I152.html">Klaus Fredriksen</a>, <a href="personer/I44.html">Lilly Fredriksen</a>, <a href="personer/I170.html">Ole Andersen Skram</a>, <a href="personer/I150.html">Petter August Fredriksen</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I171.html">Antonette Karoline Beian</a>, <a href="personer/I1081.html">Augusta Andersdatter</a>, <a href="personer/I161.html">Bjarne Skram</a>, <a href="personer/I152.html">Klaus Fredriksen</a>, <a href="personer/I153.html">Kristian Reidar Fredriksen</a>, <a href="personer/I44.html">Lilly Fredriksen</a>, <a href="personer/I500548.html">Marvel Signora Andersen</a>, <a href="personer/I170.html">Ole Andersen Skram</a>, <a href="personer/I150.html">Petter August Fredriksen</a></span></td>
 <td>kirkebok</td><td>primær</td></tr><tr id="S1024"><td>S1024</td><td><strong>Ministerialbok for Halden prestegjeld, Halden sokn 1907-1925</strong>
 <br><span class="dempet">Digitalarkivet</span>
 
 
-<br><span class="etikett">Brukt hos: <a href="personer/I17.html">Aage Bernhardt Stenmark</a>, <a href="personer/I161.html">Bjarne Skram</a>, <a href="personer/I19.html">Helge Gotfred Stenmark</a>, <a href="personer/I60.html">Lovise Sofie Brynildsen</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I17.html">Aage Bernhardt Stenmark</a>, <a href="personer/I1081.html">Augusta Andersdatter</a>, <a href="personer/I161.html">Bjarne Skram</a>, <a href="personer/I19.html">Helge Gotfred Stenmark</a>, <a href="personer/I60.html">Lovise Sofie Brynildsen</a>, <a href="personer/I445.html">Marthe Thoresdatter</a></span></td>
 <td>kirkebok</td><td>primær</td></tr><tr id="S1025"><td>S1025</td><td><strong>Ministerialbok for Halden prestegjeld, Halden sokn 1921-1945</strong>
 <br><span class="dempet">Digitalarkivet</span>
 
@@ -597,56 +805,106 @@ yrker, bosteder og andre hendelser) etter kildestatus.</p>
 <br><a href="https://www.digitalarkivet.no/view/255/pd00000020528657">Dåp 1901 s. 46 nr. 27: Ragnvald Georg, bosted Sand (Spjærøy sokn)</a>
 
 <br><span class="etikett">Brukt hos: <a href="personer/I1009.html">Karl Anton Henriksen</a>, <a href="personer/I1012.html">Ragnvald Georg Henriksen</a></span></td>
+<td>kirkebok</td><td>primær</td></tr><tr id="S1341"><td>S1341</td><td><strong>Ministerialbok for Idd prestegjeld 1770-1814</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+<br><span class="etikett">Brukt hos: <a href="personer/I500586.html">Ole Iversen</a></span></td>
+<td>kirkebok</td><td>primær</td></tr><tr id="S1339"><td>S1339</td><td><strong>Ministerialbok for Idd prestegjeld 1815-1831</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+<br><span class="etikett">Brukt hos: <a href="personer/I500603.html">Hans Iversen</a>, <a href="personer/I500594.html">Helene Olsdatter</a>, <a href="personer/I500601.html">Iver Olsen</a>, <a href="personer/I500593.html">Marthe Olsdatter</a></span></td>
 <td>kirkebok</td><td>primær</td></tr><tr id="S1074"><td>S1074</td><td><strong>Ministerialbok for Idd prestegjeld 1861-1877</strong>
 <br><span class="dempet">Digitalarkivet</span>
 
 
-<br><span class="etikett">Brukt hos: <a href="personer/I492.html">Hans Jakobsen</a>, <a href="personer/I493.html">Lovise Lindquist</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I500588.html">Berte Olsdatter</a>, <a href="personer/I601.html">Gustav Karlson Lindquist</a>, <a href="personer/I492.html">Hans Jakobsen</a>, <a href="personer/I500592.html">Ida Olava Jakobsdatter</a>, <a href="personer/I606.html">Johan Olsson Lindström</a>, <a href="personer/I605.html">Karl Olson Hotorp</a>, <a href="personer/I493.html">Lovise Lindquist</a></span></td>
 <td>kirkebok</td><td>primær</td></tr><tr id="S1083"><td>S1083</td><td><strong>Ministerialbok for Idd prestegjeld 1861-1877</strong>
 <br><span class="dempet">Digitalarkivet</span>
 
 
-<br><span class="etikett">Brukt hos: <a href="personer/I151.html">Trine Marie Pettersen</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I491.html">Emelie Røed</a>, <a href="personer/I473.html">Hanna Lovise Pettersen</a>, <a href="personer/I500556.html">Ida Sofie Olsdatter</a>, <a href="personer/I474.html">Lornts Severin Røed</a>, <a href="personer/I489.html">Mina Amalie Olsdatter</a>, <a href="personer/I154.html">Ole Pettersen</a>, <a href="personer/I151.html">Trine Marie Pettersen</a></span></td>
 <td>kirkebok</td><td>primær</td></tr><tr id="S1029"><td>S1029</td><td><strong>Ministerialbok for Idd prestegjeld 1878-1903</strong>
 <br><span class="dempet">Digitalarkivet</span>
 
 
-<br><span class="etikett">Brukt hos: <a href="personer/I324.html">Aksel Eilif Olsen</a>, <a href="personer/I124.html">Anna Elida Olsen</a>, <a href="personer/I42.html">Edvard Olsen</a>, <a href="personer/I492.html">Hans Jakobsen</a>, <a href="personer/I26.html">Hilda Kaspara Jacobsen</a>, <a href="personer/I125.html">Marie Konstanse Olsen</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I500553.html">Agnes Andreasdatter</a>, <a href="personer/I324.html">Aksel Eilif Olsen</a>, <a href="personer/I500555.html">Albertine Hansdatter</a>, <a href="personer/I1040.html">Andreas Johannesson</a>, <a href="personer/I124.html">Anna Elida Olsen</a>, <a href="personer/I42.html">Edvard Olsen</a>, <a href="personer/I604.html">Gustav Emanuel Lindkvist</a>, <a href="personer/I492.html">Hans Jakobsen</a>, <a href="personer/I26.html">Hilda Kaspara Jacobsen</a>, <a href="personer/I608.html">Juliane Olsdatter</a>, <a href="personer/I500572.html">Karl Johan Gustavsen Lindqvist</a>, <a href="personer/I500552.html">Marie Andreasdatter</a>, <a href="personer/I125.html">Marie Konstanse Olsen</a>, <a href="personer/I1010.html">Olivia Mathilde Andreasdatter</a>, <a href="personer/I603.html">Omar Senius Lindkvist</a>, <a href="personer/I500551.html">Teodor Andreasen</a></span></td>
+<td>kirkebok</td><td>primær</td></tr><tr id="S1276"><td>S1276</td><td><strong>Ministerialbok for Idd prestegjeld, Enningdal sokn 1882-1923</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+<br><span class="etikett">Brukt hos: <a href="personer/I500553.html">Agnes Andreasdatter</a>, <a href="personer/I500555.html">Albertine Hansdatter</a>, <a href="personer/I1040.html">Andreas Johannesson</a>, <a href="personer/I1043.html">Mathea Henriksen</a>, <a href="personer/I1010.html">Olivia Mathilde Andreasdatter</a></span></td>
 <td>kirkebok</td><td>primær</td></tr><tr id="S1126"><td>S1126</td><td><strong>Ministerialbok for Idd prestegjeld, Idd og Enningdal sokn 1832-1847</strong>
 <br><span class="dempet">Digitalarkivet</span>
 
 
-<br><span class="etikett">Brukt hos: <a href="personer/I52.html">Julie Johannesdatter</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I500588.html">Berte Olsdatter</a>, <a href="personer/I500585.html">Dorthe Jakobsdatter</a>, <a href="personer/I500597.html">Elen Olsdatter</a>, <a href="personer/I500587.html">Inger Johnsdatter</a>, <a href="personer/I607.html">Jakob Larsen</a>, <a href="personer/I500598.html">Jens Jacob Olsen</a>, <a href="personer/I608.html">Juliane Olsdatter</a>, <a href="personer/I52.html">Julie Johannesdatter</a>, <a href="personer/I500584.html">Lars Andersen</a>, <a href="personer/I500596.html">Marthe Olsdatter</a>, <a href="personer/I500593.html">Marthe Olsdatter</a>, <a href="personer/I500586.html">Ole Iversen</a></span></td>
+<td>kirkebok</td><td>primær</td></tr><tr id="S1338"><td>S1338</td><td><strong>Ministerialbok for Idd prestegjeld, Idd og Enningdal sokn 1848-1860</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+<br><span class="etikett">Brukt hos: <a href="personer/I500595.html">Anne Olsdatter</a>, <a href="personer/I500599.html">Hans Olsen</a>, <a href="personer/I500594.html">Helene Olsdatter</a>, <a href="personer/I500596.html">Marthe Olsdatter</a>, <a href="personer/I500600.html">Olava Olsdatter</a>, <a href="personer/I500586.html">Ole Iversen</a></span></td>
 <td>kirkebok</td><td>primær</td></tr><tr id="S1007"><td>S1007</td><td><strong>Ministerialbok for Idd prestegjeld, Idd sokn 1904-1925</strong>
 
 <br><a href="https://www.digitalarkivet.no/view/327/pv00000003589946">Viede 1916 nr. 17, s. 336: Olaf Olsen Fagerli og Ester Sofie Henriksen. Skannet side sett 9.12.2026</a><br><a href="https://www.digitalarkivet.no/view/255/pd00000034454893">Fødte og døpte 1918 nr. 1, s. 129: Erling Adolf</a><br><a href="https://www.digitalarkivet.no/view/255/pd00000034455287">Fødte og døpte 1919 nr. 30, s. 139: Mary Andrea</a>
 
-<br><span class="etikett">Brukt hos: <a href="personer/I42.html">Edvard Olsen</a>, <a href="personer/I8.html">Erling Adolf Olsen</a>, <a href="personer/I47.html">Esther Sofie Henriksen</a>, <a href="personer/I26.html">Hilda Kaspara Jacobsen</a>, <a href="personer/I1009.html">Karl Anton Henriksen</a>, <a href="personer/I1031.html">Karl Emil Engebretsen</a>, <a href="personer/I274.html">Mary Olsen</a>, <a href="personer/I15.html">Olaf Jørgen Olsen</a>, <a href="personer/I16.html">Oskar Andreas Otto Stenmark</a>, <a href="personer/I1044.html">Signe Konstanse Henriksen</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I42.html">Edvard Olsen</a>, <a href="personer/I8.html">Erling Adolf Olsen</a>, <a href="personer/I47.html">Esther Sofie Henriksen</a>, <a href="personer/I601.html">Gustav Karlson Lindquist</a>, <a href="personer/I26.html">Hilda Kaspara Jacobsen</a>, <a href="personer/I1009.html">Karl Anton Henriksen</a>, <a href="personer/I1031.html">Karl Emil Engebretsen</a>, <a href="personer/I274.html">Mary Olsen</a>, <a href="personer/I15.html">Olaf Jørgen Olsen</a>, <a href="personer/I16.html">Oskar Andreas Otto Stenmark</a>, <a href="personer/I1044.html">Signe Konstanse Henriksen</a></span></td>
 <td>kirkebok</td><td>primær</td></tr><tr id="S1030"><td>S1030</td><td><strong>Ministerialbok for Idd prestegjeld, Idd sokn 1926-1953</strong>
 <br><span class="dempet">Digitalarkivet</span>
 
 
-<br><span class="etikett">Brukt hos: <a href="personer/I6.html">Kjell Albert Stenmark</a>, <a href="personer/I16.html">Oskar Andreas Otto Stenmark</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I607.html">Jakob Larsen</a>, <a href="personer/I602.html">Karoline Johansdotter Lindström</a>, <a href="personer/I6.html">Kjell Albert Stenmark</a>, <a href="personer/I16.html">Oskar Andreas Otto Stenmark</a></span></td>
 <td>kirkebok</td><td>primær</td></tr><tr id="S1182"><td>S1182</td><td><strong>Ministerialbok for Kristiansand prestegjeld 1880-1890 (1001P)</strong>
 <br><span class="dempet">Digitalarkivet</span>
 <br><a href="https://www.digitalarkivet.no/view/255/pd00000020728459">Fødte 1885 s. 134 nr. 13: Nilsine Klaudine</a>
 
 <br><span class="etikett">Brukt hos: <a href="personer/I475.html">Nilsine Claudine Torsby</a></span></td>
+<td>kirkebok</td><td>primær</td></tr><tr id="S1275"><td>S1275</td><td><strong>Ministerialbok for Kråkerøy prestegjeld 1908-1965</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+<br><span class="etikett">Brukt hos: <a href="personer/I453.html">Christian Mathiassen</a>, <a href="personer/I500554.html">Helga Alvilde Andreasen</a></span></td>
+<td>kirkebok</td><td>primær</td></tr><tr id="S1315"><td>S1315</td><td><strong>Ministerialbok for Lardal prestegjeld 1814-1835</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+<br><span class="etikett">Brukt hos: <a href="personer/I462.html">Mathias Jakobsen</a></span></td>
+<td>kirkebok</td><td>primær</td></tr><tr id="S1321"><td>S1321</td><td><strong>Ministerialbok for Modum prestegjeld 1832-1841</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+<br><span class="etikett">Brukt hos: <a href="personer/I500582.html">Jakob Olsen</a>, <a href="personer/I1201.html">Karen Jakobsdatter</a>, <a href="personer/I500583.html">Marthe Nilsdatter</a></span></td>
+<td>kirkebok</td><td>primær</td></tr><tr id="S1300"><td>S1300</td><td><strong>Ministerialbok for Nes prestegjeld (Romerike) 1815-1835</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+<br><span class="etikett">Brukt hos: <a href="personer/I500569.html">Marte Carlsdatter</a>, <a href="personer/I500568.html">Torger Toresen</a></span></td>
+<td>kirkebok</td><td>primær</td></tr><tr id="S1299"><td>S1299</td><td><strong>Ministerialbok for Nes prestegjeld (Romerike) 1833-1845</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+<br><span class="etikett">Brukt hos: <a href="personer/I1200.html">Halvor Torgersen</a>, <a href="personer/I500569.html">Marte Carlsdatter</a>, <a href="personer/I500568.html">Torger Toresen</a></span></td>
 <td>kirkebok</td><td>primær</td></tr><tr id="S1062"><td>S1062</td><td><strong>Ministerialbok for Nøtterøy prestegjeld 1852-1864</strong>
 <br><span class="dempet">Digitalarkivet</span>
 
 
 <br><span class="etikett">Brukt hos: <a href="personer/I446.html">Hans Mathiassen</a>, <a href="personer/I463.html">Maren Louise Andersdatter</a>, <a href="personer/I462.html">Mathias Jakobsen</a></span></td>
+<td>kirkebok</td><td>primær</td></tr><tr id="S1329"><td>S1329</td><td><strong>Ministerialbok for Rakkestad prestegjeld 1825-1841</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+<br><span class="etikett">Brukt hos: <a href="personer/I500591.html">Maria Amundsdatter</a>, <a href="personer/I1061.html">Ole Olsen</a></span></td>
 <td>kirkebok</td><td>primær</td></tr><tr id="S1212"><td>S1212</td><td><strong>Ministerialbok for Rakkestad prestegjeld 1850-1856</strong>
 <br><span class="dempet">Digitalarkivet</span>
 
 
-<br><span class="etikett">Brukt hos: <a href="personer/I1231.html">Anders Larsen</a>, <a href="personer/I1229.html">Anne Maria Olsdatter</a>, <a href="personer/I1061.html">Ole Olsen</a>, <a href="personer/I1230.html">Ole Olsen</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I1231.html">Anders Larsen</a>, <a href="personer/I1229.html">Anne Maria Olsdatter</a>, <a href="personer/I1230.html">Ole Olsen</a>, <a href="personer/I1061.html">Ole Olsen</a></span></td>
 <td>kirkebok</td><td>primær</td></tr><tr id="S1063"><td>S1063</td><td><strong>Ministerialbok for Rakkestad prestegjeld 1857-1861</strong>
 <br><span class="dempet">Digitalarkivet</span>
 
 
-<br><span class="etikett">Brukt hos: <a href="personer/I1051.html">Maren Oline Olsdatter</a>, <a href="personer/I1062.html">Marie Andersdatter</a>, <a href="personer/I1061.html">Ole Olsen</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I1051.html">Maren Oline Olsdatter</a>, <a href="personer/I1062.html">Marie Andersdatter</a>, <a href="personer/I1061.html">Ole Olsen</a>, <a href="personer/I500564.html">Regine Olsdatter</a></span></td>
 <td>kirkebok</td><td>primær</td></tr><tr id="S1165"><td>S1165</td><td><strong>Ministerialbok for Selje prestegjeld 1844-1858 (1441P)</strong>
 <br><span class="dempet">Digitalarkivet</span>
 
@@ -681,27 +939,57 @@ yrker, bosteder og andre hendelser) etter kildestatus.</p>
 <br><span class="dempet">Digitalarkivet</span>
 
 
-<br><span class="etikett">Brukt hos: <a href="personer/I446.html">Hans Mathiassen</a>, <a href="personer/I1050.html">Johan Anton Ludvig Halvorsen</a>, <a href="personer/I1051.html">Maren Oline Olsdatter</a>, <a href="personer/I447.html">Margrethe Marie Guttormsen</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I453.html">Christian Mathiassen</a>, <a href="personer/I1200.html">Halvor Torgersen</a>, <a href="personer/I446.html">Hans Mathiassen</a>, <a href="personer/I1050.html">Johan Anton Ludvig Halvorsen</a>, <a href="personer/I1051.html">Maren Oline Olsdatter</a>, <a href="personer/I447.html">Margrethe Marie Guttormsen</a></span></td>
 <td>kirkebok</td><td>primær</td></tr><tr id="S1015"><td>S1015</td><td><strong>Ministerialbok for Vestre Fredrikstad prestegjeld 1908-1946</strong>
 
 <br><a href="https://www.digitalarkivet.no/view/327/pv00000004922482">Viede 1916 nr. 51, s. 63: Mads Marentius Mathisen og Ragnhild Halvorsen</a>
 
 <br><span class="etikett">Brukt hos: <a href="personer/I45.html">Mads Marentius Mathiassen</a>, <a href="personer/I46.html">Ragnhild Halvorsen</a></span></td>
+<td>kirkebok</td><td>primær</td></tr><tr id="S1328"><td>S1328</td><td><strong>Ministerialbok for Vinger prestegjeld 1826-1839</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+<br><span class="etikett">Brukt hos: <a href="personer/I177.html">Gunhild Gulbrandsdatter</a>, <a href="personer/I176.html">Johannes Mortensen Liukoinen</a></span></td>
+<td>kirkebok</td><td>primær</td></tr><tr id="S1325"><td>S1325</td><td><strong>Ministerialbok for Vinger prestegjeld 1839-1847</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+</td>
+<td>kirkebok</td><td>primær</td></tr><tr id="S1327"><td>S1327</td><td><strong>Ministerialbok for Vinger prestegjeld 1847-1855</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+</td>
+<td>kirkebok</td><td>primær</td></tr><tr id="S1324"><td>S1324</td><td><strong>Ministerialbok for Vinger prestegjeld, Vinger sokn 1772-1813</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+<br><span class="etikett">Brukt hos: <a href="personer/I126.html">Ole Hansen</a></span></td>
 <td>kirkebok</td><td>primær</td></tr><tr id="S1011"><td>S1011</td><td><strong>Ministerialbok for Vinger prestegjeld, Vinger sokn 1881-1900</strong>
 
 <br><a href="https://www.digitalarkivet.no/view/327/pv00000003978849">Viede 1886 nr. 13, s. 246: Edvard Olsen Gotlund og Andrea Johannesdatter. Skannet side sett 9.12.2026</a>
 
-<br><span class="etikett">Brukt hos: <a href="personer/I42.html">Edvard Olsen</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I42.html">Edvard Olsen</a>, <a href="personer/I176.html">Johannes Mortensen Liukoinen</a></span></td>
+<td>kirkebok</td><td>primær</td></tr><tr id="S1326"><td>S1326</td><td><strong>Ministerialbok for Vinger prestegjeld, Vinger sokn 1901-1927</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+<br><span class="etikett">Brukt hos: <a href="personer/I177.html">Gunhild Gulbrandsdatter</a></span></td>
 <td>kirkebok</td><td>primær</td></tr><tr id="S1174"><td>S1174</td><td><strong>Skanörs församling, husförhörslängd AI:10 1876-1880</strong>
 <br><span class="dempet">FamilySearch</span>
 <br><a href="https://www.familysearch.org/ark:/61903/1:1:QLP3-PJZV">Ola Nilssons hushold, s. 221, bilde 114 av 219</a>
 
 <br><span class="etikett">Brukt hos: <a href="personer/I1227.html">Ola Nilsson</a>, <a href="personer/I1001.html">Sevrin Nilsen</a></span></td>
+<td>kirkebok</td><td>primær</td></tr><tr id="S1273"><td>S1273</td><td><strong>Skee församling, husförhörslängd AI:21 1871-1880 (SE/GLA/13475/A I/21)</strong>
+<br><span class="dempet">FamilySearch / ArkivDigital</span>
+<br><a href="https://www.familysearch.org/ark:/61903/1:1:QLPT-WQ5G">Side 793, Björke Wester Nordgård, bilde 11 av 201</a>
+
+<br><span class="etikett">Brukt hos: <a href="personer/I1010.html">Olivia Mathilde Andreasdatter</a></span></td>
 <td>kirkebok</td><td>primær</td></tr><tr id="S1173"><td>S1173</td><td><strong>Skee församling, husförhörslängd AI:22 1876-1880 (SE/GLA/13475/A I/22)</strong>
 <br><span class="dempet">FamilySearch / ArkivDigital</span>
 <br><a href="https://www.familysearch.org/ark:/61903/1:1:QLP5-57HB">Björke Västra Nordgården, Läktings Myren, bilde 37 av 401</a>
 
-<br><span class="etikett">Brukt hos: <a href="personer/I1040.html">Andreas Johannesson</a>, <a href="personer/I1041.html">Caroline Niklasdotter</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I1040.html">Andreas Johannesson</a>, <a href="personer/I1041.html">Caroline Niklasdotter</a>, <a href="personer/I1010.html">Olivia Mathilde Andreasdatter</a></span></td>
 <td>kirkebok</td><td>primær</td></tr><tr id="S17"><td>S17</td><td><strong>Vigde i Fredrikshald prestegjeld 1890-1906</strong>
 
 <br><span class="dod-lenke">http://digitalarkivet.no/cgi-win/webcens.exe?slag=visbase&amp;filnamn=vi01011890&amp;personpostnr=1420&amp;merk=1420</span> <span class="merknad-dod">død lenke</span>
@@ -739,10 +1027,25 @@ yrker, bosteder og andre hendelser) etter kildestatus.</p>
 </td>
 <td>mønstringsjournal</td><td>primær</td></tr><tr id="S1237"><td>S1237</td><td><strong>Halden mønstringskontor, Mønstringsjournal nr. 1, 1878-1894</strong>
 
-<br><a href="https://media.digitalarkivet.no/view/41984/110">Påmønstring september 1890, «Hefhi» nr. 118</a>
+<br><a href="https://media.digitalarkivet.no/view/41984/110">Påmønstring september 1890, «Hefhi» nr. 118</a><br><a href="https://media.digitalarkivet.no/view/41984/80">Påmønstring nr. 190, 23.11.1886, skipper S. M. Nilsson, «Carola»</a><br><a href="https://media.digitalarkivet.no/view/41984/111">Påmønstring nr. 129, 3.10.1890, skipper S. M. Nilsen, «Amy»</a>
 <br><span class="dempet">Skannet på Digitalarkivet (kilde 41984), 152 bilder. Én linje per skute som mønstret på kontoret, med løpenummer, dato, skipper, skute, drektighet, bestemmelsessted og antall mann. Avmønstring står på høyre side og følger sin egen kalender. Bakerst ligger noen løse mannskapslister og hyrekontrakter </span>
 </td>
-<td>mønstringsjournal</td><td>primær</td></tr><tr id="S1164"><td>S1164</td><td><strong>Oslo politikammer, Kriminalavdelingen, Forbryteralbum I nr. 4, 1895-1897</strong>
+<td>mønstringsjournal</td><td>primær</td></tr><tr id="S1261"><td>S1261</td><td><strong>Halden mønstringskontor, Mønstringsjournal nr. 2, 1894-1911</strong>
+
+<br><a href="https://media.digitalarkivet.no/view/41985/58">Påmønstring november og desember 1899, «Polymnia» nr. 217</a>
+<br><span class="dempet">Skannet på Digitalarkivet (kilde 41985, 149 bilder). Fortsetter S1237. Påmønstring på venstre side, avmønstring på høyre side med egen kalender. Lest på skannet side av Skipperen 14.12.2026.</span>
+</td>
+<td>mønstringsjournal</td><td>primær</td></tr><tr id="S1284"><td>S1284</td><td><strong>Oslo mønstringskontor, Mønstringsjournal nr. 6, bemanningslister 1899-1901</strong>
+
+<br><a href="https://media.digitalarkivet.no/view/42080/51">Nr. 381, barken «Løveid» av Porsgrunn, 26.5.1899</a>
+<br><span class="dempet">Skannet på Digitalarkivet. Lest på skannet side av Skipperen 14.12.2026. Navngir alle som mønstret på og av, med rulle og nummer.</span>
+</td>
+<td>mønstringsjournal</td><td>primær</td></tr><tr id="S1256"><td>S1256</td><td><strong>Offisiell unnskyldning til «tyskerjentene»</strong>
+<br><span class="dempet">Statsministerens kontor</span>
+<br><a href="https://www.regjeringen.no/no/aktuelt/offisiell-unnskyldning-til-tyskerjentene/id2616004/">https://www.regjeringen.no/no/aktuelt/offisiell-unnskyldning-til-tyskerjentene/id2616004/</a>
+<br><span class="dempet">Lest 14.12.2026. Statsminister Erna Solberg ba om unnskyldning på vegne av regjeringen.</span>
+<br><span class="etikett">Brukt hos: <a href="personer/I19.html">Helge Gotfred Stenmark</a>, <a href="personer/I20.html">Inger Hafsrød</a></span></td>
+<td>nettside</td><td>primær</td></tr><tr id="S1164"><td>S1164</td><td><strong>Oslo politikammer, Kriminalavdelingen, Forbryteralbum I nr. 4, 1895-1897</strong>
 <br><span class="dempet">Digitalarkivet</span>
 
 
@@ -751,7 +1054,7 @@ yrker, bosteder og andre hendelser) etter kildestatus.</p>
 <br><span class="dempet">Digitalarkivet</span>
 <br><a href="https://www.digitalarkivet.no/view/387/pc00000002014927">Olaf Olsen, død 1966-03-07</a><br><a href="https://www.digitalarkivet.no/view/387/pc00000002370358">Esther Sofie Olsen, død 1975-02-07</a><br><a href="https://www.digitalarkivet.no/view/387/pc00000002079084">Mads Mathiassen, død 1971-11-27</a>
 
-<br><span class="etikett">Brukt hos: <a href="personer/I21.html">Albert Einar Stenmark</a>, <a href="personer/I43.html">Bjarne Marinius Skram</a>, <a href="personer/I1020.html">Bjørn Egil Hansen</a>, <a href="personer/I8.html">Erling Adolf Olsen</a>, <a href="personer/I47.html">Esther Sofie Henriksen</a>, <a href="personer/I1011.html">Henry Andre Henriksen</a>, <a href="personer/I44.html">Lilly Fredriksen</a>, <a href="personer/I493.html">Lovise Lindquist</a>, <a href="personer/I45.html">Mads Marentius Mathiassen</a>, <a href="personer/I9.html">Malfrid Viktoria Mathiassen</a>, <a href="personer/I15.html">Olaf Jørgen Olsen</a>, <a href="personer/I16.html">Oskar Andreas Otto Stenmark</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I21.html">Albert Einar Stenmark</a>, <a href="personer/I43.html">Bjarne Marinius Skram</a>, <a href="personer/I1020.html">Bjørn Egil Hansen</a>, <a href="personer/I8.html">Erling Adolf Olsen</a>, <a href="personer/I47.html">Esther Sofie Henriksen</a>, <a href="personer/I1011.html">Henry Andre Henriksen</a>, <a href="personer/I44.html">Lilly Fredriksen</a>, <a href="personer/I493.html">Lovise Lindquist</a>, <a href="personer/I45.html">Mads Marentius Mathiassen</a>, <a href="personer/I9.html">Malfrid Viktoria Mathiassen</a>, <a href="personer/I500548.html">Marvel Signora Andersen</a>, <a href="personer/I15.html">Olaf Jørgen Olsen</a>, <a href="personer/I16.html">Oskar Andreas Otto Stenmark</a></span></td>
 <td>register</td><td>primær</td></tr><tr id="S1195"><td>S1195</td><td><strong>Fredrikstad mønstringskontor, Register til ruller nr. 2 (hovedrulleregister 1860-1948)</strong>
 
 <br><a href="https://media.digitalarkivet.no/view/42477/83">https://media.digitalarkivet.no/view/42477/83</a>
@@ -852,21 +1155,101 @@ yrker, bosteder og andre hendelser) etter kildestatus.</p>
 <br><a href="https://media.digitalarkivet.no/view/41994/361">https://media.digitalarkivet.no/view/41994/361</a>
 <br><span class="dempet">Skannet på Digitalarkivet (kilde 41994, 540 bilder). Patent nr. 3157 står på bilde 361 og er lest på skannet side 11.12.2026. Numrene ble brukt om igjen, og samme nummer har først Carl Johan Jacobsen (1889-93) og så Mads Marentius Mathisen (fra 20.2.1896). Datokolonnen for påmønstring ligger delvis </span>
 <br><span class="etikett">Brukt hos: <a href="personer/I446.html">Hans Mathiassen</a>, <a href="personer/I45.html">Mads Marentius Mathiassen</a></span></td>
+<td>sjømannsrulle</td><td>primær</td></tr><tr id="S1258"><td>S1258</td><td><strong>Fredrikstad mønstringskontor, Annotasjonsrulle nr. 6, 1889-1903</strong>
+
+<br><a href="https://media.digitalarkivet.no/view/41991/286">Patent nr. 4297, Harrik Mathisen</a>
+<br><span class="dempet">Skannet på Digitalarkivet (kilde 41991, 294 bilder). Patent nr. 4297 er lest på skannet side av Skipperen 14.12.2026. Parallellbind til S1257, med bestemmelsessted og merknader som S1257 ikke har. Her står «Opgiver rømt fra Polymnia i Juli 1900 på Newcastle N.S.W.»</span>
+</td>
+<td>sjømannsrulle</td><td>primær</td></tr><tr id="S1264"><td>S1264</td><td><strong>Fredrikstad mønstringskontor, Annotasjonsrulle nr. 7, 1903-1916</strong>
+
+<br><a href="https://media.digitalarkivet.no/view/41992/51">Patent nr. 4580, Jakob Konrad Mathisen</a>
+<br><span class="dempet">Skannet på Digitalarkivet (kilde 41992, 356 bilder). Patent nr. 4580 er lest på skannet side av Skipperen 14.12.2026. Parallellbind til S1257, med bestemmelsessted og merknader som S1257 ikke har. Noen sider er revet. Patent 4421 står på bilde 20 og 4685 på bilde 73.</span>
+</td>
+<td>sjømannsrulle</td><td>primær</td></tr><tr id="S1257"><td>S1257</td><td><strong>Fredrikstad mønstringskontor, Annotasjonsrulle nr. 8, 1898-1916, patent nr. 4001-6069</strong>
+
+<br><a href="https://media.digitalarkivet.no/view/41995/64">Patent nr. 4297, Harrik Mathisen</a>
+<br><span class="dempet">Skannet på Digitalarkivet (kilde 41995, 437 bilder). Patent nr. 4297 er lest på skannet side av Skipperen 14.12.2026. Født 27/8 82 i Fredrikstad, konfirmert 1897, Værenskjoldsgate. Foreldre «Seilmager Hans Mathisen og Margrete Marie Guttormsen». Overført til hovedrulle nr. 2142. Parallellbind til S1</span>
+<br><span class="etikett">Brukt hos: <a href="personer/I448.html">Harrik Mathiassen</a>, <a href="personer/I449.html">Jakob Mathiassen</a></span></td>
+<td>sjømannsrulle</td><td>primær</td></tr><tr id="S1298"><td>S1298</td><td><strong>Fredrikstad mønstringskontor, Hovedrulle nr. 1, 1860, patent nr. 1-444</strong>
+
+<br><a href="https://media.digitalarkivet.no/view/41996/107">Patent nr. 247, matros Mathias Jacobsen fra Tjøme, reiser 1860-1868</a>
+<br><span class="dempet">Lest på skannet side av Skipperen 15.12.2026. Fører patentnummer, fødselsår og sted, skipper, skip, avreisehavn, reisemål og datoer for på- og avmønstring. Funnet gjennom hovedrulleregisteret (Register til ruller nr. 2, https://media.digitalarkivet.no/view/42477/59).</span>
+<br><span class="etikett">Brukt hos: <a href="personer/I462.html">Mathias Jakobsen</a></span></td>
 <td>sjømannsrulle</td><td>primær</td></tr><tr id="S1194"><td>S1194</td><td><strong>Fredrikstad mønstringskontor, Hovedrulle nr. 16, 1898, patent nr. 4328-5280</strong>
 
 <br><a href="https://media.digitalarkivet.no/view/42468/117">https://media.digitalarkivet.no/view/42468/117</a>
 <br><span class="dempet">Skannet på Digitalarkivet (kilde 42468). Patent nr. 4549 er lest på skannet side 10.12.2026. Funnet via hovedrulleregisteret (kilde 42477, s. 83).</span>
-<br><span class="etikett">Brukt hos: <a href="personer/I446.html">Hans Mathiassen</a>, <a href="personer/I45.html">Mads Marentius Mathiassen</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I446.html">Hans Mathiassen</a>, <a href="personer/I449.html">Jakob Mathiassen</a>, <a href="personer/I45.html">Mads Marentius Mathiassen</a></span></td>
+<td>sjømannsrulle</td><td>primær</td></tr><tr id="S1265"><td>S1265</td><td><strong>Fredrikstad mønstringskontor, Hovedrulle nr. 17, 1898</strong>
+
+<br><a href="https://media.digitalarkivet.no/view/42469/135">Patent nr. 4586, Jacob Konrad Mathisen, nederst på siden</a>
+<br><span class="dempet">Skannet på Digitalarkivet (kilde 42469, 490 bilder). Parallellbind til S1194. Nr. 4586 er lest på skannet side av Skipperen 14.12.2026. Nummeret hadde først Jens Herman Olsen. Reisen 30.9.08 fra Fredrikshald er her ført i raden til Olsen, men S1194 har den hos Jakob.</span>
+</td>
 <td>sjømannsrulle</td><td>primær</td></tr><tr id="S1239"><td>S1239</td><td><strong>Fredrikstad mønstringskontor, Hovedrulle nr. 4 (parallellbind), 1868-1872, patent nr. 951-1440</strong>
 
 <br><a href="https://media.digitalarkivet.no/view/42005/216">Patent nr. 1370, Hans Mathiassen, nederste halvdel</a>
 <br><span class="dempet">Skannet på Digitalarkivet (kilde 42005, 252 bilder). Parallellbind til S1214, ført med en annen og raskere hånd og med færre reiser, men med avmønstringer som S1214 mangler. Patent nr. 1370 er lest på skannet side 11.12.2026 (bilde 216, nederste halvdel). Digitalarkivet har tre skanninger av dette p</span>
-</td>
+<br><span class="etikett">Brukt hos: <a href="personer/I446.html">Hans Mathiassen</a></span></td>
 <td>sjømannsrulle</td><td>primær</td></tr><tr id="S1214"><td>S1214</td><td><strong>Fredrikstad mønstringskontor, Hovedrulle nr. 4, 1868, patent nr. 951-1442</strong>
 
 <br><a href="https://media.digitalarkivet.no/view/42464/215">https://media.digitalarkivet.no/view/42464/215</a>
 <br><span class="dempet">Skannet på Digitalarkivet (kilde 42464, 252 bilder). To patenter per oppslag. Patent nr. 1370, Hans Mathiassen, er lest på skannet side 11.12.2026 (bilde 215, nederste halvdel). Funnet via hovedrulleregisteret (kilde 42477, s. 81, «Mathiassen Hans 1370»). Reisene står i to blokker ved siden av hvera</span>
 <br><span class="etikett">Brukt hos: <a href="personer/I446.html">Hans Mathiassen</a></span></td>
+<td>sjømannsrulle</td><td>primær</td></tr><tr id="S1259"><td>S1259</td><td><strong>Fredrikstad mønstringskontor, Hovedrulle nr. 8, 1879-1885, patent nr. 1923-2404</strong>
+
+<br><a href="https://media.digitalarkivet.no/view/42000/112">Patent nr. 2142, Harrik Mathisen, nederste halvdel</a>
+<br><span class="dempet">Skannet på Digitalarkivet (kilde 42000, 244 bilder). Nummeret er brukt om igjen. Patent nr. 2142 hørte først til Johan Marentius Jonsen, som druknet i 1889, og fra 25.3.1904 til Harrik Mathisen. «Udygtig 1888» nederst på siden gjelder trolig Jonsen. Lest på skannet side av Skipperen 14.12.2026.</span>
+</td>
+<td>sjømannsrulle</td><td>primær</td></tr><tr id="S1260"><td>S1260</td><td><strong>Fredrikstad mønstringskontor, Hovedrulle nr. 9, 1879-1885, patent nr. 1923-2406</strong>
+
+<br><a href="https://media.digitalarkivet.no/view/42007/115">Patent nr. 2142, Harrik Mathisen, nederste halvdel</a>
+<br><span class="dempet">Skannet på Digitalarkivet (kilde 42007, 247 bilder). Parallellbind til S1259, med færre reiser og færre avmønstringer. «Udygtig 7/3 1904» gjelder Harrik. Lest på skannet side av Skipperen 14.12.2026.</span>
+<br><span class="etikett">Brukt hos: <a href="personer/I448.html">Harrik Mathiassen</a></span></td>
+<td>sjømannsrulle</td><td>primær</td></tr><tr id="S1250"><td>S1250</td><td><strong>Fredrikstad mønstringskontor, Utskrivningsregisterrulle nr. 1, 1868</strong>
+
+<br><a href="https://media.digitalarkivet.no/view/42008/11">Rode 24 og 24a i Fredrikstad, patent nr. 1370 Hans Mathiassen, nederste halvdel av høyre side</a>
+<br><span class="dempet">Skannet på Digitalarkivet (kilde 42008, 108 bilder). Register over utskrivningspliktige sjøfolk, ordnet etter rode, med tilføyelser til midt i 1880-årene. Kolonner: No. (patentnummer), Navne, Naar født, Udskrivningspligtig som, Klasse, og «Udgaaet af Rullen, hvorfor». Den siste kolonnen har korte på</span>
+<br><span class="etikett">Brukt hos: <a href="personer/I446.html">Hans Mathiassen</a></span></td>
+<td>sjømannsrulle</td><td>primær</td></tr><tr id="S1283"><td>S1283</td><td><strong>Halden mønstringskontor, Annotasjons- og hovedrulle for maskinister og fyrbøtere, 1876-1918</strong>
+
+<br><a href="https://media.digitalarkivet.no/view/41981/31">Patent nr. 43, Josef Stenmark</a>
+<br><span class="dempet">Skannet på Digitalarkivet. Lest på skannet side av Skipperen 14.12.2026. To mann per side. Patent nr. 1-2 og 5-50 (til 1908) er lest på navn.</span>
+<br><span class="etikett">Brukt hos: <a href="personer/I1165.html">Josef Stenmark</a></span></td>
+<td>sjømannsrulle</td><td>primær</td></tr><tr id="S1280"><td>S1280</td><td><strong>Halden mønstringskontor, Annotasjonsrulle nr. 3, 1875-1910, patent nr. 966-2139</strong>
+
+<br><a href="https://media.digitalarkivet.no/view/41968/139">Patent nr. 1616, Bjarne Skram</a><br><a href="https://media.digitalarkivet.no/view/41968/179">Patent nr. 1806, Samuel Stenmark</a><br><a href="https://media.digitalarkivet.no/view/41968/216">Patent nr. 1963, Josef Stenmark</a>
+<br><span class="dempet">Skannet på Digitalarkivet. Lest på skannet side av Skipperen 14.12.2026. Numre ble brukt om igjen fra 1894, så to menn kan ha samme nummer på samme side. Bilde 111-242 er lest side for side på navn.</span>
+<br><span class="etikett">Brukt hos: <a href="personer/I161.html">Bjarne Skram</a>, <a href="personer/I1165.html">Josef Stenmark</a>, <a href="personer/I1167.html">Samuel Stenmark</a></span></td>
+<td>sjømannsrulle</td><td>primær</td></tr><tr id="S1292"><td>S1292</td><td><strong>Halden mønstringskontor, Hovedrulle nr. 1, fra 1860</strong>
+
+<br><a href="https://media.digitalarkivet.no/view/41971/92">Patent nr. 212, Lars Carlsen, s. 90</a>
+<br><span class="dempet">Lest på skannet side av Skipperen 14.12.2026. Hele navnekolonnen er gjennomgått, bilde 1-216.</span>
+<br><span class="etikett">Brukt hos: <a href="personer/I1185.html">Lars Carlsen</a></span></td>
+<td>sjømannsrulle</td><td>primær</td></tr><tr id="S1287"><td>S1287</td><td><strong>Halden mønstringskontor, Hovedrulle nr. 4, 1874-1891</strong>
+
+<br><a href="https://media.digitalarkivet.no/view/41974/64">Patent nr. 921, Severin Magnus Nilsson</a>
+<br><span class="dempet">Skannet på Digitalarkivet. Lest på skannet side av Skipperen 14.12.2026. Parallell til hovedrulle nr. 7 (S1288). Patent nr. 805 begynner på bilde 4.</span>
+<br><span class="etikett">Brukt hos: <a href="personer/I1001.html">Sevrin Nilsen</a></span></td>
+<td>sjømannsrulle</td><td>primær</td></tr><tr id="S1281"><td>S1281</td><td><strong>Halden mønstringskontor, Hovedrulle nr. 5, 1891-1911, patent nr. 1191-1580</strong>
+
+<br><a href="https://media.digitalarkivet.no/view/41975/121">Patent nr. 1404, Bjarne Skram</a><br><a href="https://media.digitalarkivet.no/view/41975/102">Patent nr. 1367, Samuel Stenmark, med innlagt maskinskrevet utskrift</a><br><a href="https://media.digitalarkivet.no/view/41975/103">Samme side uten utskriften</a>
+<br><span class="dempet">Skannet på Digitalarkivet. Lest på skannet side av Skipperen 14.12.2026. Parallell til hovedrulle nr. 8 (S1282).</span>
+<br><span class="etikett">Brukt hos: <a href="personer/I161.html">Bjarne Skram</a>, <a href="personer/I1167.html">Samuel Stenmark</a></span></td>
+<td>sjømannsrulle</td><td>primær</td></tr><tr id="S1288"><td>S1288</td><td><strong>Halden mønstringskontor, Hovedrulle nr. 7, 1874-1891</strong>
+
+<br><a href="https://media.digitalarkivet.no/view/41977/63">Patent nr. 921, Severin Magnus Nilsson, med overstrøket merknad fra 1908</a>
+<br><span class="dempet">Skannet på Digitalarkivet. Lest på skannet side av Skipperen 14.12.2026. Parallell til hovedrulle nr. 4 (S1287), men med egne merknader.</span>
+<br><span class="etikett">Brukt hos: <a href="personer/I1001.html">Sevrin Nilsen</a></span></td>
+<td>sjømannsrulle</td><td>primær</td></tr><tr id="S1282"><td>S1282</td><td><strong>Halden mønstringskontor, Hovedrulle nr. 8, 1891-1911, patent nr. 1191-1576</strong>
+
+<br><a href="https://media.digitalarkivet.no/view/41978/109">Patent nr. 1404, Bjarne Skram</a>
+<br><span class="dempet">Skannet på Digitalarkivet. Lest på skannet side av Skipperen 14.12.2026. Parallell til hovedrulle nr. 5 (S1281).</span>
+<br><span class="etikett">Brukt hos: <a href="personer/I161.html">Bjarne Skram</a></span></td>
+<td>sjømannsrulle</td><td>primær</td></tr><tr id="S1291"><td>S1291</td><td><strong>Halden mønstringskontor, Rulle 1819, ført til ca. 1860</strong>
+
+<br><a href="https://media.digitalarkivet.no/view/41964/117">Rode 33, bokstav aa, s. 114, matros Lars Carlsen</a>
+<br><span class="dempet">Lest på skannet side av Skipperen 14.12.2026. Fører skipper og datoer, men ikke navn på skute eller reisemål. Gir fødselsdato, sogn, orlogstjeneste og antall barn.</span>
+<br><span class="etikett">Brukt hos: <a href="personer/I1185.html">Lars Carlsen</a></span></td>
 <td>sjømannsrulle</td><td>primær</td></tr><tr id="S1111"><td>S1111</td><td><strong>Halden mønstringskontor, annotasjonsrulle nr. 1, 1860-1868</strong>
 
 
@@ -882,7 +1265,17 @@ yrker, bosteder og andre hendelser) etter kildestatus.</p>
 
 
 <br><span class="etikett">Brukt hos: <a href="personer/I41.html">Johan Petter Stenmark</a></span></td>
-<td>sjømannsrulle</td><td>primær</td></tr><tr id="S1121"><td>S1121</td><td><strong>Halden byfogd, skifteforhandlingsprotokoll nr. 1b, 1826-1835</strong>
+<td>sjømannsrulle</td><td>primær</td></tr><tr id="S1304"><td>S1304</td><td><strong>Tønsberg innrulleringskontor, Hovedruller Rekke I nr. 1, patent nr. 1-1428, 1860-1861</strong>
+
+<br><a href="https://media.digitalarkivet.no/view/42135/105">Blad 70, patent nr. 138, matros Christian Jacobsen fra Hudø på Tjøme, reiser 1861-1868</a>
+<br><span class="dempet">Lest på skannet side av Skipperen 15.12.2026. Fornavnsregister foran (s. 2-34). Tallene i registeret er bladnumre, ikke patentnumre. Fører skipper, skip, kommerselester, avreisested, reisemål, avmønstring og fartstid i måneder og dager.</span>
+</td>
+<td>sjømannsrulle</td><td>primær</td></tr><tr id="S1343"><td>S1343</td><td><strong>Sølvskatten 1816, bind 9, Smålenenes amt, Idd og Marker fogderi</strong>
+<br><span class="dempet">Digitalarkivet</span>
+
+
+<br><span class="etikett">Brukt hos: <a href="personer/I500601.html">Iver Olsen</a></span></td>
+<td>skatteliste</td><td>primær</td></tr><tr id="S1121"><td>S1121</td><td><strong>Halden byfogd, skifteforhandlingsprotokoll nr. 1b, 1826-1835</strong>
 <br><span class="dempet">Digitalarkivet</span>
 <br><a href="https://www.digitalarkivet.no/source/23884">https://www.digitalarkivet.no/source/23884</a>
 
@@ -892,11 +1285,21 @@ yrker, bosteder og andre hendelser) etter kildestatus.</p>
 <br><a href="https://www.digitalarkivet.no/source/34129">https://www.digitalarkivet.no/source/34129</a>
 
 <br><span class="etikett">Brukt hos: <a href="personer/I50.html">Marie Ulrica Stenmark</a>, <a href="personer/I1120.html">Martin Jensen</a></span></td>
+<td>skifte</td><td>primær</td></tr><tr id="S1336"><td>S1336</td><td><strong>Idd og Marker sorenskriveri, skifteforhandlingsprotokoll nr. 3, 1863-1881</strong>
+<br><span class="dempet">Digitalarkivet</span>
+<br><a href="https://www.digitalarkivet.no/source/34124">https://www.digitalarkivet.no/source/34124</a>
+
+<br><span class="etikett">Brukt hos: <a href="personer/I500588.html">Berte Olsdatter</a>, <a href="personer/I607.html">Jakob Larsen</a></span></td>
 <td>skifte</td><td>primær</td></tr><tr id="S1122"><td>S1122</td><td><strong>Idd og Marker sorenskriveri, skifteregistreringsprotokoll for Idd nr. 1, 1833-1885</strong>
 <br><span class="dempet">Digitalarkivet</span>
 <br><a href="https://www.digitalarkivet.no/source/34121">https://www.digitalarkivet.no/source/34121</a>
 
-<br><span class="etikett">Brukt hos: <a href="personer/I48.html">Andreetta</a>, <a href="personer/I49.html">Anne Stina Stenmark</a>, <a href="personer/I22.html">Johan Henrik Stenmark</a>, <a href="personer/I52.html">Julie Johannesdatter</a>, <a href="personer/I51.html">Lisa Grehte Stenmark</a>, <a href="personer/I50.html">Marie Ulrica Stenmark</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I48.html">Andreetta</a>, <a href="personer/I500595.html">Anne Olsdatter</a>, <a href="personer/I49.html">Anne Stina Stenmark</a>, <a href="personer/I500588.html">Berte Olsdatter</a>, <a href="personer/I500594.html">Helene Olsdatter</a>, <a href="personer/I500587.html">Inger Johnsdatter</a>, <a href="personer/I22.html">Johan Henrik Stenmark</a>, <a href="personer/I52.html">Julie Johannesdatter</a>, <a href="personer/I51.html">Lisa Grehte Stenmark</a>, <a href="personer/I50.html">Marie Ulrica Stenmark</a>, <a href="personer/I500586.html">Ole Iversen</a></span></td>
+<td>skifte</td><td>primær</td></tr><tr id="S1337"><td>S1337</td><td><strong>Idd og Marker sorenskriveri, skifteutlodningsprotokoll nr. 2, 1854-1874</strong>
+<br><span class="dempet">Digitalarkivet</span>
+<br><a href="https://www.digitalarkivet.no/source/184047">https://www.digitalarkivet.no/source/184047</a>
+
+<br><span class="etikett">Brukt hos: <a href="personer/I500595.html">Anne Olsdatter</a>, <a href="personer/I500588.html">Berte Olsdatter</a>, <a href="personer/I500597.html">Elen Olsdatter</a>, <a href="personer/I500599.html">Hans Olsen</a>, <a href="personer/I500594.html">Helene Olsdatter</a>, <a href="personer/I500592.html">Ida Olava Jakobsdatter</a>, <a href="personer/I500587.html">Inger Johnsdatter</a>, <a href="personer/I607.html">Jakob Larsen</a>, <a href="personer/I500598.html">Jens Jacob Olsen</a>, <a href="personer/I500596.html">Marthe Olsdatter</a>, <a href="personer/I500600.html">Olava Olsdatter</a>, <a href="personer/I500586.html">Ole Iversen</a></span></td>
 <td>skifte</td><td>primær</td></tr><tr id="S1124"><td>S1124</td><td><strong>Skiftedokument Sk. 52/1882, Christiania (enkemann gartner Stenmark etter hustru Regine)</strong>
 
 
@@ -906,7 +1309,7 @@ yrker, bosteder og andre hendelser) etter kildestatus.</p>
 <br><span class="dempet">Digitalarkivet</span>
 
 
-<br><span class="etikett">Brukt hos: <a href="personer/I492.html">Hans Jakobsen</a>, <a href="personer/I493.html">Lovise Lindquist</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I1002.html">Alma Nilsen</a>, <a href="personer/I492.html">Hans Jakobsen</a>, <a href="personer/I493.html">Lovise Lindquist</a></span></td>
 <td>statistikk</td><td>primær</td></tr><tr id="S1097"><td>S1097</td><td><strong>Den fredrikshaldske slekt Stang: med opplysninger om dens kognatiske descendens</strong>
 <br><span class="dempet">Thomas Stang og Ulrich Stang</span>
 <br><a href="https://www.nb.no/items/URN:NBN:no-nb_digibok_2016060848176">URN:NBN:no-nb_digibok_2016060848176 (nb.no)</a>
@@ -937,6 +1340,11 @@ yrker, bosteder og andre hendelser) etter kildestatus.</p>
 <br><a href="https://www.nb.no/items/URN:NBN:no-nb_digibok_2012101907001">URN:NBN:no-nb_digibok_2012101907001 (nb.no)</a>
 <br><span class="dempet">URN:NBN:no-nb_digibok_2012101907001. Lest på skannet side i nb.no i desember 2026. Boka er vernet; utsnittene vises bare i det private bygget.</span>
 <br><span class="etikett">Brukt hos: <a href="personer/I454.html">Mons Guttormsen</a></span></td>
+<td>bok</td><td>sekundær</td></tr><tr id="S1254"><td>S1254</td><td><strong>Grenseland i ufredsår: Halden og distriktet under den andre verdenskrigen 1939-45</strong>
+
+<br><a href="https://www.nb.no/items/508ea0d5a3da4116c9216f3242947f19">https://www.nb.no/items/508ea0d5a3da4116c9216f3242947f19</a>
+<br><span class="dempet">Lest sidene 96, 179 og 181 i Nasjonalbiblioteket 14.12.2026.</span>
+<br><span class="etikett">Brukt hos: <a href="personer/I6.html">Kjell Albert Stenmark</a></span></td>
 <td>bok</td><td>sekundær</td></tr><tr id="S1095"><td>S1095</td><td><strong>Haldens arbeideres handelsforening 1887-1937</strong>
 <br><span class="dempet">Haldens arbeideres handelsforening</span>
 <br><a href="https://www.nb.no/items/URN:NBN:no-nb_digibok_2016053048153">URN:NBN:no-nb_digibok_2016053048153 (nb.no)</a>
@@ -962,11 +1370,21 @@ yrker, bosteder og andre hendelser) etter kildestatus.</p>
 <br><a href="https://www.nb.no/items/b62ed1c56907278790df3ca540ed0baa">Nasjonalbiblioteket. Lesing på skjerm fra norske IP-adresser etter Bokhylla-avtalen</a>
 
 </td>
+<td>bok</td><td>sekundær</td></tr><tr id="S1255"><td>S1255</td><td><strong>Milorg i Sarpsborg-distriktet</strong>
+
+<br><a href="https://www.nb.no/items/e174b8f280cf585267cb349030463a4e">https://www.nb.no/items/e174b8f280cf585267cb349030463a4e</a>
+<br><span class="dempet">Lest side 128 i Nasjonalbiblioteket 14.12.2026.</span>
+<br><span class="etikett">Brukt hos: <a href="personer/I1160.html">Daniel Stenmark</a></span></td>
 <td>bok</td><td>sekundær</td></tr><tr id="S1103"><td>S1103</td><td><strong>Nordfjord fraa gamle dagar til no, del 2: Selje og Vågsøy</strong>
 <br><span class="dempet">Jacob Aaland og Edvard Os</span>
 <br><a href="https://www.nb.no/items/URN:NBN:no-nb_digibok_2012032024022">URN:NBN:no-nb_digibok_2012032024022 (nb.no)</a>
 <br><span class="dempet">URN:NBN:no-nb_digibok_2012032024022. Lest på skannet side i nb.no i desember 2026. Boka er vernet; utsnittene vises bare i det private bygget.</span>
 </td>
+<td>bok</td><td>sekundær</td></tr><tr id="S1271"><td>S1271</td><td><strong>Nådeløse nordmenn. [3]: Gestapo 1940-1945</strong>
+
+<br><a href="https://www.nb.no/items/a2aa6f177126c2dc6c48a2f8c0fdd695">Truls Otto Stenmark, s. 547 og 581</a>
+
+<br><span class="etikett">Brukt hos: <a href="personer/I500549.html">Truls Otto Stenmark</a></span></td>
 <td>bok</td><td>sekundær</td></tr><tr id="S6"><td>S6</td><td><strong>Saugbrugsforeningen gjennem 75 år</strong>
 <br><span class="dempet">H. P. Norløff</span>
 
@@ -1001,12 +1419,17 @@ yrker, bosteder og andre hendelser) etter kildestatus.</p>
 <br><span class="dempet">Eyvind Lillevold</span>
 <br><a href="https://www.nb.no/items/URN:NBN:no-nb_digibok_2026070148011">URN:NBN:no-nb_digibok_2026070148011 (nb.no)</a>
 <br><span class="dempet">URN:NBN:no-nb_digibok_2026070148011. Lest på skannet side i nb.no i desember 2026. Boka er vernet; utsnittene vises bare i det private bygget.</span>
-<br><span class="etikett">Brukt hos: <a href="personer/I122.html">Andrea Johannesdatter Liukoinen</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I122.html">Andrea Johannesdatter Liukoinen</a>, <a href="personer/I500514.html">Gustava Johannesdatter Liukoinen</a></span></td>
 <td>bok</td><td>sekundær</td></tr><tr id="S11"><td>S11</td><td><strong>Våre Falne 1939 - 1945</strong>
 
 <br><a href="http://no.wikipedia.org/wiki/V%C3%A5re_falne">http://no.wikipedia.org/wiki/V%C3%A5re_falne</a>
 
 <br><span class="etikett">Brukt hos: <a href="personer/I87.html">Karl Aage Stenmark</a></span></td>
+<td>bok</td><td>sekundær</td></tr><tr id="S1274"><td>S1274</td><td><strong>«Halden arbeidersamfund gjennom 100 år 1868-1968» (1968)</strong>
+
+<br><a href="https://urn.nb.no/URN:NBN:no-nb_digibok_2016040508082">Nasjonalbiblioteket. Lista over verter står på s. 118.</a>
+
+<br><span class="etikett">Brukt hos: <a href="personer/I150.html">Petter August Fredriksen</a></span></td>
 <td>bok</td><td>sekundær</td></tr><tr id="S8"><td>S8</td><td><strong>Brev fra Carsten Lund Stenmark, Moss, til Kjell Stenmark, Halden</strong>
 
 
@@ -1051,7 +1474,7 @@ yrker, bosteder og andre hendelser) etter kildestatus.</p>
 
 
 
-<br><span class="etikett">Brukt hos: <a href="personer/I8.html">Erling Adolf Olsen</a>, <a href="personer/I47.html">Esther Sofie Henriksen</a>, <a href="personer/I26.html">Hilda Kaspara Jacobsen</a>, <a href="personer/I519.html">Ingerid Mathiassen</a>, <a href="personer/I6.html">Kjell Albert Stenmark</a>, <a href="personer/I513.html">Lucy (Vesla) Mathiassen</a>, <a href="personer/I16.html">Oskar Andreas Otto Stenmark</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I8.html">Erling Adolf Olsen</a>, <a href="personer/I47.html">Esther Sofie Henriksen</a>, <a href="personer/I26.html">Hilda Kaspara Jacobsen</a>, <a href="personer/I519.html">Ingerid Mathiassen</a>, <a href="personer/I6.html">Kjell Albert Stenmark</a>, <a href="personer/I513.html">Lucy (Vesla) Mathiassen</a>, <a href="personer/I500548.html">Marvel Signora Andersen</a>, <a href="personer/I16.html">Oskar Andreas Otto Stenmark</a></span></td>
 <td>muntlig</td><td>sekundær</td></tr><tr id="S25"><td>S25</td><td><strong>Muntlig, slektning</strong>
 
 
@@ -1062,11 +1485,36 @@ yrker, bosteder og andre hendelser) etter kildestatus.</p>
 
 
 <br><span class="etikett">Brukt hos: <a href="personer/I41.html">Johan Petter Stenmark</a></span></td>
-<td>museumsdatabase</td><td>sekundær</td></tr><tr id="S1020"><td>S1020</td><td><strong>Innflyttede svensker til Østfold 1812-1920, Digitalarkivet</strong>
+<td>museumsdatabase</td><td>sekundær</td></tr><tr id="S1286"><td>S1286</td><td><strong>DS «Fredrikshald 1» (1890), Wikipedia og Norsk Fartøyvern</strong>
+
+<br><a href="https://no.wikipedia.org/wiki/DS_%C2%ABFredrikshald_1%C2%BB_(1890)">Skipets historie</a><br><a href="https://norsk-fartoyvern.no/fartoy/fredrikshald-i-2/">Vernet fartøy i Halden</a>
+<br><span class="dempet">Lest av Skipperen 14.12.2026. Begge sier at skipet finnes og hører hjemme i Halden.</span>
+</td>
+<td>nettside</td><td>sekundær</td></tr><tr id="S1263"><td>S1263</td><td><strong>Wikipedia (tysk), «Polymnia (Schiff)»</strong>
+
+<br><a href="https://de.wikipedia.org/wiki/Polymnia_(Schiff)">Artikkelen</a><br><a href="https://commons.wikimedia.org/wiki/File:Polymnia_SLSA_PRG-1373-50-50.jpeg">Fotografiet, State Library of South Australia PRG 1373/50/50</a>
+<br><span class="dempet">Lest av Skipperen 14.12.2026. Firemaster bygget 1886 av Blohm &amp; Voss i Hamburg, byggenummer 43, sjøsatt 16.1.1886 og levert 10.3.1886 til B. Wencke Söhne i Hamburg. 2129 brt, 88,57 x 13,10 x 7,24 m. Rigget om fra fullskip til bark i 1896. Førere V. Diedrichsen, G. Schmidt, M. Ipland, A. Molzen og Al</span>
+</td>
+<td>nettside</td><td>sekundær</td></tr><tr id="S1268"><td>S1268</td><td><strong>Wikipedia, «FF «Michael Sars» (1900)»</strong>
+
+<br><a href="https://no.wikipedia.org/wiki/FF_%C2%ABMichael_Sars%C2%BB_(1900)">Artikkelen</a>
+<br><span class="dempet">Lest av Skipperen 14.12.2026. Norges første spesialbygde forskningsfartøy, levert i juli 1900. 38 m langt, 226 tonn, 300 hk. Første tokt gikk til Island, Bjørnøya og Jan Mayen, og Fridtjof Nansen var med. Johan Hjort var initiativtaker. Senket i april 1940 og hevet igjen.</span>
+</td>
+<td>nettside</td><td>sekundær</td></tr><tr id="S1290"><td>S1290</td><td><strong>Arne Tandberg, Fredrikshaldsskuter (Norsk Skipsfartshistorisk Selskap, skipet.no)</strong>
+
+<br><a href="https://www.skipet.no/motestedet/sjofartsbyer/halden/fredrikshaldsskuter/fredrikshaldsskuter_A_D.doc">Del 1, A-D: «Amy» nr. 25, «Carola» nr. 67, «Celeritas» nr. 71</a><br><a href="https://www.skipet.no/motestedet/sjofartsbyer/halden/fredrikshaldsskuter/fredrikshaldsskuter_E_H.doc">Del 2, E-H: «Gustav» nr. 195</a><br><a href="https://www.skipet.no/motestedet/sjofartsbyer/halden/fredrikshaldsskuter/fredrikshaldsskuter_O_S.doc">Del 4, O-S: «Olaf» nr. 336, «Olga» nr. 340</a>
+<br><span class="dempet">Alfabetisk liste over skuter fra Fredrikshald, med byggested, mål, eiere og skjebne. Word-filer. Lest av Skipperen 14.12.2026.</span>
+</td>
+<td>register</td><td>sekundær</td></tr><tr id="S1020"><td>S1020</td><td><strong>Innflyttede svensker til Østfold 1812-1920, Digitalarkivet</strong>
 
 <br><a href="https://www.digitalarkivet.no/view/6/pc00000000824396">Olivia Mathilde, f. 25/07 1867, døpt Håby (Bohuslän), til Idd 1878, Sanderøhaugen. År 1878 s. 413 nr. 3</a>
 
-<br><span class="etikett">Brukt hos: <a href="personer/I1040.html">Andreas Johannesson</a>, <a href="personer/I1042.html">Carl Anton</a>, <a href="personer/I1041.html">Caroline Niklasdotter</a>, <a href="personer/I1010.html">Olivia Mathilde Andreasdatter</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I1040.html">Andreas Johannesson</a>, <a href="personer/I1042.html">Carl Anton</a>, <a href="personer/I1041.html">Caroline Niklasdotter</a>, <a href="personer/I154.html">Ole Pettersen</a>, <a href="personer/I1010.html">Olivia Mathilde Andreasdatter</a></span></td>
+<td>register</td><td>sekundær</td></tr><tr id="S1294"><td>S1294</td><td><strong>Lloyd&#x27;s Register Heritage Centre, skuta «Ormelie» (Vessel ID 9300)</strong>
+
+<br><a href="https://heritage.lrfoundation.org.uk/collections/vessel/58031">Verft Barclay Curle &amp; Co, Glasgow 1847. Fem besiktelser 1847-1857 er skannet</a>
+<br><span class="dempet">Registersiden er lest av Skipperen 14.12.2026. Selve besiktelsene er håndskrevne og ikke lest.</span>
+</td>
 <td>register</td><td>sekundær</td></tr><tr id="S1247"><td>S1247</td><td><strong>Norsk Maritimt Museum, Seilskipsregister (Petter Malmsteins seilskuteregister), «AMAZONE», bark 1858</strong>
 
 
@@ -1184,9 +1632,9 @@ yrker, bosteder og andre hendelser) etter kildestatus.</p>
 </td>
 <td>register</td><td>sekundær</td></tr><tr id="S1021"><td>S1021</td><td><strong>Register til Landssvikarkivet for Halden politikammer 1945-1960, Digitalarkivet</strong>
 
-<br><a href="https://www.digitalarkivet.no/view/487/pc00000004754251">Esther Olsen, f. 1897-07-30, lnr. 1136/45</a>
+<br><a href="https://www.digitalarkivet.no/view/487/pc00000004753537">Marvel Signora Thorsen, f. 1905-05-28, lnr. 207/45</a><br><a href="https://www.digitalarkivet.no/view/487/pc00000004754251">Esther Olsen, f. 1897-07-30, lnr. 1136/45</a>
 <br><span class="dempet">Registeret viser bare at det ble opprettet en sak. Saksmappa er ikke sett.</span>
-<br><span class="etikett">Brukt hos: <a href="personer/I47.html">Esther Sofie Henriksen</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I47.html">Esther Sofie Henriksen</a>, <a href="personer/I500548.html">Marvel Signora Andersen</a></span></td>
 <td>register</td><td>sekundær</td></tr><tr id="S1180"><td>S1180</td><td><strong>Sandefjords Historie (sandefjordshistorie.no), skip «PETER ANKER» (HFBD), etter Haakon Hansen og Johan Knap, «Seilskip i Sandar og Sandefjord»</strong>
 
 
@@ -1196,6 +1644,11 @@ yrker, bosteder og andre hendelser) etter kildestatus.</p>
 
 
 
+</td>
+<td>register</td><td>sekundær</td></tr><tr id="S1285"><td>S1285</td><td><strong>Skipshistorie.net, Fredrikshalds Dampskibsselskab</strong>
+
+<br><a href="https://skipshistorie.net/halden/hal700fredrikshaldds/tekster/hal70018900100000-fredrikshald">«Fredrikshald 1», bygget 1890</a><br><a href="https://skipshistorie.net/halden/hal700fredrikshaldds/tekster/hal70018940100000-fredrikshald">«Fredrikshald 2», bygget 1894</a><br><a href="https://skipshistorie.net/halden/hal700fredrikshaldds/tekster/hal70019000100000-fredrikshald-3">«Fredrikshald 3», bygget 1900</a><br><a href="https://skipshistorie.net/halden/hal700fredrikshaldds/tekster/hal70000000000001-historie">Rederiets historie, av Arne Ingar Tandberg, «Skipet» nr. 1-1992</a><br><a href="https://skipshistorie.net/halden/hal697-wiel-amundsen/tekster/hal69719050200000-drufar">«Drufar», bygget 1905, rederiet Wiel &amp; Amundsen</a>
+<br><span class="dempet">Lest av Skipperen 14.12.2026. Rederihistorien forteller at båtene gikk med gods om natta mellom Fredrikshald, Moss og Kristiania.</span>
 </td>
 <td>register</td><td>sekundær</td></tr><tr id="S1170"><td>S1170</td><td><strong>Sweden, Baptisms, 1611-1920 (FamilySearch-indeks)</strong>
 <br><span class="dempet">FamilySearch</span>
@@ -1207,6 +1660,11 @@ yrker, bosteder og andre hendelser) etter kildestatus.</p>
 
 <br><span class="dempet">Indeks over husförhörslängder. Brukt der skannet side ikke er lest.</span>
 <br><span class="etikett">Brukt hos: <a href="personer/I1220.html">Henrik Jönsson</a></span></td>
+<td>register</td><td>sekundær</td></tr><tr id="S1267"><td>S1267</td><td><strong>«STORESAND» (1893), tidligere «LOTA», Seilskipsregister (Malmstein-registeret)</strong>
+
+<br><a href="https://kulturnav.org/a9531ac9-5458-4cff-a243-bbc6d5b3a37e">Oppføringen i KulturNav</a>
+<br><span class="dempet">Lest av Skipperen 14.12.2026. Bark, ex britisk «Lota», bygget 1893 i Port Glasgow av Russell &amp; Co., byggenummer 321. 1643 brt, 1529 netto, 245,4 x 37,3 x 22,6 fot. Kristiansand 1909-15, S. O. Stray &amp; Co. Senket 4.9.1915 i Nord-Atlanteren av tysk ubåt, på vei fra Iquique til Liverpool med salpeter.</span>
+</td>
 <td>register</td><td>sekundær</td></tr><tr id="S500008"><td>S500008</td><td><strong>Agnar og Berit`s slekt Web Site</strong>
 <br><span class="dempet">Agnar Lund</span>
 
@@ -1246,7 +1704,7 @@ yrker, bosteder og andre hendelser) etter kildestatus.</p>
 <br><span class="dempet">Göran Andersson</span>
 
 
-<br><span class="etikett">Brukt hos: <a href="personer/I500202.html">I500202</a>, <a href="personer/I500203.html">I500203</a>, <a href="personer/I500204.html">Dorotea Torstensdotter Falk</a>, <a href="personer/I500201.html">Nils Larsson Falk</a>, <a href="personer/I40.html">Torsten Falk</a></span></td>
+<br><span class="etikett">Brukt hos: <a href="personer/I500203.html">I500203</a>, <a href="personer/I500202.html">I500202</a>, <a href="personer/I500204.html">Dorotea Torstensdotter Falk</a>, <a href="personer/I500201.html">Nils Larsson Falk</a>, <a href="personer/I40.html">Torsten Falk</a></span></td>
 <td>slektstre</td><td>sekundær</td></tr><tr id="S500012"><td>S500012</td><td><strong>Harelund Web Site</strong>
 <br><span class="dempet">Bjørn Harelund</span>
 
@@ -1309,7 +1767,7 @@ yrker, bosteder og andre hendelser) etter kildestatus.</p>
 <br><span class="etikett">Brukt hos: <a href="personer/I21.html">Albert Einar Stenmark</a></span></td>
 <td>tidsskrift</td><td>sekundær</td></tr></tbody></table>
 </main>
-<footer class="bunn"><div>Bygget 12.12.2026 fra tekstfilene i repoet «slekt».
+<footer class="bunn"><div>Bygget 23.12.2026 fra tekstfilene i repoet «slekt».
 Levende personer og personer født etter 1926 er ikke med.</div></footer>
 </body>
 </html>

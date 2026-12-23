@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>«Carola» | Slekta</title>
+<link rel="stylesheet" href="../stil.css">
+<script>document.documentElement.classList.add("js")</script>
+
+<script src="../lysbilde.js" defer></script>
+</head>
+<body class="">
+<header class="topp"><div class="topp-indre">
+<a class="merke" href="../index.html">Slekta</a>
+<button type="button" class="meny-knapp" aria-expanded="false" aria-controls="hovedmeny">Meny</button>
+<div class="menyer" id="hovedmeny">
+<nav class="meny" aria-label="Hovedmeny"><a href="../index.html">Fortellinger</a><a href="../vifte.html">Vifta</a><a href="../tre.html">Treet</a><a href="../kart.html">Kartet</a><a href="../flukt.html">Flukten</a><a href="../personer/index.html">Personer</a><a href="../skuter/index.html" aria-current="page">Skutene</a><a href="../steder/index.html">Stedene</a><a href="../bilder.html">Bilder</a><a href="../tall.html">I tall</a></nav>
+<details class="arbeidsbord"><summary>Arbeidsbord</summary>
+<nav class="arbeid-lenker" aria-label="Arbeidsbord"><a href="../kilder.html">Kilder</a><a href="../spor.html">Spor</a><a href="../logg.html">Logg</a></nav></details>
+
+</div>
+</div></header>
+<script>
+(function () {
+  var k = document.querySelector(".meny-knapp"), t = document.querySelector(".topp");
+  var d = document.querySelector(".arbeidsbord");
+  k.addEventListener("click", function () {
+    var apen = t.classList.toggle("apen");
+    k.setAttribute("aria-expanded", String(apen));
+    k.textContent = apen ? "Lukk" : "Meny";
+    if (apen) d.open = true;
+  });
+  document.addEventListener("click", function (e) { if (d.open && !d.contains(e.target) && !matchMedia("(max-width: 760px)").matches) d.open = false; });
+})();
+</script>
+<main>
+<p class="smal"><a href="index.html">Alle skutene</a></p><article class="skuteside"><div class="skuteside-hode"><span class="skutemerke stor tegning" title="Tegning av en bark, ikke et bilde av akkurat denne skuta: tre master, råseil på de to forreste og gaffelseil på den akterste"><svg class="rigg" viewBox="0 0 80 52" aria-hidden="true"><path class="skrog" d="M7 40 L73 37 L67 48 L13 48 Z"/><line class="mast" x1="71" y1="38" x2="79" y2="33"/><polygon class="seil" points="59.0,14.0 78.5,33.5 61.0,36"/><line class="mast" x1="58" y1="9" x2="58" y2="40"/><polygon class="seil" points="48.5,34.0 67.5,34.0 66.5,27.2 49.5,27.2"/><polygon class="seil" points="50.3,26.0 65.7,26.0 64.7,19.2 51.3,19.2"/><polygon class="seil" points="52.1,18.0 63.9,18.0 62.9,11.2 53.1,11.2"/><line class="mast" x1="43" y1="6" x2="43" y2="40"/><polygon class="seil" points="33.5,34.0 52.5,34.0 51.5,26.2 34.5,26.2"/><polygon class="seil" points="35.3,25.0 50.7,25.0 49.7,17.2 36.3,17.2"/><polygon class="seil" points="37.1,16.0 48.9,16.0 47.9,8.2 38.1,8.2"/><line class="mast" x1="28" y1="13" x2="28" y2="40"/><polygon class="seil" points="27.4,17.0 17.0,13.0 15.0,35.0 27.4,35.0"/></svg><span class="merke-tekst">bark</span></span><div><h1>«Carola»</h1><p class="skute-type">Bark av tre, bygget 1861 i Rostock. <span class="dempet">En bark har tre master, råseil på de to forreste og gaffelseil på den akterste.</span></p><p><span class="etikett">Drektighet</span> 315 brutto registertonn, 291 netto registertonn</p><p><span class="etikett">Hjemsted</span> Fredrikshald</p><p><span class="etikett">Rederi</span> E. J. og E. G. Carlmark fra 1882, A/S Carola (A. Carlmark) fra 1890</p><p><span class="etikett">Mål</span> 111,7 x 27,2 x 15,5 fot</p><p><span class="etikett">Skjebne</span> Solgt til Fredrikstad i 1893. Grunnstøtte ved Port Talbot i Wales 10. april 1896 på vei dit med gruvetømmer. Hun kom flott, men ble kondemnert, altså dømt til ikke å seile mer.</p><details class="reise-kilder"><summary>Notat</summary><p>Levert som fullriggeren «Fides» til J. B. Mann i Rostock. Solgt til Carlmark i 1882, omdøpt og rigget ned til bark. Journalen har 305,11 tonn og skipper P. M. Carlmark. Sevrin Nilsen var styrmann og to ganger skipper om bord 1882-89.</p></details><p class="sam-kilde">Kilde: <a href="../kilder.html#S1290">Arne Tandberg, Fredrikshaldsskuter (Norsk Skipsfartshistorisk Selskap, skipet.no)</a>, A-D nr. 67, <a href="https://www.skipet.no/motestedet/sjofartsbyer/halden/fredrikshaldsskuter/fredrikshaldsskuter_A_D.doc">lenke</a></p></div></div><section class="om-bord"><h2>Om bord <span class="etikett">1 i slekta, fra sjøfartsrullene og mønstringene</span></h2><ul class="om-bord-liste"><li class="om-bord-person"><div><a href="../personer/I1001.html">Sevrin Nilsen</a> <span class="etikett">1843-1910</span></div><ul><li><a href="../personer/I1001.html#reise6">9.5.1882 til 3.6.1882</a> <span class="dempet">Egersund til Fredrikshald</span></li><li><a href="../personer/I1001.html#reise7">15.7.1882 til 26.9.1882</a> <span class="dempet">bark, Fredrikshald til Rochefort</span></li><li><a href="../personer/I1001.html#reise8">10.10.1882 til 6.11.1882</a> <span class="dempet">bark, Fredrikshald til England</span></li><li><a href="../personer/I1001.html#reise9">12.3.1883 til 7.11.1883</a> <span class="dempet">bark, Fredrikshald til England</span></li><li><a href="../personer/I1001.html#reise10">18.3.1884 til 4.7.1884</a> <span class="dempet">bark, Fredrikshald til Nederland</span></li><li><a href="../personer/I1001.html#reise11">8.6.1886 til 24.7.1886</a> <span class="dempet">bark, Fredrikshald til Bo&#x27;ness</span></li><li><a href="../personer/I1001.html#reise12">18.8.1886 til 29.10.1886</a> <span class="dempet">bark, Fredrikshald til Bo&#x27;ness</span></li><li><a href="../personer/I1001.html#reise13">23.11.1886 til 22.1.1887</a> <span class="dempet">bark, Fredrikshald til Antwerpen</span></li><li><a href="../personer/I1001.html#reise14">29.4.1887 til 2.12.1887</a> <span class="dempet">bark, Fredrikshald til Skottland</span></li><li><a href="../personer/I1001.html#reise15">1888 til 30.8.1888</a> <span class="dempet">bark, Malmö til Utlandet</span></li><li><a href="../personer/I1001.html#reise16">22.9.1888 til 2.10.1888</a> <span class="dempet">bark, Fredrikshald til Limerick</span></li><li><a href="../personer/I1001.html#reise17">3.10.1888 til 10.12.1888</a> <span class="dempet">bark, Risør til Limerick</span></li><li><a href="../personer/I1001.html#reise18">13.3.1889 til 11.5.1889</a> <span class="dempet">bark, Fredrikshald til Terneuzen</span></li></ul></li></ul></section></article>
+</main>
+<footer class="bunn"><div>Bygget 23.12.2026 fra tekstfilene i repoet «slekt».
+Levende personer og personer født etter 1926 er ikke med.</div></footer>
+</body>
+</html>

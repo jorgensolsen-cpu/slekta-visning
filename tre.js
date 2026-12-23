@@ -156,16 +156,16 @@
     el("style", {}, svg).textContent =
       ".tre-svg text{font-family:Archivo,system-ui,sans-serif;pointer-events:none}" +
       ".tre-svg .navn{font-family:Newsreader,Georgia,serif;font-size:16px;fill:#2b3d4f;font-weight:500}" +
-      ".tre-svg .aar{font-size:12px;fill:#5b7086}" +
+      ".tre-svg .aar{font-size:13px;fill:#4d6278}" +
       ".tre-svg .boks rect.kort{fill:#fff;stroke:#c3cfda;stroke-width:1}" +
       ".tre-svg .boks{cursor:pointer}" +
       ".tre-svg .boks:hover rect.kort{stroke:#2b3d4f;stroke-width:1.5}" +
       ".tre-svg .boks.fokus rect.kort{fill:#2b3d4f;stroke:#2b3d4f}" +
       ".tre-svg .boks.fokus .navn{fill:#fff}.tre-svg .boks.fokus .aar{fill:#c9d4de}" +
       ".tre-svg .boks.skjult{cursor:default}.tre-svg .boks.skjult rect.kort{fill:#f3f5f7;stroke:#dfe6ec}" +
-      ".tre-svg .boks.skjult .navn{fill:#8a9aab;font-style:italic}" +
+      ".tre-svg .boks.skjult .navn{fill:#5b6f83;font-style:italic}" +
       ".tre-svg .boks.tom{cursor:default}.tre-svg .boks.tom rect.kort{fill:#fff;stroke:#9fb0bf;stroke-dasharray:3 3}" +
-      ".tre-svg .boks.tom .navn{fill:#8a9aab;font-size:13px;font-family:Archivo,system-ui,sans-serif}" +
+      ".tre-svg .boks.tom .navn{fill:#5b6f83;font-size:13px;font-family:Archivo,system-ui,sans-serif}" +
       ".tre-svg path{fill:none;stroke:#9fb0bf;stroke-width:1.5}" +
       ".tre-svg path.svak{stroke-dasharray:3 3}.tre-svg path.mer{stroke:#5b7086;stroke-width:2}" +
       ".tre-svg path.par{stroke:#5b7086;stroke-width:2}";

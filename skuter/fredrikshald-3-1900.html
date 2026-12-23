@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>«Fredrikshald III» | Slekta</title>
+<link rel="stylesheet" href="../stil.css">
+<script>document.documentElement.classList.add("js")</script>
+
+<script src="../lysbilde.js" defer></script>
+</head>
+<body class="">
+<header class="topp"><div class="topp-indre">
+<a class="merke" href="../index.html">Slekta</a>
+<button type="button" class="meny-knapp" aria-expanded="false" aria-controls="hovedmeny">Meny</button>
+<div class="menyer" id="hovedmeny">
+<nav class="meny" aria-label="Hovedmeny"><a href="../index.html">Fortellinger</a><a href="../vifte.html">Vifta</a><a href="../tre.html">Treet</a><a href="../kart.html">Kartet</a><a href="../flukt.html">Flukten</a><a href="../personer/index.html">Personer</a><a href="../skuter/index.html" aria-current="page">Skutene</a><a href="../steder/index.html">Stedene</a><a href="../bilder.html">Bilder</a><a href="../tall.html">I tall</a></nav>
+<details class="arbeidsbord"><summary>Arbeidsbord</summary>
+<nav class="arbeid-lenker" aria-label="Arbeidsbord"><a href="../kilder.html">Kilder</a><a href="../spor.html">Spor</a><a href="../logg.html">Logg</a></nav></details>
+
+</div>
+</div></header>
+<script>
+(function () {
+  var k = document.querySelector(".meny-knapp"), t = document.querySelector(".topp");
+  var d = document.querySelector(".arbeidsbord");
+  k.addEventListener("click", function () {
+    var apen = t.classList.toggle("apen");
+    k.setAttribute("aria-expanded", String(apen));
+    k.textContent = apen ? "Lukk" : "Meny";
+    if (apen) d.open = true;
+  });
+  document.addEventListener("click", function (e) { if (d.open && !d.contains(e.target) && !matchMedia("(max-width: 760px)").matches) d.open = false; });
+})();
+</script>
+<main>
+<p class="smal"><a href="index.html">Alle skutene</a></p><article class="skuteside"><div class="skuteside-hode"><span class="skutemerke stor tegning" title="Tegning av en dampskip, ikke et bilde av akkurat denne skuta: drevet av damp, med skorstein"><svg class="rigg" viewBox="0 0 80 52" aria-hidden="true"><path class="skrog" d="M7 40 L73 37 L67 48 L13 48 Z"/><rect class="seil" x="28" y="31" width="24" height="7"/><polygon class="skrog" points="37,31 43,31 41.5,18 35.5,18"/><line class="mast" x1="60" y1="12" x2="60" y2="38"/><line class="mast" x1="20" y1="14" x2="20" y2="39"/></svg><span class="merke-tekst">dampskip</span></span><div><h1>«Fredrikshald III»</h1><p class="skute-type">Dampskip, bygget 1900 i Fredrikstad. <span class="dempet">En dampskip har drevet av damp, med skorstein.</span></p><p><span class="etikett">Drektighet</span> 98 brutto registertonn, 63 netto registertonn</p><p><span class="etikett">Hjemsted</span> Fredrikshald</p><p><span class="etikett">Rederi</span> Fredrikshalds Dampskibsselskab</p><p><span class="etikett">Fart</span> Nattrute med gods mellom Fredrikshald, Moss og Kristiania</p><p><span class="etikett">Mål</span> 93,1 x 18,9 x 8,3 fot</p><details class="reise-kilder"><summary>Notat</summary><p>Journalen har 60,60 tonn. Skipshistorie.net har et foto via Fredrikstad Museum. Det er ikke lastet ned.</p></details><p class="sam-kilde">Kilde: <a href="../kilder.html#S1285">Skipshistorie.net, Fredrikshalds Dampskibsselskab</a>, <a href="https://skipshistorie.net/halden/hal700fredrikshaldds/tekster/hal70019000100000-fredrikshald-3">lenke</a></p></div></div><section class="om-bord"><h2>Om bord <span class="etikett">1 i slekta, fra sjøfartsrullene og mønstringene</span></h2><ul class="om-bord-liste"><li class="om-bord-person"><div><a href="../personer/I161.html">Bjarne Skram</a> <span class="etikett">1878-1910</span></div><ul><li><a href="../personer/I161.html#reise5">8.8.1903 til 30.11.1903</a> <span class="dempet">dampskip, Fredrikshald til Innenriks og utenriks</span></li></ul></li></ul></section></article>
+</main>
+<footer class="bunn"><div>Bygget 23.12.2026 fra tekstfilene i repoet «slekt».
+Levende personer og personer født etter 1926 er ikke med.</div></footer>
+</body>
+</html>

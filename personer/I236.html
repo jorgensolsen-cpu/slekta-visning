@@ -4,9 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Daniel Larsen Liukoinen | Slekta</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap">
 <link rel="stylesheet" href="../stil.css">
 <script>document.documentElement.classList.add("js")</script>
 
@@ -17,7 +14,7 @@
 <a class="merke" href="../index.html">Slekta</a>
 <button type="button" class="meny-knapp" aria-expanded="false" aria-controls="hovedmeny">Meny</button>
 <div class="menyer" id="hovedmeny">
-<nav class="meny" aria-label="Hovedmeny"><a href="../index.html">Fortellinger</a><a href="../vifte.html">Vifta</a><a href="../tre.html">Treet</a><a href="../kart.html">Kartet</a><a href="../flukt.html">Flukten</a><a href="../personer/index.html">Personer</a><a href="../skuter/index.html">Skutene</a><a href="../bilder.html">Bilder</a><a href="../tall.html">I tall</a></nav>
+<nav class="meny" aria-label="Hovedmeny"><a href="../index.html">Fortellinger</a><a href="../vifte.html">Vifta</a><a href="../tre.html">Treet</a><a href="../kart.html">Kartet</a><a href="../flukt.html">Flukten</a><a href="../personer/index.html">Personer</a><a href="../skuter/index.html">Skutene</a><a href="../steder/index.html">Stedene</a><a href="../bilder.html">Bilder</a><a href="../tall.html">I tall</a></nav>
 <details class="arbeidsbord"><summary>Arbeidsbord</summary>
 <nav class="arbeid-lenker" aria-label="Arbeidsbord"><a href="../kilder.html">Kilder</a><a href="../spor.html">Spor</a><a href="../logg.html">Logg</a></nav></details>
 
@@ -30,6 +27,7 @@
   k.addEventListener("click", function () {
     var apen = t.classList.toggle("apen");
     k.setAttribute("aria-expanded", String(apen));
+    k.textContent = apen ? "Lukk" : "Meny";
     if (apen) d.open = true;
   });
   document.addEventListener("click", function (e) { if (d.open && !d.contains(e.target) && !matchMedia("(max-width: 760px)").matches) d.open = false; });
@@ -38,7 +36,7 @@
 <main>
 <div class="personhode"><p class="slektskap">Olsen-linja</p><h1>Daniel Larsen Liukoinen</h1><p class="livslop">Født 1741</p><p class="person-knapper ikke-trykk"><a href="../tre.html#I236">Vis i treet</a></p></div><nav class="hoppmeny ikke-trykk" aria-label="På denne siden"><a href="#tekst">Kort fortalt</a><a href="#familie">Familie</a><a href="#kildene">Livet i kildene <span>2</span></a></nav><div class="personoppsett"><div id="tekst"><section class="kort-fortalt"><h2>Kort fortalt</h2><p>Daniel Larsen ble født 1741. Sønn av <a href="../personer/I234.html">Lars Pålsen Liukoinen</a> og <a href="../personer/I239.html">Anne Larsdatter Pälläinen</a>.</p><p class="etikett">Satt sammen fra faktaene i «Livet i kildene». Ingen fortelling er skrevet ennå.</p></section></div><aside class="personside-hoyre"><section class="faktaboks familieboks" id="familie"><h2>Familie</h2><ul class="familie"><li><span class="rolle">Far</span><a href="../personer/I234.html">Lars Pålsen Liukoinen</a> <span class="etikett">1713-1773</span></li><li><span class="rolle">Mor</span><a href="../personer/I239.html">Anne Larsdatter Pälläinen</a> <span class="etikett">1713-1770</span></li><li><span class="rolle">Søsken</span><a href="../personer/I235.html">Lars Larsen Liukoinen</a>, <a href="../personer/I192.html">Peder Larsen Liukoinen</a>, <a href="../personer/I238.html">Kari Larsdatter Liukoinen</a>, <a href="../personer/I237.html">Morten Larsen Liukoinen</a></li></ul></section><section class="tidslinje" id="kildene"><div class="tidslinje-hode"><h2>Livet i kildene</h2><span class="etikett">2 ingen kilde</span></div><ul class="fakta"><li id="k0"><span class="tl-aar">1741</span><span class="tl-innhold"><span class="hva"><span class="status ingen" title="Ingen kilde"><span class="skjult-tekst">Ingen kilde</span></span>Født</span>1741<span class="kilde">Ingen kilde ennå</span></span></li><li id="k1"><span class="tl-aar"></span><span class="tl-innhold"><span class="hva"><span class="status ingen" title="Ingen kilde"><span class="skjult-tekst">Ingen kilde</span></span>Død</span><span class="dempet">ukjent</span><span class="kilde">Ingen kilde ennå</span></span></li></ul><p class="forklaring-status etikett"><span><span class="status sjekket"></span>Sjekket</span><span><span class="status sitert"></span>Sitert</span><span><span class="status sekundær"></span>Sekundær</span><span><span class="status ingen"></span>Ingen kilde</span></p><p class="etikett" style="margin-top:22px">ID I236. Fil: data/personer/I236-daniel-larsen-liukoinen.md</p></section></aside></div>
 </main>
-<footer class="bunn"><div>Bygget 12.12.2026 fra tekstfilene i repoet «slekt».
+<footer class="bunn"><div>Bygget 23.12.2026 fra tekstfilene i repoet «slekt».
 Levende personer og personer født etter 1926 er ikke med.</div></footer>
 </body>
 </html>

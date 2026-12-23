@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rakkestad | Slekta</title>
+<link rel="stylesheet" href="../stil.css">
+<script>document.documentElement.classList.add("js")</script>
+
+<script src="../lysbilde.js" defer></script>
+</head>
+<body class="">
+<header class="topp"><div class="topp-indre">
+<a class="merke" href="../index.html">Slekta</a>
+<button type="button" class="meny-knapp" aria-expanded="false" aria-controls="hovedmeny">Meny</button>
+<div class="menyer" id="hovedmeny">
+<nav class="meny" aria-label="Hovedmeny"><a href="../index.html">Fortellinger</a><a href="../vifte.html">Vifta</a><a href="../tre.html">Treet</a><a href="../kart.html">Kartet</a><a href="../flukt.html">Flukten</a><a href="../personer/index.html">Personer</a><a href="../skuter/index.html">Skutene</a><a href="../steder/index.html" aria-current="page">Stedene</a><a href="../bilder.html">Bilder</a><a href="../tall.html">I tall</a></nav>
+<details class="arbeidsbord"><summary>Arbeidsbord</summary>
+<nav class="arbeid-lenker" aria-label="Arbeidsbord"><a href="../kilder.html">Kilder</a><a href="../spor.html">Spor</a><a href="../logg.html">Logg</a></nav></details>
+
+</div>
+</div></header>
+<script>
+(function () {
+  var k = document.querySelector(".meny-knapp"), t = document.querySelector(".topp");
+  var d = document.querySelector(".arbeidsbord");
+  k.addEventListener("click", function () {
+    var apen = t.classList.toggle("apen");
+    k.setAttribute("aria-expanded", String(apen));
+    k.textContent = apen ? "Lukk" : "Meny";
+    if (apen) d.open = true;
+  });
+  document.addEventListener("click", function (e) { if (d.open && !d.contains(e.target) && !matchMedia("(max-width: 760px)").matches) d.open = false; });
+})();
+</script>
+<main>
+<p class="smal"><a href="index.html">Alle stedene</a></p><div class="side-hode"><h1>Rakkestad</h1><p class="ingress">9 i slekta står i kildene her fra 1829 til 1865. Rakkestad ligger i Østfold, Norge. Stedene er samlet etter dagens kommune. Gårder, sogn og gater står slik kildene skriver dem.</p></div><div class="stedsdeler"><section class="stedsdel"><h2>Født her <span class="etikett">4 personer</span></h2><ul class="stedsliste" id="sted-født"><li><span class="sl-aar">1855</span><span class="sl-hvem"><a href="../personer/I500563.html">Ole Anton Olsen</a> <span class="etikett">f. 1855</span><span class="sl-sted">Rakkestad</span></span></li><li><span class="sl-aar">1857</span><span class="sl-hvem"><a href="../personer/I1051.html">Maren Oline Olsdatter</a> <span class="etikett">1857-1934</span><span class="sl-sted">Rakkestad</span></span></li><li><span class="sl-aar">1860</span><span class="sl-hvem"><a href="../personer/I500564.html">Regine Olsdatter</a> <span class="etikett">f. 1860</span><span class="sl-sted">Rakkestad</span></span></li><li><span class="sl-aar">1865</span><span class="sl-hvem"><a href="../personer/I500566.html">Ludvig Olsen</a> <span class="etikett">f. 1865</span><span class="sl-sted">Rakkestad</span></span></li></ul></section><section class="stedsdel"><h2>Døpt her <span class="etikett">4 personer</span></h2><ul class="stedsliste" id="sted-døpt"><li><span class="sl-aar">1829</span><span class="sl-hvem"><a href="../personer/I1061.html">Ole Olsen</a> <span class="etikett">1829-1914</span><span class="sl-sted">Rakkestad</span></span></li><li><span class="sl-aar">1853</span><span class="sl-hvem"><a href="../personer/I1229.html">Anne Maria Olsdatter</a> <span class="etikett">f. 1853</span><span class="sl-sted">Rakkestad</span></span></li><li><span class="sl-aar">1857</span><span class="sl-hvem"><a href="../personer/I1051.html">Maren Oline Olsdatter</a> <span class="etikett">1857-1934</span><span class="sl-sted">Rakkestad kirke</span></span></li><li><span class="sl-aar">1860</span><span class="sl-hvem"><a href="../personer/I500564.html">Regine Olsdatter</a> <span class="etikett">f. 1860</span><span class="sl-sted">Rakkestad kirke</span></span></li></ul></section><section class="stedsdel"><h2>Gift her <span class="etikett">1 par</span></h2><ul class="stedsliste" id="sted-gift"><li><span class="sl-aar">1852</span><span class="sl-hvem"><a href="../personer/I1061.html">Ole Olsen</a> og <a href="../personer/I1062.html">Marie Andersdatter</a><span class="sl-sted">Rakkestad</span></span></li></ul></section><section class="stedsdel"><h2>Bodde her <span class="etikett">2 personer</span></h2><ul class="stedsliste" id="sted-bodde"><li><span class="sl-aar">1857 til 1860</span><span class="sl-hvem"><a href="../personer/I1061.html">Ole Olsen</a> <span class="etikett">1829-1914</span><span class="sl-sted">Gjulem-plassen; Skjøllerud</span></span></li><li><span class="sl-aar">1857 til 1860</span><span class="sl-hvem"><a href="../personer/I1062.html">Marie Andersdatter</a> <span class="etikett">1830-1914</span><span class="sl-sted">Gjulem-plassen; Skjøllerud</span></span></li></ul></section><section class="stedsdel"><h2>Andre hendelser her <span class="etikett">2 personer</span></h2><ul class="stedsliste" id="sted-annet"><li><span class="sl-aar">1852</span><span class="sl-hvem"><a href="../personer/I1230.html">Ole Olsen</a><span class="sl-ekstra">Nevnt</span><span class="sl-sted">Rakkestad</span></span></li><li><span class="sl-aar">1852</span><span class="sl-hvem"><a href="../personer/I1231.html">Anders Larsen</a><span class="sl-ekstra">Nevnt</span><span class="sl-sted">Rakkestad</span></span></li></ul></section></div><section class="stedsformer"><h2>Slik står stedet i kildene</h2><p>Rakkestad <span class="etikett">9</span>, Gjulem-plassen <span class="etikett">2</span>, Rakkestad kirke <span class="etikett">2</span>, Skjøllerud <span class="etikett">2</span></p></section>
+</main>
+<footer class="bunn"><div>Bygget 23.12.2026 fra tekstfilene i repoet «slekt».
+Levende personer og personer født etter 1926 er ikke med.</div></footer>
+</body>
+</html>

@@ -68,27 +68,49 @@
     dlg.showModal();
   });
 
-  // «Vis alle»-knapper for lange gallerier
+  // «Vis alle» og «Vis færre» for lange lister og gallerier
+  function settAlle(liste, alle) {
+    liste.classList.toggle("alle", alle);
+    var k = document.querySelector('button.vis-alle[aria-controls="' + liste.id + '"]');
+    if (!k) return;
+    if (!k.dataset.vis) k.dataset.vis = k.textContent;
+    k.textContent = alle ? "Vis færre" : k.dataset.vis;
+    k.setAttribute("aria-expanded", String(alle));
+  }
+  // Det man trykket på, skal stå stille på skjermen når noe over det foldes sammen
+  function hold(el, gjor) {
+    var for_ = el.getBoundingClientRect().top;
+    gjor();
+    window.scrollBy({ top: el.getBoundingClientRect().top - for_, behavior: "instant" });
+  }
+  document.querySelectorAll("button.vis-alle").forEach(function (k) { k.setAttribute("aria-expanded", "false"); });
   document.addEventListener("click", function (ev) {
     var k = ev.target.closest && ev.target.closest("button.vis-alle");
-    if (!k) return;
-    var g = document.getElementById(k.getAttribute("aria-controls"));
-    if (g) g.classList.add("alle");
-    k.remove();
+    var liste = k && document.getElementById(k.getAttribute("aria-controls"));
+    if (!liste) return;
+    var alle = !liste.classList.contains("alle");
+    if (alle) settAlle(liste, true);
+    else hold(k, function () { settAlle(liste, false); });
   });
 
-  // Nummer i livslinja: åpne «I samtiden» hvis hendelsen ligger bak «Vis alle»
-  document.addEventListener("click", function (ev) {
-    var a = ev.target.closest && ev.target.closest("a.ll-tikk");
-    if (!a) return;
-    var li = document.getElementById(a.getAttribute("href").slice(1));
-    var liste = li && li.closest(".samtidsliste.kort:not(.alle)");
-    if (liste) {
-      liste.classList.add("alle");
-      var k = document.querySelector('button.vis-alle[aria-controls="' + liste.id + '"]');
-      if (k) k.remove();
-    }
-  });
+  // Lange foldede deler får en «Lukk» også nederst, så man slipper å rulle opp igjen
+  document.addEventListener("toggle", function (ev) {
+    var d = ev.target;
+    if (d.tagName !== "DETAILS" || d.classList.contains("arbeidsbord")) return;
+    var k = d.querySelector(":scope > .lukk-nederst");
+    if (!d.open || k || d.offsetHeight < 500) return;
+    k = document.createElement("button");
+    k.type = "button";
+    k.className = "lukk-nederst";
+    k.textContent = "Lukk";
+    k.addEventListener("click", function () {
+      d.open = false;
+      var s = d.querySelector("summary");
+      s.focus({ preventScroll: true });
+      if (s.getBoundingClientRect().top < 0) s.scrollIntoView({ block: "center", behavior: "instant" });
+    });
+    d.appendChild(k);
+  }, true);
 
   // Brytere for samtiden og verden i livslinja. Valget huskes mellom sidene.
   function navnPaa(k) { return k.getAttribute("data-bryter") || "samtid"; }
@@ -110,12 +132,23 @@
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", samtidKnapper);
   else samtidKnapper();
 
-  // Lenke til en sammenfoldet boks (skutekort): fold den ut
-  function aapneMaal() {
-    var id = decodeURIComponent(location.hash.slice(1));
+  // Lenke til noe som er foldet sammen (skutekort, en reise eller hendelse bak «Vis alle»): vis det først
+  function aapneMaal(hash) {
+    var id = decodeURIComponent(hash.slice(1));
     var el = id && document.getElementById(id);
-    if (el && el.tagName === "DETAILS") el.open = true;
+    if (!el) return;
+    if (el.tagName === "DETAILS") el.open = true;
+    var liste = el.closest(".kort:not(.alle)");
+    if (liste && liste.id) {
+      settAlle(liste, true);
+      return el;
+    }
   }
-  window.addEventListener("hashchange", aapneMaal);
-  aapneMaal();
+  document.addEventListener("click", function (ev) {
+    var a = ev.target.closest && ev.target.closest('a[href^="#"]');
+    if (a) aapneMaal(a.getAttribute("href"));
+  });
+  window.addEventListener("hashchange", function () { aapneMaal(location.hash); });
+  var maal = aapneMaal(location.hash);
+  if (maal) maal.scrollIntoView();
 })();

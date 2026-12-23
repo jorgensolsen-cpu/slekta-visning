@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stad | Slekta</title>
+<link rel="stylesheet" href="../stil.css">
+<script>document.documentElement.classList.add("js")</script>
+
+<script src="../lysbilde.js" defer></script>
+</head>
+<body class="">
+<header class="topp"><div class="topp-indre">
+<a class="merke" href="../index.html">Slekta</a>
+<button type="button" class="meny-knapp" aria-expanded="false" aria-controls="hovedmeny">Meny</button>
+<div class="menyer" id="hovedmeny">
+<nav class="meny" aria-label="Hovedmeny"><a href="../index.html">Fortellinger</a><a href="../vifte.html">Vifta</a><a href="../tre.html">Treet</a><a href="../kart.html">Kartet</a><a href="../flukt.html">Flukten</a><a href="../personer/index.html">Personer</a><a href="../skuter/index.html">Skutene</a><a href="../steder/index.html" aria-current="page">Stedene</a><a href="../bilder.html">Bilder</a><a href="../tall.html">I tall</a></nav>
+<details class="arbeidsbord"><summary>Arbeidsbord</summary>
+<nav class="arbeid-lenker" aria-label="Arbeidsbord"><a href="../kilder.html">Kilder</a><a href="../spor.html">Spor</a><a href="../logg.html">Logg</a></nav></details>
+
+</div>
+</div></header>
+<script>
+(function () {
+  var k = document.querySelector(".meny-knapp"), t = document.querySelector(".topp");
+  var d = document.querySelector(".arbeidsbord");
+  k.addEventListener("click", function () {
+    var apen = t.classList.toggle("apen");
+    k.setAttribute("aria-expanded", String(apen));
+    k.textContent = apen ? "Lukk" : "Meny";
+    if (apen) d.open = true;
+  });
+  document.addEventListener("click", function (e) { if (d.open && !d.contains(e.target) && !matchMedia("(max-width: 760px)").matches) d.open = false; });
+})();
+</script>
+<main>
+<p class="smal"><a href="index.html">Alle stedene</a></p><div class="side-hode"><h1>Stad</h1><p class="ingress">4 i slekta står i kildene her fra 1846 til 1871. Stad ligger i Sogn og Fjordane, Norge. Stedene er samlet etter dagens kommune. Gårder, sogn og gater står slik kildene skriver dem.</p></div><div class="stedsdeler"><section class="stedsdel"><h2>Født her <span class="etikett">1 person</span></h2><ul class="stedsliste" id="sted-født"><li><span class="sl-aar">1846</span><span class="sl-hvem"><a href="../personer/I170.html">Ole Andersen Skram</a> <span class="etikett">1846-1922</span><span class="sl-sted">Selje</span></span></li></ul></section><section class="stedsdel"><h2>Døpt her <span class="etikett">1 person</span></h2><ul class="stedsliste" id="sted-døpt"><li><span class="sl-aar">1846</span><span class="sl-hvem"><a href="../personer/I170.html">Ole Andersen Skram</a> <span class="etikett">1846-1922</span><span class="sl-sted">Selje</span></span></li></ul></section><section class="stedsdel"><h2>Gift her <span class="etikett">1 par</span></h2><ul class="stedsliste" id="sted-gift"><li><span class="sl-aar">1871</span><span class="sl-hvem"><a href="../personer/I170.html">Ole Andersen Skram</a> og <a href="../personer/I171.html">Antonette Karoline Beian</a><span class="sl-sted">Selje</span></span></li></ul></section><section class="stedsdel"><h2>Bodde her <span class="etikett">3 personer</span></h2><ul class="stedsliste" id="sted-bodde"><li><span class="sl-aar">1846</span><span class="sl-hvem"><a href="../personer/I1202.html">Anders Arnesen</a><span class="sl-sted">Nedre Skram [?], Selje</span></span></li><li><span class="sl-aar">1846</span><span class="sl-hvem"><a href="../personer/I1203.html">Anna Rasmusdatter</a><span class="sl-sted">Nedre Skram [?], Selje</span></span></li><li><span class="sl-aar">1846</span><span class="sl-hvem"><a href="../personer/I170.html">Ole Andersen Skram</a> <span class="etikett">1846-1922</span><span class="sl-sted">Nedre Skram [?], Selje</span></span></li></ul></section><section class="stedsdel"><h2>Andre hendelser her <span class="etikett">1 person</span></h2><ul class="stedsliste" id="sted-annet"><li><span class="sl-aar">1871</span><span class="sl-hvem"><a href="../personer/I1202.html">Anders Arnesen</a><span class="sl-ekstra">Forlover</span><span class="sl-sted">Selje</span></span></li></ul></section></div><section class="stedsformer"><h2>Slik står stedet i kildene</h2><p>Selje <span class="etikett">4</span>, Nedre Skram [?], Selje <span class="etikett">3</span></p></section>
+</main>
+<footer class="bunn"><div>Bygget 23.12.2026 fra tekstfilene i repoet «slekt».
+Levende personer og personer født etter 1926 er ikke med.</div></footer>
+</body>
+</html>

@@ -4,9 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Slekta</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap">
 <link rel="stylesheet" href="stil.css">
 <script>document.documentElement.classList.add("js")</script>
 
@@ -17,7 +14,7 @@
 <a class="merke" href="index.html">Slekta</a>
 <button type="button" class="meny-knapp" aria-expanded="false" aria-controls="hovedmeny">Meny</button>
 <div class="menyer" id="hovedmeny">
-<nav class="meny" aria-label="Hovedmeny"><a href="index.html" aria-current="page">Fortellinger</a><a href="vifte.html">Vifta</a><a href="tre.html">Treet</a><a href="kart.html">Kartet</a><a href="flukt.html">Flukten</a><a href="personer/index.html">Personer</a><a href="skuter/index.html">Skutene</a><a href="bilder.html">Bilder</a><a href="tall.html">I tall</a></nav>
+<nav class="meny" aria-label="Hovedmeny"><a href="index.html" aria-current="page">Fortellinger</a><a href="vifte.html">Vifta</a><a href="tre.html">Treet</a><a href="kart.html">Kartet</a><a href="flukt.html">Flukten</a><a href="personer/index.html">Personer</a><a href="skuter/index.html">Skutene</a><a href="steder/index.html">Stedene</a><a href="bilder.html">Bilder</a><a href="tall.html">I tall</a></nav>
 <details class="arbeidsbord"><summary>Arbeidsbord</summary>
 <nav class="arbeid-lenker" aria-label="Arbeidsbord"><a href="kilder.html">Kilder</a><a href="spor.html">Spor</a><a href="logg.html">Logg</a></nav></details>
 
@@ -30,6 +27,7 @@
   k.addEventListener("click", function () {
     var apen = t.classList.toggle("apen");
     k.setAttribute("aria-expanded", String(apen));
+    k.textContent = apen ? "Lukk" : "Meny";
     if (apen) d.open = true;
   });
   document.addEventListener("click", function (e) { if (d.open && !d.contains(e.target) && !matchMedia("(max-width: 760px)").matches) d.open = false; });
@@ -43,7 +41,7 @@
 <p class="ingress">Olsen, Mathiassen, Stenmark og Skram. Menneskene bak navnene, med historiene vi kjenner og
 kildene vi har sett. Målet er ikke flest mulig navn, men å vite mer om dem som er med.</p>
 </div>
-<form class="forside-sok" role="search" action="personer/index.html"><label for="sok">Finn en person</label><span class="sokefelt"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg><input id="sok" name="q" type="search" placeholder="Navn eller årstall" autocomplete="off"></span><span class="etikett">608 personer, 206 av dem direkte aner</span></form>
+<form class="forside-sok" role="search" action="personer/index.html"><label for="sok">Finn en person</label><span class="sokefelt"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg><input id="sok" name="q" type="search" placeholder="Navn eller årstall" autocomplete="off"></span><span class="etikett">664 personer, 223 av dem direkte aner</span></form>
 </section>
 
 <section class="forside-del">
@@ -68,23 +66,23 @@ hele gata.</span><span class="kartkort-lenke">Åpne kartet</span></a>
 <span><i style="background:#a7bccd"></i>Sekundær</span><span><i class="ingen"></i>Uten kilde</span></span></div>
 <div class="linjer"><section class="linjekort">
 <p class="linjekort-hode"><span class="linjekort-navn">Olsen</span><span>Farfars linje</span></p>
-<div class="stolpe" role="img" aria-label="Kildestatus for 78 kjente aner: 12 sjekket, 6 sitert, 23 sekundær, 37 uten kilde"><span style="width:15.4%;background:var(--sjekket)" title="Sjekket: 12"></span><span style="width:7.7%;background:var(--sitert)" title="Sitert: 6"></span><span style="width:29.5%;background:var(--sekundaer)" title="Sekundær: 23"></span><span style="width:47.4%;background:var(--ingen)" title="Ingen kilde: 37"></span></div>
-<p class="forklaring">78 kjente aner, 18 med primærkilde.
+<div class="stolpe" role="img" aria-label="Kildestatus for 78 kjente aner: 15 sjekket, 4 sitert, 22 sekundær, 37 uten kilde"><span style="width:19.2%;background:var(--sjekket)" title="Sjekket: 15"></span><span style="width:5.1%;background:var(--sitert)" title="Sitert: 4"></span><span style="width:28.2%;background:var(--sekundaer)" title="Sekundær: 22"></span><span style="width:47.4%;background:var(--ingen)" title="Ingen kilde: 37"></span></div>
+<p class="forklaring">78 kjente aner, 19 med primærkilde.
 3 fortellinger, 4 med bilder.</p>
 </section><section class="linjekort">
 <p class="linjekort-hode"><span class="linjekort-navn">Mathiassen</span><span>Farmors linje</span></p>
-<div class="stolpe" role="img" aria-label="Kildestatus for 32 kjente aner: 16 sjekket, 3 sitert, 6 sekundær, 7 uten kilde"><span style="width:50.0%;background:var(--sjekket)" title="Sjekket: 16"></span><span style="width:9.4%;background:var(--sitert)" title="Sitert: 3"></span><span style="width:18.8%;background:var(--sekundaer)" title="Sekundær: 6"></span><span style="width:21.9%;background:var(--ingen)" title="Ingen kilde: 7"></span></div>
-<p class="forklaring">32 kjente aner, 19 med primærkilde.
+<div class="stolpe" role="img" aria-label="Kildestatus for 37 kjente aner: 22 sjekket, 3 sitert, 6 sekundær, 6 uten kilde"><span style="width:59.5%;background:var(--sjekket)" title="Sjekket: 22"></span><span style="width:8.1%;background:var(--sitert)" title="Sitert: 3"></span><span style="width:16.2%;background:var(--sekundaer)" title="Sekundær: 6"></span><span style="width:16.2%;background:var(--ingen)" title="Ingen kilde: 6"></span></div>
+<p class="forklaring">37 kjente aner, 25 med primærkilde.
 3 fortellinger, 2 med bilder.</p>
 </section><section class="linjekort">
 <p class="linjekort-hode"><span class="linjekort-navn">Stenmark</span><span>Morfars linje</span></p>
-<div class="stolpe" role="img" aria-label="Kildestatus for 57 kjente aner: 15 sjekket, 2 sitert, 0 sekundær, 40 uten kilde"><span style="width:26.3%;background:var(--sjekket)" title="Sjekket: 15"></span><span style="width:3.5%;background:var(--sitert)" title="Sitert: 2"></span><span style="width:70.2%;background:var(--ingen)" title="Ingen kilde: 40"></span></div>
-<p class="forklaring">57 kjente aner, 17 med primærkilde.
+<div class="stolpe" role="img" aria-label="Kildestatus for 66 kjente aner: 27 sjekket, 0 sitert, 0 sekundær, 39 uten kilde"><span style="width:40.9%;background:var(--sjekket)" title="Sjekket: 27"></span><span style="width:59.1%;background:var(--ingen)" title="Ingen kilde: 39"></span></div>
+<p class="forklaring">66 kjente aner, 27 med primærkilde.
 2 fortellinger, 7 med bilder.</p>
 </section><section class="linjekort">
 <p class="linjekort-hode"><span class="linjekort-navn">Skram og Fredriksen</span><span>Mormors linje</span></p>
-<div class="stolpe" role="img" aria-label="Kildestatus for 40 kjente aner: 24 sjekket, 2 sitert, 0 sekundær, 14 uten kilde"><span style="width:60.0%;background:var(--sjekket)" title="Sjekket: 24"></span><span style="width:5.0%;background:var(--sitert)" title="Sitert: 2"></span><span style="width:35.0%;background:var(--ingen)" title="Ingen kilde: 14"></span></div>
-<p class="forklaring">40 kjente aner, 26 med primærkilde.
+<div class="stolpe" role="img" aria-label="Kildestatus for 43 kjente aner: 26 sjekket, 2 sitert, 0 sekundær, 15 uten kilde"><span style="width:60.5%;background:var(--sjekket)" title="Sjekket: 26"></span><span style="width:4.7%;background:var(--sitert)" title="Sitert: 2"></span><span style="width:34.9%;background:var(--ingen)" title="Ingen kilde: 15"></span></div>
+<p class="forklaring">43 kjente aner, 28 med primærkilde.
 2 fortellinger, 7 med bilder.</p>
 </section></div>
 <p class="etikett smal">Stolpene teller aner etter den beste kilden vi har for hver av dem. Sjekket betyr at vi selv
@@ -92,10 +90,10 @@ har sett primærkilden. Sitert betyr at en kirkebok eller telling er oppgitt, me
 trær, brev og bygdebøker. Tallene per fakta står under <a href="kilder.html">Kilder</a>.</p>
 </section>
 
-<p class="etikett forside-logg">Sist i loggen: 11.12.2026. <a href="logg.html">Hele loggen</a> og <a href="spor.html">åpne spor</a>.</p>
+<p class="etikett forside-logg">Sist i loggen: 15.12.2026. <a href="logg.html">Hele loggen</a> og <a href="spor.html">åpne spor</a>.</p>
 
 </main>
-<footer class="bunn"><div>Bygget 12.12.2026 fra tekstfilene i repoet «slekt».
+<footer class="bunn"><div>Bygget 23.12.2026 fra tekstfilene i repoet «slekt».
 Levende personer og personer født etter 1926 er ikke med.</div></footer>
 </body>
 </html>

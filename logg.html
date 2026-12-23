@@ -4,9 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Logg | Slekta</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap">
 <link rel="stylesheet" href="stil.css">
 <script>document.documentElement.classList.add("js")</script>
 
@@ -17,7 +14,7 @@
 <a class="merke" href="index.html">Slekta</a>
 <button type="button" class="meny-knapp" aria-expanded="false" aria-controls="hovedmeny">Meny</button>
 <div class="menyer" id="hovedmeny">
-<nav class="meny" aria-label="Hovedmeny"><a href="index.html">Fortellinger</a><a href="vifte.html">Vifta</a><a href="tre.html">Treet</a><a href="kart.html">Kartet</a><a href="flukt.html">Flukten</a><a href="personer/index.html">Personer</a><a href="skuter/index.html">Skutene</a><a href="bilder.html">Bilder</a><a href="tall.html">I tall</a></nav>
+<nav class="meny" aria-label="Hovedmeny"><a href="index.html">Fortellinger</a><a href="vifte.html">Vifta</a><a href="tre.html">Treet</a><a href="kart.html">Kartet</a><a href="flukt.html">Flukten</a><a href="personer/index.html">Personer</a><a href="skuter/index.html">Skutene</a><a href="steder/index.html">Stedene</a><a href="bilder.html">Bilder</a><a href="tall.html">I tall</a></nav>
 <details class="arbeidsbord" data-aktiv><summary>Arbeidsbord</summary>
 <nav class="arbeid-lenker" aria-label="Arbeidsbord"><a href="kilder.html">Kilder</a><a href="spor.html">Spor</a><a href="logg.html" aria-current="page">Logg</a></nav></details>
 
@@ -30,6 +27,7 @@
   k.addEventListener("click", function () {
     var apen = t.classList.toggle("apen");
     k.setAttribute("aria-expanded", String(apen));
+    k.textContent = apen ? "Lukk" : "Meny";
     if (apen) d.open = true;
   });
   document.addEventListener("click", function (e) { if (d.open && !d.contains(e.target) && !matchMedia("(max-width: 760px)").matches) d.open = false; });
@@ -37,6 +35,11 @@
 </script>
 <main>
 <h1>Logg</h1><div class="smal"><p>Nyeste øverst. Én overskrift per dag, korte punkter om hva som er gjort og hvorfor.</p>
+<h2>2026-12-15</h2>
+<ul>
+<li>Klokkeren: 31 steder som var i bruk, men manglet i <code>data/steder.yaml</code>, er lagt inn med dagens kommune, etter Setterens liste til stedssidene. Solum har fått kommune (Skien, Telemark). Hallingdal og Melbourne står uten kommune.</li>
+<li>Klokkeren: Nøkkelen <code>1845</code> er tatt ut av <code>steder.yaml</code>. Den kom fra Ingeborg Michelsdotter (I629), der GEDCOM-fila har <code>1845</code> som fødested. Verdien står fortsatt i personfila, slik den kom fra GEDCOM, og valider.py viser den som sted som mangler. Trolig et årstall som havnet i feil felt.</li>
+</ul>
 <h2>2026-12-11</h2>
 <ul>
 <li>Klokkeren: Mads (I45) konfirmert 1895 (Glemmen eller Vestre Fredrikstad, må sjekkes i kirkeboka) og faren Hans (I446) seilmaker 1896 og 1901, etter Skipperens lesning av annotasjonsrulla. README og valider.py kjenner nå skuteregisteret <code>data/skuter.yaml</code>.</li>
@@ -140,7 +143,7 @@
 <li>Bildelenkene fra MyHeritage (<code>sites-cf.mhcache.com</code>) i feltet <code>myheritage-bilder</code> er signerte og slutter å virke 16. desember 2026. Se SPOR.md.</li>
 </ul></div>
 </main>
-<footer class="bunn"><div>Bygget 12.12.2026 fra tekstfilene i repoet «slekt».
+<footer class="bunn"><div>Bygget 23.12.2026 fra tekstfilene i repoet «slekt».
 Levende personer og personer født etter 1926 er ikke med.</div></footer>
 </body>
 </html>

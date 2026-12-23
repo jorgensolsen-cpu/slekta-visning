@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stedene | Slekta</title>
+<link rel="stylesheet" href="../stil.css">
+<script>document.documentElement.classList.add("js")</script>
+
+
+</head>
+<body class="">
+<header class="topp"><div class="topp-indre">
+<a class="merke" href="../index.html">Slekta</a>
+<button type="button" class="meny-knapp" aria-expanded="false" aria-controls="hovedmeny">Meny</button>
+<div class="menyer" id="hovedmeny">
+<nav class="meny" aria-label="Hovedmeny"><a href="../index.html">Fortellinger</a><a href="../vifte.html">Vifta</a><a href="../tre.html">Treet</a><a href="../kart.html">Kartet</a><a href="../flukt.html">Flukten</a><a href="../personer/index.html">Personer</a><a href="../skuter/index.html">Skutene</a><a href="../steder/index.html" aria-current="page">Stedene</a><a href="../bilder.html">Bilder</a><a href="../tall.html">I tall</a></nav>
+<details class="arbeidsbord"><summary>Arbeidsbord</summary>
+<nav class="arbeid-lenker" aria-label="Arbeidsbord"><a href="../kilder.html">Kilder</a><a href="../spor.html">Spor</a><a href="../logg.html">Logg</a></nav></details>
+
+</div>
+</div></header>
+<script>
+(function () {
+  var k = document.querySelector(".meny-knapp"), t = document.querySelector(".topp");
+  var d = document.querySelector(".arbeidsbord");
+  k.addEventListener("click", function () {
+    var apen = t.classList.toggle("apen");
+    k.setAttribute("aria-expanded", String(apen));
+    k.textContent = apen ? "Lukk" : "Meny";
+    if (apen) d.open = true;
+  });
+  document.addEventListener("click", function (e) { if (d.open && !d.contains(e.target) && !matchMedia("(max-width: 760px)").matches) d.open = false; });
+})();
+</script>
+<main>
+<div class="side-hode"><h1>Stedene</h1><p class="ingress">Kommunene der folk i slekta ble født, giftet seg, bodde, arbeidet og døde, etter kildene. Samlet etter dagens kommunegrenser. Tallet er hvor mange i slekta som står i kildene der.</p></div><div class="stedsoversikt"><h2>Norge</h2><section class="stedsgruppe"><h3>Østfold</h3><ul><li><a href="fredrikstad.html">Fredrikstad</a> <span class="etikett">79</span></li><li><a href="halden.html">Halden</a> <span class="etikett">172</span></li><li><a href="hvaler.html">Hvaler</a> <span class="etikett">10</span></li><li><a href="indre-ostfold.html">Indre Østfold</a> <span class="etikett">10</span></li><li><a href="rakkestad.html">Rakkestad</a> <span class="etikett">9</span></li><li><a href="sarpsborg.html">Sarpsborg</a> <span class="etikett">11</span></li></ul></section><section class="stedsgruppe"><h3>Hedmark</h3><ul><li><a href="eidskog.html">Eidskog</a> <span class="etikett">70</span></li><li><a href="grue.html">Grue</a> <span class="etikett">1</span></li><li><a href="kongsvinger.html">Kongsvinger</a> <span class="etikett">70</span></li><li><a href="nord-odal.html">Nord-Odal</a> <span class="etikett">2</span></li><li><a href="sor-odal.html">Sør-Odal</a> <span class="etikett">63</span></li></ul></section><section class="stedsgruppe"><h3>Vestfold</h3><ul><li><a href="faerder.html">Færder</a> <span class="etikett">13</span></li><li><a href="horten.html">Horten</a> <span class="etikett">1</span></li><li><a href="larvik.html">Larvik</a> <span class="etikett">12</span></li><li><a href="sandefjord.html">Sandefjord</a> <span class="etikett">2</span></li><li><a href="tonsberg.html">Tønsberg</a> <span class="etikett">3</span></li></ul></section><section class="stedsgruppe"><h3>Oslo</h3><ul><li><a href="oslo.html">Oslo</a> <span class="etikett">28</span></li></ul></section><section class="stedsgruppe"><h3>Akershus</h3><ul><li><a href="asker.html">Asker</a> <span class="etikett">5</span></li><li><a href="aurskog-holand.html">Aurskog-Høland</a> <span class="etikett">1</span></li><li><a href="gjerdrum.html">Gjerdrum</a> <span class="etikett">1</span></li><li><a href="nes.html">Nes</a> <span class="etikett">3</span></li><li><a href="ullensaker.html">Ullensaker</a> <span class="etikett">1</span></li></ul></section><section class="stedsgruppe"><h3>Telemark</h3><ul><li><a href="porsgrunn.html">Porsgrunn</a> <span class="etikett">4</span></li><li><a href="skien.html">Skien</a> <span class="etikett">3</span></li></ul></section><section class="stedsgruppe"><h3>Rogaland</h3><ul><li><a href="haugesund.html">Haugesund</a> <span class="etikett">5</span></li></ul></section><section class="stedsgruppe"><h3>Sogn og Fjordane</h3><ul><li><a href="stad.html">Stad</a> <span class="etikett">4</span></li></ul></section><section class="stedsgruppe"><h3>Sør-Trøndelag</h3><ul><li><a href="trondheim.html">Trondheim</a> <span class="etikett">3</span></li></ul></section><section class="stedsgruppe"><h3>Vest-Agder</h3><ul><li><a href="kristiansand.html">Kristiansand</a> <span class="etikett">1</span></li></ul></section><h2>Sverige</h2><section class="stedsgruppe"><h3>Värmland</h3><ul><li><a href="forshaga.html">Forshaga</a> <span class="etikett">2</span></li><li><a href="karlstad.html">Karlstad</a> <span class="etikett">8</span></li><li><a href="kil.html">Kil</a> <span class="etikett">5</span></li><li><a href="sunne.html">Sunne</a> <span class="etikett">11</span></li><li><a href="torsby.html">Torsby</a> <span class="etikett">6</span></li><li><a href="arjang.html">Årjäng</a> <span class="etikett">2</span></li></ul></section><section class="stedsgruppe"><h3>Västra Götaland</h3><ul><li><a href="dals-ed.html">Dals-Ed</a> <span class="etikett">9</span></li><li><a href="goteborg.html">Göteborg</a> <span class="etikett">1</span></li><li><a href="gotene.html">Götene</a> <span class="etikett">2</span></li><li><a href="stromstad.html">Strömstad</a> <span class="etikett">3</span></li><li><a href="tanum.html">Tanum</a> <span class="etikett">3</span></li></ul></section><section class="stedsgruppe"><h3>Dalarna</h3><ul><li><a href="falun.html">Falun</a> <span class="etikett">2</span></li></ul></section><section class="stedsgruppe"><h3>Jämtland</h3><ul><li><a href="stromsund.html">Strömsund</a> <span class="etikett">2</span></li></ul></section><section class="stedsgruppe"><h3>Skåne</h3><ul><li><a href="vellinge.html">Vellinge</a> <span class="etikett">2</span></li></ul></section><section class="stedsgruppe"><h3>Uppsala</h3><ul><li><a href="uppsala.html">Uppsala</a> <span class="etikett">2</span></li></ul></section><h2>Canada</h2><section class="stedsgruppe"><h3>Quebec</h3><ul><li><a href="saguenay.html">Saguenay</a> <span class="etikett">1</span></li></ul></section><h2>Chile</h2><section class="stedsgruppe"><h3>Valparaíso</h3><ul><li><a href="valparaiso.html">Valparaíso</a> <span class="etikett">1</span></li></ul></section><h2>Danmark</h2><section class="stedsgruppe"><h3>Region Hovedstaden</h3><ul><li><a href="kobenhavn.html">København</a> <span class="etikett">1</span></li></ul></section><section class="stedsgruppe"><h3>Region Sjælland</h3><ul><li><a href="slagelse.html">Slagelse</a> <span class="etikett">1</span></li></ul></section><h2>USA</h2><section class="stedsgruppe"><h3>Illinois</h3><ul><li><a href="rutland.html">Rutland</a> <span class="etikett">3</span></li></ul></section><section class="stedsgruppe"><h3>Louisiana</h3><ul><li><a href="new-orleans.html">New Orleans</a> <span class="etikett">1</span></li></ul></section><section class="stedsgruppe"><h3>Massachusetts</h3><ul><li><a href="boston.html">Boston</a> <span class="etikett">1</span></li></ul></section></div>
+</main>
+<footer class="bunn"><div>Bygget 23.12.2026 fra tekstfilene i repoet «slekt».
+Levende personer og personer født etter 1926 er ikke med.</div></footer>
+</body>
+</html>

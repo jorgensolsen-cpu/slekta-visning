@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>«Polymnia» | Slekta</title>
+<link rel="stylesheet" href="../stil.css">
+<script>document.documentElement.classList.add("js")</script>
+
+<script src="../lysbilde.js" defer></script>
+</head>
+<body class="">
+<header class="topp"><div class="topp-indre">
+<a class="merke" href="../index.html">Slekta</a>
+<button type="button" class="meny-knapp" aria-expanded="false" aria-controls="hovedmeny">Meny</button>
+<div class="menyer" id="hovedmeny">
+<nav class="meny" aria-label="Hovedmeny"><a href="../index.html">Fortellinger</a><a href="../vifte.html">Vifta</a><a href="../tre.html">Treet</a><a href="../kart.html">Kartet</a><a href="../flukt.html">Flukten</a><a href="../personer/index.html">Personer</a><a href="../skuter/index.html" aria-current="page">Skutene</a><a href="../steder/index.html">Stedene</a><a href="../bilder.html">Bilder</a><a href="../tall.html">I tall</a></nav>
+<details class="arbeidsbord"><summary>Arbeidsbord</summary>
+<nav class="arbeid-lenker" aria-label="Arbeidsbord"><a href="../kilder.html">Kilder</a><a href="../spor.html">Spor</a><a href="../logg.html">Logg</a></nav></details>
+
+</div>
+</div></header>
+<script>
+(function () {
+  var k = document.querySelector(".meny-knapp"), t = document.querySelector(".topp");
+  var d = document.querySelector(".arbeidsbord");
+  k.addEventListener("click", function () {
+    var apen = t.classList.toggle("apen");
+    k.setAttribute("aria-expanded", String(apen));
+    k.textContent = apen ? "Lukk" : "Meny";
+    if (apen) d.open = true;
+  });
+  document.addEventListener("click", function (e) { if (d.open && !d.contains(e.target) && !matchMedia("(max-width: 760px)").matches) d.open = false; });
+})();
+</script>
+<main>
+<p class="smal"><a href="index.html">Alle skutene</a></p><article class="skuteside"><div class="skuteside-hode"><span class="skutemerke stor foto" title="Polymnia: fotografi, for seil, State Library of South Australia, PRG 1373/50/50"><a class="lys" data-gruppe="skuter" data-tekst="&lt;strong&gt;«Polymnia»&lt;/strong&gt;fotografi, for seil, Ukjent fotograf, før 1907&lt;span class=&quot;kreditering&quot;&gt;Foto: State Library of South Australia, PRG 1373/50/50&lt;/span&gt;" href="../bilder/skuter/polymnia-1886_PRG-1373-50-50.jpg"><img src="../bilder/skuter/polymnia-1886_PRG-1373-50-50.jpg" alt="Polymnia: fotografi, for seil, State Library of South Australia, PRG 1373/50/50" loading="lazy"></a><span class="merke-kred">Foto: State Library of South Australia, PRG 1373/50/50</span></span><div><h1>«Polymnia»</h1><p class="skute-type">Firemastet bark av jern, bygget 1886 i Hamburg, Tyskland.</p><p class="skute-rigg"><svg class="rigg" viewBox="0 0 80 52" aria-hidden="true"><path class="skrog" d="M7 40 L73 37 L67 48 L13 48 Z"/><text x="40" y="30" text-anchor="middle" class="ukjent">?</text></svg><span class="etikett">Riggen på en firemastet bark, tegnet</span></p><p><span class="etikett">Drektighet</span> 2129 brutto registertonn, 2014 netto registertonn</p><p><span class="etikett">Hjemsted</span> Hamburg</p><p><span class="etikett">Rederi</span> B. Wencke Söhne 1886-1906, deretter Rhederei AG von 1896</p><p><span class="etikett">Førere</span> V. Diedrichsen, G. Schmidt, M. Ipland, A. Molzen (i 1900), Albert Schellhass til 1907</p><p><span class="etikett">Fart</span> Trelast fra Fredrikstad til Melbourne og kull fra Newcastle i Australia til Valparaiso i 1900</p><p><span class="etikett">Mål</span> 88,57 x 13,10 x 7,24 m</p><p><span class="etikett">Skjebne</span> Strandet ved Bayly Island ved Kapp Horn 10. mars 1907. Mannskapet ble berget.</p><p class="dempet">Bildet: fotografi, for seil, Ukjent fotograf, før 1907, State Library of South Australia, PRG 1373/50/50.</p><details class="reise-kilder"><summary>Notat</summary><p>Harrik Mathiassen mønstret på i Fredrikshald 30. desember 1899. Journalen har skipper «Molsen», 2014 tonn og «Australien», og de australske avisene har «Polymnia», tysk firemastet bark, Molzen, 2014 tonn, fra Fredrikstad. Navn, skipper, tonnasje og reise stemmer, så identifiseringen er sikker. Hun var det første firemastede fullskipet bygget i Tyskland, og ble rigget om til bark i 1896.</p></details><p class="sam-kilde">Kilde: <a href="../kilder.html#S1261">Halden mønstringskontor, Mønstringsjournal nr. 2, 1894-1911</a>, påmønstring nr. 217 i 1899, <a href="https://media.digitalarkivet.no/view/41985/58">lenke</a>; <a href="../kilder.html#S1262">Australske aviser om «Polymnia» i 1900 (Trove, National Library of Australia)</a>; <a href="../kilder.html#S1263">Wikipedia (tysk), «Polymnia (Schiff)»</a>, <a href="https://de.wikipedia.org/wiki/Polymnia_(Schiff)">lenke</a></p></div></div><section class="om-bord"><h2>Om bord <span class="etikett">1 i slekta, fra sjøfartsrullene og mønstringene</span></h2><ul class="om-bord-liste"><li class="om-bord-person"><div><a href="../personer/I448.html">Harrik Mathiassen</a> <span class="etikett">f. 1882</span></div><ul><li><a href="../personer/I448.html#reise5">30.12.1899 til juli 1900</a> <span class="dempet">firemastet bark, Fredrikshald til Australia</span></li></ul></li></ul></section></article>
+</main>
+<footer class="bunn"><div>Bygget 23.12.2026 fra tekstfilene i repoet «slekt».
+Levende personer og personer født etter 1926 er ikke med.</div></footer>
+</body>
+</html>
