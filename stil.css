@@ -414,6 +414,8 @@ td.tall, th.tall { text-align: right; font-variant-numeric: tabular-nums; }
 .tall-merknad { background: var(--flate); padding: 12px 14px; font-family: var(--etikett); font-size: var(--t-1); line-height: 1.5; }
 ul.aarsaker { list-style: none; margin: 0; padding: 0; }
 ul.aarsaker li { display: grid; grid-template-columns: 52px minmax(0, 240px) 60px minmax(0, 1fr) 190px; gap: 14px; align-items: baseline; padding: 9px 0; border-bottom: 1px solid var(--flate-mork); font-size: var(--t-3); }
+.aarsak { display: block; }
+.aarsak-forklaring { display: block; font-size: var(--t-1); line-height: 1.45; color: var(--tekst-svak); margin-top: 3px; }
 ul.aarsaker .aar-kol { font-family: var(--etikett); font-size: var(--t-1); color: var(--skifer-lys); font-variant-numeric: tabular-nums; }
 @media (max-width: 760px) {
   ul.aarsaker li { grid-template-columns: 48px minmax(0, 1fr); gap: 2px 12px; }
@@ -793,6 +795,7 @@ a.stedlenke:hover, a.stedlenke:focus-visible { color: var(--lenke); text-decorat
 .bok-familie th { border-bottom: 1px solid #ddd; }
 .bok-liv { font-size: .9em; }
 .bok-liv .bok-aar { width: 3.6em; font-variant-numeric: tabular-nums; font-weight: 600; padding-right: .8em; }
+.bok .aarsak-forklaring { font-size: .86em; color: #333; }
 .bok-tid { display: block; font-size: .9em; color: #444; }
 .bok-note { font-family: var(--etikett); font-size: .62em; color: #444; margin-left: .15em; }
 .bok-galleri { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2em 1.4em; }
